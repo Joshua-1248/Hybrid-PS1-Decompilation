@@ -1,0 +1,13 @@
+.set noreorder
+.set noat
+
+.section .text.setpolyf3,"ax",@progbits
+.balign 4
+
+.globl SetPolyF3
+SetPolyF3:
+    .word 0x24020004  # 8006f34c
+    .word 0xa0820003  # 8006f350
+    .word 0x24020020  # 8006f354
+    .word 0x03e00008  # 8006f358
+    .word 0xa0820007  # 8006f35c

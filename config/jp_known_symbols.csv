@@ -1,0 +1,351 @@
+address,name,confidence,notes
+0x8001CE9C,cd_load_file,high,common CD file loader; args are path/destination/buffer limit; retained diagnostics prove alignment/open/length/limit checks
+0x80029D6C,gte_nclip_positive,high,"loads three screen coordinates into GTE SXY registers, executes NCLIP, returns MAC0 > 0"
+0x80029DA4,model_reset_slots,high,resets 95-entry model slot registry and associated model-loader globals; JP counterpart of EU 0x8002F730
+0x8002A0F0,model_get_remaining_bytes,medium,descriptive getter immediately before POB loader
+0x8002A0FC,load_pob_bundle_current,medium,thin current-buffer wrapper/fallthrough into POB bundle loader
+0x8002A104,load_pob_bundle,high,POB model-bundle loader; exact normalized JP/EU match
+0x8002A1FC,model_set_material,high,walks 0x1c POD faces and remaps four UV pairs using MUF material offsets
+0x8002A304,model_render,high,large POD renderer consuming relocated model/face/vertex structures
+0x80035B34,load_evt,high,EVT parser; recognizes 0x5001 magic
+0x80044560,distance_squared_2d,high,returns (x2-x1)^2 + (z2-z1)^2; six callers use it for X/Z nearest-distance comparisons
+0x80046E7C,muf_postprocess,high,postprocesses 750 retail MUF material descriptors; CLUT/image normalization and descriptor remapping; JP counterpart of EU 0x8004CCF8
+0x800471B8,muf_reset,high,clears 416 CLUT/type slots and 750 x 0x14 retail material descriptors
+0x80047238,load_muf,high,retail MUF wrapper: reset/load/parse/postprocess; JP counterpart of EU 0x8004D0B4
+0x80047D7C,material_compute_tpage,high,builds the PS1 texture-page word from MUF pixel mode and VRAM X/Y; material-ID ranges select ABR/semitransparency bits
+0x800490D4,gpu_upload_image_aligned,high,"aligns image data to 4 bytes when needed, uploads a RECT with LoadImage, waits with DrawSync, and returns the aligned pointer"
+0x8004CDD8,stream_read_s8,high,exact matching asm seeded
+0x8004CDF4,stream_read_u8,high,exact matching asm seeded
+0x8004CE10,stream_read_s16le,high,exact matching asm seeded
+0x8004CE48,stream_read_u16le,high,exact matching asm seeded
+0x8004CE78,stream_read_le32_0,high,exact matching asm seeded; signedness/source identity not yet proven
+0x8004CECC,stream_read_le32_1,high,exact matching asm seeded; distinct source-level candidate
+0x80050EEC,ecd_update_character,high,type switch maps actor IDs 94..101 to this common character updater
+0x8005117C,ecd_update_flyer,high,type switch maps Fast/Slow Flyer IDs 92/93 to this updater
+0x8005140C,ecd_update_sphere,high,type switch maps Sphere ID 102 to this updater
+0x80055D30,parse_muf_fragment,high,"parses one MUF image fragment: pixel mode, CLUT slot, reserved fields, dimensions, UV origin and pixel payload; returns -1/-2 on null/unsupported data"
+0x80055F20,parse_muf,high,MUF stream parser called by load_muf; handles CLUT/material entry syntax and retail 750-descriptor capacity
+0x80056AE8,load_gun_frames,medium,string/cross-build anchored
+0x80056CBC,load_gun_tim,medium,string/cross-build anchored
+0x800658FC,room_draw_order_contains,high,returns true when two rooms are identical or the second room occurs in the first room draw-order/visibility list loaded from LEV
+0x8006595C,room_get_draw_order_list,high,returns a pointer into the flattened LEV per-room draw-order list using the per-room start-offset table
+0x80065980,render_room_draw_order,high,"descriptive: takes a room ID, walks its LEV draw-order list, GTE-clips room quads and drives visible-room rendering"
+0x800660B8,load_level_map,high,cross-build room/LEV parser
+0x8006C5A4,init_mainman_player_ecd,high,corrected using Virtuoso MainMan evidence
+0x8006C8D0,LoadExec,high,Psy-Q kernel library veneer; A0 BIOS call 0x51
+0x8006C8E0,_bu_init,high,Psy-Q kernel library veneer; A0 BIOS call 0x70
+0x8006C8F0,_96_init,high,Psy-Q kernel library veneer; A0 BIOS call 0x71
+0x8006C908,_96_remove,high,Psy-Q kernel library veneer; A0 BIOS call 0x72
+0x8006C920,GetConf,high,Psy-Q kernel library veneer; A0 BIOS call 0x9D
+0x8006C930,SetMem,high,Psy-Q kernel library veneer; A0 BIOS call 0x9F
+0x8006C940,OpenEvent,high,Psy-Q kernel library veneer; B0 BIOS call 0x08
+0x8006C950,CloseEvent,high,Psy-Q kernel library veneer; B0 BIOS call 0x09
+0x8006C960,TestEvent,high,Psy-Q kernel library veneer; B0 BIOS call 0x0B
+0x8006C970,EnableEvent,high,Psy-Q kernel library veneer; B0 BIOS call 0x0C
+0x8006C980,DisableEvent,high,Psy-Q kernel library veneer; B0 BIOS call 0x0D
+0x8006C990,EnterCriticalSection,high,Psy-Q kernel library syscall veneer; SYS 0x01
+0x8006C9A0,ExitCriticalSection,high,Psy-Q kernel library syscall veneer; SYS 0x02
+0x8006C9B0,SetSp,high,Psy-Q kernel helper; returns prior SP and sets SP from a0
+0x8006C9C0,open,high,Psy-Q kernel library veneer; B0 BIOS call 0x32
+0x8006C9D0,lseek,high,Psy-Q kernel library veneer; B0 BIOS call 0x33
+0x8006C9E0,read,high,Psy-Q kernel library veneer; B0 BIOS call 0x34
+0x8006C9F0,write,high,Psy-Q kernel library veneer; B0 BIOS call 0x35
+0x8006CA00,close,high,Psy-Q kernel library veneer; B0 BIOS call 0x36
+0x8006CA10,format,high,Psy-Q kernel library veneer; B0 BIOS call 0x41
+0x8006CA20,firstfile2,high,Psy-Q LIBAPI A66 raw BIOS veneer; B0 BIOS call 0x42
+0x8006CA30,nextfile,high,Psy-Q kernel library veneer; B0 BIOS call 0x43
+0x8006CA40,erase,high,Psy-Q kernel library veneer; B0 BIOS call 0x45
+0x8006CA50,Krom2RawAdd,high,Psy-Q kernel library veneer; B0 BIOS call 0x51
+0x8006CA60,ChangeClearPAD,high,Psy-Q kernel library veneer; B0 BIOS call 0x5B
+0x8006CA70,GetSp,high,Psy-Q kernel helper; returns SP
+0x8006CF34,SetInitPadFlag,high,Psy-Q PAD export; writes the shared initialised-pad flag; adjacent to ReadInitPadFlag and matches known Psy-Q PAD object ordering
+0x8006CF44,ReadInitPadFlag,high,Psy-Q PAD export; returns the shared initialised-pad flag; InitCARD uses it to decide whether to force val=0
+0x8006CF54,PAD_init,high,Psy-Q PAD translation-unit export; patch/critical setup then PAD_init2 and _send_pad; exact source-order/behavior match
+0x8006CFF0,InitPAD,high,Psy-Q PAD translation-unit export; patch/critical setup then InitPAD2 and _send_pad; sets init flag
+0x8006D08C,StartPAD,high,"Psy-Q PAD export; StartPAD2, ChangeClearPAD(0), EnablePAD sequence"
+0x8006D0BC,StopPAD,high,"Psy-Q PAD export; DisablePAD, StopPAD2, RemovePatchPad, clear init flag"
+0x8006D0F4,SetPatchPad,high,Psy-Q PAD private routine; source-order and callers match recovered PAD translation unit
+0x8006D174,RemovePatchPad,high,Psy-Q PAD private routine; source-order and StopPAD caller match recovered PAD translation unit
+0x8006D1AC,_Pad1,high,Psy-Q PAD private routine; source-order match after RemovePatchPad
+0x8006D214,_IsVSync,high,Psy-Q PAD private routine; source-order match after _Pad1
+0x8006D254,InitPAD2,high,Psy-Q LIBAPI raw BIOS veneer (*2 export); B0 BIOS call 0x12
+0x8006D264,StartPAD2,high,Psy-Q LIBAPI raw BIOS veneer (*2 export); B0 BIOS call 0x13
+0x8006D274,StopPAD2,high,Psy-Q LIBAPI raw BIOS veneer (*2 export); B0 BIOS call 0x14
+0x8006D284,PAD_init2,high,Psy-Q LIBAPI raw BIOS veneer (*2 export); B0 BIOS call 0x15
+0x8006D294,SysEnqIntRP,high,Psy-Q kernel library veneer; C0 BIOS call 0x02
+0x8006D2A4,SysDeqIntRP,high,Psy-Q kernel library veneer; C0 BIOS call 0x03
+0x8006D2B4,EnablePAD,high,Psy-Q PAD helper; indirect jump through installed enable-pad pointer; StartPAD caller and source/module order confirm identity
+0x8006D2C8,DisablePAD,high,Psy-Q PAD helper; indirect jump through installed disable-pad pointer; StopPAD caller and source/module order confirm identity
+0x8006D2DC,_patch_pad,high,"Psy-Q LIBAPI PATCH export; enters critical section, gets B0 table, installs pad handler pointers/clears patch state, flushes cache, restores critical section"
+0x8006D344,FlushCache,high,Psy-Q kernel library veneer; A0 BIOS call 0x44
+0x8006D354,_SendPAD,high,Psy-Q SENDPAD export; calls the installed send-pad function pointer; exact size/order match known SENDPAD object
+0x8006D37C,_send_pad,high,Psy-Q SENDPAD patch installer; obtains B0 table and patches ChangeClearPAD-related send-pad paths; source/module identity corroborated
+0x8006D414,_remove_ChgclrPAD,high,"Psy-Q CHCLRPAD routine; uses GetB0Table, clears ChangeClearPAD patch area, FlushCache and critical section; module/order corroborated"
+0x8006D470,PadInit,high,"Psy-Q LIBETC PAD export; exact source semantics: store mode, pad_buf=-1, ResetCallback, PAD_init(0x20000001,&pad_buf), ChangeClearPAD(0)"
+0x8006D4C4,PadRead,high,Psy-Q LIBETC PAD export; calls PAD_dr(id) and returns bitwise complement of pad_buf
+0x8006D4EC,PadStop,high,Psy-Q LIBETC PAD export; thin wrapper around StopPAD
+0x8006D50C,PAD_dr,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x16; four-word call stub matches BIOS table mapping
+0x8006D51C,VSync,high,Psy-Q LIBETC VSync implementation; control flow and timeout string match reconstructed library source
+0x8006D664,v_wait,high,Psy-Q LIBETC private VSync wait helper
+0x8006D700,ChangeClearRCnt,high,Psy-Q/kernel direct veneer; C0 BIOS call 0x0A; four-word call stub matches BIOS table mapping
+0x8006D710,ResetCallback,high,Psy-Q LIBETC callback API; dispatches intr vtable start member
+0x8006D740,InterruptCallback,high,Psy-Q LIBETC callback API; dispatches intr vtable set member
+0x8006D770,DMACallback,high,Psy-Q LIBETC callback API; dispatches intr vtable DMA callback member
+0x8006D7A0,VSyncCallback,high,Psy-Q LIBETC callback API; sets callback index 4
+0x8006D7D4,VSyncCallbacks,high,Psy-Q LIBETC callback API; indexed VSync callback setter
+0x8006D804,StopCallback,high,Psy-Q LIBETC callback API; dispatches intr vtable stop member
+0x8006D834,RestartCallback,high,Psy-Q LIBETC callback API; dispatches intr vtable restart member
+0x8006D864,CheckCallback,high,Psy-Q LIBETC callback-context getter
+0x8006D874,GetIntrMask,high,Psy-Q LIBETC interrupt-mask getter
+0x8006D88C,SetIntrMask,high,Psy-Q LIBETC interrupt-mask setter returning previous mask
+0x8006D8A8,startIntr,high,Psy-Q LIBETC INTR rev 1.76 private interrupt subsystem startup
+0x8006D984,trapIntr,high,Psy-Q LIBETC INTR rev 1.76 private interrupt trap/dispatcher
+0x8006DB6C,setIntr,high,Psy-Q LIBETC INTR rev 1.76 private interrupt callback setter
+0x8006DCC0,stopIntr,high,Psy-Q LIBETC INTR rev 1.76 private interrupt shutdown/state saver
+0x8006DD6C,restartIntr,high,Psy-Q LIBETC INTR rev 1.76 private interrupt restart/state restore
+0x8006DDF4,intr_memclr,high,Psy-Q LIBETC INTR rev 1.76 static memclr; collision-safe project label
+0x8006DE20,ReturnFromException,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x17; four-word call stub matches BIOS table mapping
+0x8006DE30,ResetEntryInt,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x18; four-word call stub matches BIOS table mapping
+0x8006DE40,HookEntryInt,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x19; four-word call stub matches BIOS table mapping
+0x8006E248,SetFogNear,high,"Psy-Q libgte; exact formula DQA = -(near * 320) / projection followed by DQB = 0x01400000; prior Pass 12 split at 0x8006E284 was an internal tail, not a source function"
+0x8006E2B4,InitGeom,high,"Psy-Q libgte MSC00; exact 0x80-byte routine at expected position after SetFogNear, initializes COP0/GTE state and canonical geometry constants"
+0x8006E33C,MulMatrix0,high,Psy-Q libgte; instruction-for-instruction signature matches public recovered Sony MulMatrix0 routine
+0x8006E58C,MulMatrix,high,Psy-Q libgte; 0x10c-byte in-place matrix multiply matches public recovered Sony MulMatrix routine
+0x8006E69C,TransMatrix,high,Psy-Q libgte; copies VECTOR x/y/z to MATRIX translation t[0..2] and returns matrix
+0x8006E6CC,SetRotMatrix,high,Psy-Q libgte; exact instruction signature loads MATRIX rotation words into GTE control regs 0..4
+0x8006E6FC,SetColorMatrix,high,Psy-Q libgte; exact instruction signature loads MATRIX words into GTE color-matrix control regs 16..20
+0x8006E72C,SetTransMatrix,high,Psy-Q libgte; exact instruction signature loads MATRIX translation into GTE control regs 5..7
+0x8006E74C,SetVertex0,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E75C,SetVertex1,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E76C,SetVertex2,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E77C,SetVertexTri,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E79C,SetRGBfifo,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E7B0,SetIR123,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E7C4,SetIR0,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E7D0,SetSZfifo3,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E7E4,SetSZfifo4,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E7FC,SetSXSYfifo,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E810,SetRii,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E824,SetMAC123,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E838,SetData32,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E844,SetDQA,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E850,SetDQB,high,Psy-Q libgte REG03 export; exact contiguous module order and GTE-register operation match Sony REG03 symbol sequence
+0x8006E85C,SetFarColor,high,Psy-Q libgte; exact instruction signature shifts RGB by 4 and writes GTE far-color control regs 21..23
+0x8006E87C,SetGeomOffset,high,Psy-Q libgte; exact instruction signature shifts X/Y by 16 and writes GTE OFX/OFY control regs 24/25
+0x8006E89C,SetGeomScreen,high,Psy-Q libgte; exact instruction signature writes projection-plane H to GTE control reg 26
+0x8006E8A8,RotMatrix,high,"Psy-Q libgte FGO_01; 0x290-byte routine with SVECTOR input/MATRIX output, packed rcossin table lookup, and exact known-library function size"
+0x8006EB38,RotMatrixYXZ,high,"Psy-Q libgte FGO_02; second contiguous 0x290-byte SVECTOR-to-MATRIX rotation routine, matching known RotMatrixYXZ size/order and distinct YXZ sign/order math"
+0x8006EDC8,_patch_gte,high,"Psy-Q PATCHGTE export; enters critical section, gets C0 table, copies patch body, flushes cache, exits critical section"
+0x8006EE6C,LoadTPage,high,original Psy-Q libgpu export; 236-byte implementation matches texture upload and public Psy-Q module ordering
+0x8006EF58,LoadClut,high,original Psy-Q libgpu export; uploads 256x1 CLUT and returns packed CLUT id
+0x8006EFC0,LoadClut2,high,original Psy-Q libgpu export; uploads 16x1 CLUT and returns packed CLUT id
+0x8006F028,SetDefDrawEnv,high,original Psy-Q libgpu export; initializes DRAWENV defaults
+0x8006F0E0,SetDefDispEnv,high,original Psy-Q libgpu export; initializes DISPENV defaults
+0x8006F11C,GetTPage,high,original Psy-Q libgpu export; packs tp/abr/x/y into tpage id
+0x8006F158,GetClut,high,original Psy-Q libgpu export; packs x/y into CLUT id
+0x8006F170,DumpTPage,high,original Psy-Q libgpu export; decodes tpage fields and prints tpage diagnostic
+0x8006F1D0,DumpClut,high,original Psy-Q libgpu export; decodes CLUT fields and prints clut diagnostic
+0x8006F210,NextPrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F22C,IsEndPrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F248,AddPrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F284,AddPrims,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F2C0,CatPrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F2E4,TermPrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F2FC,SetSemiTrans,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F324,SetShadeTex,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F34C,SetPolyF3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F360,SetPolyFT3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F374,SetPolyG3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F388,SetPolyGT3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F39C,SetPolyF4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F3B0,SetPolyFT4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F3C4,SetPolyG4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F3D8,SetPolyGT4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F3EC,SetSprt8,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F400,SetSprt16,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F414,SetSprt,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F428,SetTile1,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F43C,SetTile8,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F450,SetTile16,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F464,SetTile,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F478,SetLineF2,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F48C,SetLineG2,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F4A0,SetLineF3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F4C0,SetLineG3,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F4E0,SetLineF4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F500,SetLineG4,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F520,SetDrawTPage,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F54C,SetDrawMove,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F5AC,SetDrawLoad,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F618,MargePrim,high,Psy-Q libgpu primitive helper; exact packet/tag operation and library-order match public libgpu function inventory/header semantics
+0x8006F650,DumpDrawEnv,high,Psy-Q libgpu SYS; DRAWENV field dump is proven by embedded clip/ofs/tw/dtd/dfe/tpage format strings and standard SYS order
+0x8006F764,DumpDispEnv,high,Psy-Q libgpu P37/SYS; embedded display-environment diagnostic strings and standard module order
+0x8006F810,ResetGraph,high,Psy-Q libgpu SYS; embedded ResetGraph diagnostics plus documented mode dispatch and standard SYS order
+0x8006F994,SetGraphReverse,high,Psy-Q libgpu SYS; embedded SetGraphReverse diagnostic and exact older-libgpu SYS ordering
+0x8006FAA8,SetGraphDebug,high,Psy-Q libgpu SYS; embedded SetGraphDebug diagnostic and graph-debug state update
+0x8006FB0C,SetGraphQueue,high,"Psy-Q libgpu SYS; embedded SetGrapQue diagnostic, queue-state update, and public export spelling SetGraphQueue"
+0x8006FBB8,GetGraphType,high,Psy-Q libgpu SYS; returns libgpu graph-type byte and occupies the documented older SYS slot
+0x8006FBC8,GetGraphDebug,high,Psy-Q libgpu SYS; returns graph-debug level byte and matches public export
+0x8006FBD8,DrawSyncCallback,high,Psy-Q libgpu SYS; embedded DrawSyncCallback diagnostic and callback swap semantics
+0x8006FC34,SetDispMask,high,Psy-Q libgpu SYS; embedded SetDispMask diagnostic and GPU display-mask command generation
+0x8006FCD0,DrawSync,high,Psy-Q libgpu SYS; embedded DrawSync diagnostic and dispatch through GPU sync callback table
+0x8006FD3C,gpu_check_rect,high,Psy-Q libgpu SYS local rectangle validator; emits %s:bad RECT diagnostic; descriptive internal name retained because no surviving export name is proven
+0x8006FE64,ClearImage,high,Psy-Q libgpu SYS; validates RECT via gpu_check_rect then dispatches GPU clear command; embedded ClearImage name
+0x8006FEF8,ClearImage2,high,"Psy-Q libgpu SYS; second clear-image variant in standard SYS order, differing command high bit"
+0x8006FF94,LoadImage,high,"Psy-Q libgpu SYS; embedded LoadImage name, RECT validation, and GPU upload dispatch"
+0x8006FFF8,StoreImage,high,"Psy-Q libgpu SYS; embedded StoreImage name, RECT validation, and GPU readback dispatch"
+0x8007005C,MoveImage,high,Psy-Q libgpu SYS; embedded MoveImage name and standard image-move dispatch
+0x80070120,ClearOTag,high,Psy-Q libgpu SYS; embedded ClearOTag diagnostic and forward OT clear/link construction
+0x800701D8,ClearOTagR,high,Psy-Q libgpu SYS; reverse OT clear/link companion immediately following ClearOTag
+0x80070270,DrawPrim,high,Psy-Q libgpu SYS; standard one-primitive GPU dispatch between ClearOTagR and DrawOTag
+0x800702D0,DrawOTag,high,Psy-Q libgpu SYS; embedded DrawOTag diagnostic and OT GPU dispatch
+0x80070344,PutDrawEnv,high,"Psy-Q libgpu SYS; embedded PutDrawEnv diagnostic, packs/copies DRAWENV and submits environment packet"
+0x80070448,DrawOTagEnv,high,"Psy-Q libgpu SYS; embedded DrawOTagEnv diagnostic, binds OT pointer into DRAWENV packet and submits it"
+0x80070564,GetDrawEnv,high,Psy-Q libgpu SYS; copies 0x5c-byte current DRAWENV and returns caller buffer; exact standard export slot
+0x8007059C,PutDispEnv,high,Psy-Q libgpu SYS; embedded PutDispEnv diagnostic and full display-environment GPU programming path
+0x80070A44,GetDispEnv,high,Psy-Q libgpu SYS; copies 0x14-byte current DISPENV and returns caller buffer
+0x80070A7C,GetODE,high,Psy-Q libgpu SYS; corrected start includes GPU-interface load before the old structural split; returns GPU status ODE bit
+0x80070AAC,SetTexWindow,high,Psy-Q libgpu SYS; builds 2-word DR_TWIN packet from RECT through texture-window encoder
+0x80070AE8,SetDrawArea,high,Psy-Q libgpu SYS; builds draw-area top-left/bottom-right GPU commands from RECT
+0x80070B6C,SetDrawOffset,high,Psy-Q libgpu SYS; builds draw-offset packet from signed XY pair
+0x80070BB0,SetPriority,high,Psy-Q libgpu SYS; builds E6000000 priority packet with two boolean control bits
+0x80070BDC,SetDrawMode,high,Psy-Q libgpu SYS; builds 2-word draw-mode packet from dfe/dtd/tpage and texture-window RECT
+0x80070C34,SetDrawEnv,high,"Psy-Q libgpu SYS; constructs complete DR_ENV packet from DRAWENV including area, offset, mode, texture window and optional background clear"
+0x80070E4C,SetDrawEnv2,high,Psy-Q LIBGPU SYS rev 1.129 private companion to SetDrawEnv; exact revision source identity
+0x800710DC,get_mode,high,Psy-Q LIBGPU SYS rev 1.129 private draw-mode command encoder
+0x80071134,get_cs,high,Psy-Q LIBGPU SYS rev 1.129 private drawing-area start command encoder
+0x80071200,get_ce,high,Psy-Q LIBGPU SYS rev 1.129 private drawing-area end command encoder
+0x800712CC,get_ofs,high,Psy-Q LIBGPU SYS rev 1.129 private drawing-offset command encoder
+0x80071310,get_tw,high,Psy-Q LIBGPU SYS rev 1.129 private texture-window command encoder
+0x80071394,get_dx,high,Psy-Q LIBGPU SYS rev 1.129 private GPU-version/reverse-aware display-X helper
+0x80071444,_status,high,Psy-Q LIBGPU SYS rev 1.129 private GPU status reader
+0x8007145C,_otc,high,Psy-Q LIBGPU SYS rev 1.129 private ordering-table clear DMA helper
+0x80071544,_clr,high,Psy-Q LIBGPU SYS rev 1.129 private rectangle clear helper
+0x800717A0,_dws,high,Psy-Q LIBGPU SYS rev 1.129 private CPU-to-VRAM image writer used by LoadImage
+0x800719DC,_drs,high,Psy-Q LIBGPU SYS rev 1.129 private VRAM-to-CPU image reader used by StoreImage
+0x80071C60,_ctl,high,Psy-Q LIBGPU SYS rev 1.129 private GP1/control writer and ctlbuf updater
+0x80071C88,_getctl,high,Psy-Q LIBGPU SYS rev 1.129 private cached GP1/control-byte getter
+0x80071C9C,_cwb,high,Psy-Q LIBGPU SYS rev 1.129 private immediate GP0 word writer
+0x80071CEC,_cwc,high,Psy-Q LIBGPU SYS rev 1.129 private linked-list GPU DMA launcher
+0x80071D38,_param,high,Psy-Q LIBGPU SYS rev 1.129 private GPU parameter query helper
+0x80071D68,_addque,high,Psy-Q LIBGPU SYS rev 1.129 private queue wrapper
+0x80071D8C,_addque2,high,Psy-Q LIBGPU SYS rev 1.129 private queue insertion routine
+0x8007206C,_exeque,high,Psy-Q LIBGPU SYS rev 1.129 private GPU queue executor
+0x80072358,_reset,high,Psy-Q LIBGPU SYS rev 1.129 private GPU reset routine
+0x800724B4,_sync,high,Psy-Q LIBGPU SYS rev 1.129 private GPU synchronization routine
+0x800725FC,set_alarm,high,Psy-Q LIBGPU SYS rev 1.129 private timeout initializer
+0x80072630,get_alarm,high,Psy-Q LIBGPU SYS rev 1.129 private timeout checker
+0x8007279C,_version,high,Psy-Q LIBGPU SYS rev 1.129 private GPU-version probe
+0x80072878,libgpu_memset_local,high,Psy-Q LIBGPU SYS rev 1.129 static local memset; collision-safe project name
+0x800728A4,GPU_cw,high,Psy-Q/kernel direct veneer; A0 BIOS call 0x49; four-word call stub matches BIOS table mapping
+0x80074DC0,DeliverEvent,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x07; four-word call stub matches BIOS table mapping
+0x8007CEB4,WaitEvent,high,Psy-Q/kernel direct veneer; B0 BIOS call 0x0A; four-word call stub matches BIOS table mapping
+0x800822D8,getintr,high,Psy-Q LIBCD BIOS bios.c v1.86 private/public core routine; exact source identity and hardware IRQ behavior
+0x80082860,CD_sync,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80082AE0,CD_ready,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80082DAC,CD_cw,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x800831C8,CD_vol,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80083250,CD_flush,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80083330,CD_initvol,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80083424,CD_initintr,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80083474,CD_init,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x80083660,CD_datasync,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x800837CC,CD_getsector,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x800838CC,CD_getsector2,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x800839BC,CD_set_test_parmnum,high,Psy-Q LIBCD BIOS bios.c v1.86 export; exact source identity
+0x800839CC,libcd_callback,high,Psy-Q LIBCD BIOS bios.c v1.86 static source function callback; collision-safe project symbol
+0x80083AB0,CdSearchFile,high,Psy-Q LIBCD ISO9660 exact source identity
+0x80083D7C,libcd_iso_cmp,high,Psy-Q LIBCD ISO9660 exact source identity; original static source name _cmp; collision-safe project symbol
+0x80083D9C,CD_newmedia,high,Psy-Q LIBCD ISO9660 exact source identity
+0x8008407C,CD_searchdir,high,Psy-Q LIBCD ISO9660 exact source identity
+0x80084124,CD_cachefile,high,Psy-Q LIBCD ISO9660 exact source identity
+0x800843D0,cd_read,high,Psy-Q LIBCD ISO9660 exact source identity
+0x8008443C,_read_int,high,Psy-Q LIBCD CDREAD private routine identity; callback wiring/state layout and vendor CDREAD reconstruction match
+0x8008470C,_read_data_int,high,Psy-Q LIBCD CDREAD private routine identity; callback wiring/state layout and vendor CDREAD reconstruction match
+0x80084808,_read_issue,high,Psy-Q LIBCD CDREAD private routine identity; callback wiring/state layout and vendor CDREAD reconstruction match
+0x80084A1C,CdReadBreak,high,"Psy-Q LIBCD CDREAD public API identity; function order, state layout, callbacks, and control flow match vendor/library evidence"
+0x80084AB8,CdRead,high,"Psy-Q LIBCD CDREAD public API identity; function order, state layout, callbacks, and control flow match vendor/library evidence"
+0x80084BBC,CdReadSync,high,"Psy-Q LIBCD CDREAD public API identity; function order, state layout, callbacks, and control flow match vendor/library evidence"
+0x80084C88,CdReadCallback,high,"Psy-Q LIBCD CDREAD public API identity; function order, state layout, callbacks, and control flow match vendor/library evidence"
+0x80084CA0,CdReadMode,high,"Psy-Q LIBCD CDREAD public API identity; function order, state layout, callbacks, and control flow match vendor/library evidence"
+0x80084D88,sprintf,high,Psy-Q libc sprintf; variadic format parser with destination buffer/format arguments; linked placement and behavior match standard Psy-Q libc
+0x80085604,memmove,high,Psy-Q libc memmove; overlap-aware forward/backward byte copy returning destination; called by sprintf
+0x800856B0,_card_clear,high,"Psy-Q LIBCARD helper; exact semantics _new_card(chan) then _card_write(chan,0x3F,0)"
+0x80085708,InitCARD,high,Psy-Q memory-card public wrapper; ChangeClearPAD/critical-section setup followed by InitCARD2; corroborated by Psy-Q maps
+0x80085760,StartCARD,high,Psy-Q memory-card public wrapper; critical-section StartCARD2 sequence; corroborated by Psy-Q maps
+0x80085798,StopCARD,high,Psy-Q memory-card public wrapper; StopCARD2 followed by card cleanup/patch routine; 0x28-byte placement corroborated by Psy-Q maps
+0x800857F0,_ExitCard,high,"Psy-Q LIBCARD/END routine; enters critical section, uses GetC0Table()[6], installs 3-word disabled-card IRQ patch, FlushCache, exits critical section"
+0x80025A58,recovered_func_80025a58,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x8002225C,recovered_func_8002225c,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x80057BD0,recovered_func_80057bd0,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x8005E444,recovered_func_8005e444,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x8002EF20,recovered_func_8002ef20,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x80032610,room_emit_subdivided_textured_quad,high,Recursive near-camera textured-quad emitter; preserves/interpolates UV data while subdividing and emits PS1 GPU textured quad packets.
+0x8001D3CC,recovered_func_8001d3cc,high,Recovered direct JAL target + stack prologue; function ends at next independently detected function start with JR RA delay slot. Semantic name intentionally unresolved.
+0x8004C1E8,xbuild_8004c1e8,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8007AAF8,xbuild_8007aaf8,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8007CEC4,xbuild_8007cec4,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8004CD90,xbuild_8004cd90,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x800202F8,xbuild_800202f8,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CE1C,xbuild_8006ce1c,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CE3C,xbuild_8006ce3c,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CE5C,xbuild_8006ce5c,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CE7C,xbuild_8006ce7c,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CE9C,xbuild_8006ce9c,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8006CEE8,xbuild_8006cee8,high,Exact normalized cross-build function fingerprint shared by three Hybrid builds; source name unresolved.
+0x8002F7F4,room_render_gte_setup,high,"Called from room draw-order renderer; builds room/world GTE matrices, loads geometry state, sets fog near=1000 and far color black."
+0x80030224,render_visible_room_geometry,high,"Direct JAL target from higher-level frame renderer; walks visible-room list at 0x801010C8, resolves Room records at 0x801575A0, selects material refs and emits room geometry."
+0x8003213C,room_emit_subdivided_flat_quad,high,Recursive near-camera flat-quad emitter; subdivides four-vertex room polygon up to depth 2 and emits PS1 GPU flat quad packet.
+0x8002F918,gpu_emit_tile1,high,Builds and links a 12-byte PS1 TILE_1 packet: primitive length 2 and GPU command 0x68.
+0x8002F994,gpu_emit_line_f2,high,Builds and links a 16-byte PS1 LINE_F2 packet: primitive length 3 and GPU command 0x40.
+0x8002FA1C,gpu_project_emit_poly_f4_marker,medium,"Projects one GTE point, screen-bounds tests it, then emits a small 2x2 POLY_F4 packet (GPU command 0x28). Descriptive name; original source name unknown."
+0x8002FB88,gpu_project_emit_line_f2,medium,"Projects two endpoints with GTE, clips against screen bounds and emits a LINE_F2 packet (GPU command 0x40). Descriptive name; original source name unknown."
+0x8002FD7C,gpu_emit_clipped_poly_ft4,high,"Screen-bounds tests four projected points and emits a 40-byte POLY_FT4-family packet (length 9, command 0x2E) with UV/material data."
+0x8002FFDC,room_compute_render_light,medium,Called by visible-room renderer for one Room; derives render intensity from room state/type and may update Room RGB bytes. Descriptive name; exact source name unknown.
+0x80046BCC,func_80046bcc,medium,Direct JAL target with compiler stack prologue and clean JR RA boundary; loads a fixed CD resource via cd_load_file. Exact role/source name unresolved.
+0x80047598,gpu_set_material_draw_mode,high,"Indexes the 0x14-byte material table, emits SetDrawMode into the current ordering table and links the packet."
+0x80047D2C,material_position_wrapper,medium,"Uses material descriptor width field to center/adjust an X coordinate, then tail-calls the adjacent material helper at 0x80047BF4."
+0x80048A90,gpu_sync_reset_render_state,high,"Calls DrawSync(0), resets several render globals, and restores a sentinel render-state word."
+0x8004916C,gpu_enable_display,high,Thin wrapper around SetDispMask(1).
+0x800496D4,func_800496d4,medium,Thin direct-call wrapper; callee semantics still unresolved.
+0x800496F4,func_800496f4,medium,Thin direct-call wrapper; callee semantics still unresolved.
+0x80049974,func_80049974,medium,Compiler-emitted no-op wrapper used by three call sites; preserved as a distinct function for source reconstruction.
+0x8002DC44,model_render_setup_8002dc44,medium,"Direct JAL target and clean return boundary; prepares a large model-render state block and calls model_render. Caller is in a still-unresolved frontend/gameplay renderer, so source name remains descriptive/address-based."
+0x8002E0AC,ecd_render_model,high,"Called from the ECD render dispatcher with an ECD record at a0 and a render/model record at a1; reads ECD position +0x14/+0x16/+0x18 and facing +0x1E, prepares lighting/matrices/material state, then calls model_render."
+0x8002B32C,ecd_render_primitive_8002b32c,medium,Direct call from ECD render dispatcher; consumes ECD position fields plus an intermediate render-definition record and emits GPU primitives. Exact primitive/source role still unresolved.
+0x8002BA28,render_helper_8002ba28,medium,Direct-call render helper with clean boundary; performs angle/position adjustment and calls an adjacent GPU/material helper. Original source role unresolved.
+0x8002BAE4,ecd_emit_render_quad_8002bae4,medium,"Frequently called render helper; consumes an ECD pointer and render-definition values, projects geometry with GTE and emits a 40-byte GPU primitive. Descriptive name only."
+0x8002BFC0,ecd_render_primitive_8002bfc0,medium,"Direct call from ECD render dispatcher; consumes ECD position/scale and render-definition fields, performs GTE projection/lighting, and emits GPU primitives. Exact source role unresolved."
+0x8002C6A8,ecd_render_facing_quad,medium,"Consumes an ECD and render-definition record, selects an angle-dependent value and delegates to the ECD quad emitter. Descriptive source name."
+0x8002C768,ecd_render_geometry_8002c768,medium,Direct call from ECD render dispatcher; builds GTE geometry from ECD position/scale and render-definition data. Exact primitive role unresolved.
+0x8002CD68,ecd_render_geometry_8002cd68,medium,"Frequently called ECD renderer; consumes ECD plus render-definition data, performs material/GTE clipping and emits textured primitives. Descriptive address-qualified name."
+0x8002D454,ecd_render_geometry_8002d454,medium,Separate render function immediately following 0x8002CD68; clean prologue/return boundary and ECD positional-field use. Exact primitive role unresolved.
+0x8002D760,ecd_render_vertical_primitive,medium,Called from several ECD render cases; uses ECD position and height field +0x56 to project/emit a vertical primitive. Descriptive name.
+0x8002DAF8,model_render_state_init,medium,Standalone direct-call initialization helper; initializes small render matrices/state tables before model rendering. Original source name unresolved.
+0x8002E584,world_debug_label_render,medium,"Projects a world position, formats a string and calls a text/debug draw helper when visible. Descriptive name; exact debug purpose unresolved."
+0x8002E664,gpu_emit_world_line,medium,Projects two world-space points and emits a GPU line primitive with supplied RGB values. Descriptive source name.
+0x8002E7FC,ecd_render_world_line,high,Consumes an ECD position plus global target coordinates and delegates to gpu_emit_world_line; guarded by ECD active/type state.
+0x8002E88C,render_overlay_geometry_8002e88c,medium,Large direct-call render routine with GTE/GPU packet emission; can consume an ECD pointer as secondary input. Exact higher-level role unresolved.
+0x80080B3C,_spu_gcSPU,high,Psy-Q LIBSPU allocator GC identity corroborated by SpuMalloc callgraph and psyz source
+0x800812B0,SpuMalloc,high,Psy-Q LIBSPU allocator source-shape match
+0x80081578,SsVabTransBody,high,Psy-Q LIBSND source-shape and 0xC0 size match
+0x80081638,SpuWritePartly,high,Psy-Q LIBSPU source-shape match including 0x7EFF0 cap
+0x80081698,SpuSetTransferStartAddr,high,Psy-Q LIBSPU source-shape match
+0x800816F0,SpuSetTransferMode,high,Psy-Q LIBSPU source-shape match
+0x80081724,SsVabTransCompleted,high,Psy-Q LIBSND short wrapper source-shape match
+0x8008174C,SpuIsTransferCompleted,high,Psy-Q LIBSPU TestEvent transfer-complete source-shape match
+0x800817F4,CdGetToc,high,Psy-Q LIBCD one-line wrapper source-shape match
+0x80081818,CdGetToc2,high,Psy-Q LIBCD TOC loop/string/callgraph source-shape match
+0x80080E44,SsVabOpenHead,high,Psy-Q LIBSND identity corroborated by JP body/callgraph and Xeeynamo/psyz recovered SDK source
+0x80080E74,SsVabOpenHeadSticky,high,Psy-Q LIBSND identity corroborated by JP body/callgraph and Xeeynamo/psyz recovered SDK source
+0x80080EA4,SsVabFakeHead,high,Psy-Q LIBSND identity corroborated by JP body/callgraph and Xeeynamo/psyz recovered SDK source
+0x80080ED4,SsVabOpenHeadWithMode,high,Psy-Q LIBSND identity corroborated by JP body/callgraph and Xeeynamo/psyz recovered SDK source
+0x8007F22C,_SsVmKeyOffNow,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007F2FC,_SsVmKeyOnNow,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007F7AC,_SsVmPBVoice,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007F9AC,_SsVmPitchBend,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007FA9C,_SsVmSetProgVol,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007FB10,_SsVmGetProgVol,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007FB64,_SsVmSetProgPan,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x8007FBD8,_SsVmGetProgPan,high,Psy-Q LIBSND identity: JP body/size/order corroborated against SDK 4.0/4.7 symbol maps
+0x80028E1C,load_level_resources,high,"Prototype-anchored level resource coordinator; calls load_level_map/load_evt/MUF/model bundle paths; Early 0x8001B2B0 -> Alpha 0x8002C9AC -> JP"

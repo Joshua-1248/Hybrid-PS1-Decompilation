@@ -1,0 +1,13 @@
+.set noreorder
+.set noat
+
+.section .text.settile1,"ax",@progbits
+.balign 4
+
+.globl SetTile1
+SetTile1:
+    .word 0x24020002  # 8006f428
+    .word 0xa0820003  # 8006f42c
+    .word 0x24020068  # 8006f430
+    .word 0x03e00008  # 8006f434
+    .word 0xa0820007  # 8006f438

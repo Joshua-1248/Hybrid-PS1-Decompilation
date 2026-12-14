@@ -1,0 +1,10 @@
+.set noreorder
+.set noat
+
+.section .text.crossbuild_static_8002797c,"ax",@progbits
+.balign 4
+
+.globl crossbuild_static_8002797c
+crossbuild_static_8002797c:
+    .word 0x03e00008  # 8002797c
+    .word 0x00000000  # 80027980

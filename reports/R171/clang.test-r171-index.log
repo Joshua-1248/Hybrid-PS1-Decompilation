@@ -1,9 +1,0 @@
-clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r171_clut_index.c -ldl -lm -o build/clang/test_r171_clut_index
-In file included from tests/test_r171_clut_index.c:5:
-In file included from tests/../new/gl_primitives.c:423:
-tests/../new/gl_surface.inc:801:13: warning: unused function 'pb_replace_all' [-Wunused-function]
-  801 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
-      |             ^~~~~~~~~~~~~~
-1 warning generated.
-build/clang/test_r171_clut_index
-R171 exhaustive 65536 palette keys, width separation, wrap, band invalidation, DMA reset, opt-out and unaligned fallback PASS; map=8192 bytes

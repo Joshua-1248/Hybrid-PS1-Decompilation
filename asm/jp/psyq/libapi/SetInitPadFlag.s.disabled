@@ -1,0 +1,12 @@
+.set noreorder
+.set noat
+
+.section .text.SetInitPadFlag,"ax",@progbits
+.balign 4
+
+.globl SetInitPadFlag
+SetInitPadFlag:
+    .word 0x3c018009  # 8006cf34
+    .word 0xac246c94  # 8006cf38
+    .word 0x03e00008  # 8006cf3c
+    .word 0x00000000  # 8006cf40

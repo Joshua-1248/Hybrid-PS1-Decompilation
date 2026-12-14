@@ -1,0 +1,6 @@
+name,start,end,bytes,evidence
+fx_type_defs,0x800874F4,0x800878F4,1024,64 x 0x10 HybridFXTypeDef; Pass 9
+ecd_type_defs,0x800878F4,0x8008967C,7560,210 x 0x24 HybridECDTypeDef; Pass 8
+weapon_attack_defs,0x8008968C,0x80089C0C,1408,32 x 0x2C attack definitions; first 26 overlap weapon-state slots; Pass 10/11/14 + ammo-max boundary at 0x80089C0C
+entity_script_fx_compatibility,0x8008A424,0x8008A460,60,60-byte compact-FX opcode compatibility gate; Pass 9/10
+event_handler_table,0x8008A874,0x8008AA14,416,104 retail event handler pointers; Pass 2/4 cross-build boundary

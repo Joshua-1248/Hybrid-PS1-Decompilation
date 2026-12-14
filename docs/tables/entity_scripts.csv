@@ -1,0 +1,212 @@
+script_start,linear_end,bytes,entries,terminator,sources,evidence
+0x800859C0,0x800859C8,8,2,-1,actor_animation_script_table[0][14] | actor_animation_script_table[1][14] | actor_animation_script_table[2][14] | actor_animation_script_table[3][14] | actor_animation_script_table[7][14] | actor_animation_script_table[9][14] | actor_animation_script_table[10][0] | actor_animation_script_table[10][1] | actor_animation_script_table[10][2] | actor_animation_script_table[10][3] | actor_animation_script_table[10][4] | actor_animation_script_table[10][5] | actor_animation_script_table[10][6] | actor_animation_script_table[10][7] | actor_animation_script_table[10][8] | actor_animation_script_table[10][9] | actor_animation_script_table[10][10] | actor_animation_script_table[10][11] | actor_animation_script_table[10][12] | actor_animation_script_table[10][13] | actor_animation_script_table[10][14] | actor_animation_script_table[10][15] | actor_animation_script_table[11][0] | actor_animation_script_table[11][1] | actor_animation_script_table[11][2] | actor_animation_script_table[11][3] | actor_animation_script_table[11][4] | actor_animation_script_table[11][5] | actor_animation_script_table[11][6] | actor_animation_script_table[11][7] | actor_animation_script_table[11][8] | actor_animation_script_table[11][9] | actor_animation_script_table[11][10] | actor_animation_script_table[11][11] | actor_animation_script_table[11][12] | actor_animation_script_table[11][13] | actor_animation_script_table[11][14] | actor_animation_script_table[11][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800859C8,0x800859DC,20,5,-1,ecd_type_defs[49].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800859DC,0x800859F8,28,7,-1,ecd_type_defs[197].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800859F8,0x80085A04,12,3,-1,ecd_type_defs[8].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A1C,0x80085A24,8,2,-1,ecd_type_defs[14].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A24,0x80085A2C,8,2,-1,ecd_type_defs[15].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A2C,0x80085A34,8,2,-1,ecd_type_defs[16].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A34,0x80085A3C,8,2,-1,ecd_type_defs[17].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A3C,0x80085A44,8,2,-1,ecd_type_defs[18].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085A44,0x80085A4C,8,2,-1,ecd_type_defs[19].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B34,0x80085B48,20,5,-1,ecd_type_defs[91].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B48,0x80085B50,8,2,-1,fx_type_defs[13].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B50,0x80085B58,8,2,-1,fx_type_defs[22].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B58,0x80085B7C,36,9,-3,fx_type_defs[55].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B7C,0x80085B90,20,5,-3,fx_type_defs[32].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085B90,0x80085BA8,24,6,-3,fx_type_defs[14].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BA8,0x80085BBC,20,5,-3,fx_type_defs[19].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BBC,0x80085BD0,20,5,-3,fx_type_defs[20].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BD0,0x80085BE4,20,5,-3,fx_type_defs[21].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BE4,0x80085BF0,12,3,-1,ecd_type_defs[195].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BF0,0x80085BF8,8,2,-1,ecd_type_defs[209].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085BF8,0x80085C00,8,2,-1,fx_type_defs[57].script | fx_type_defs[58].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085C00,0x80085C24,36,9,-1,fx_type_defs[41].script | fx_type_defs[51].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085C24,0x80085C48,36,9,-1,fx_type_defs[42].script | fx_type_defs[52].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085C48,0x80085C7C,52,13,-1,fx_type_defs[39].script | fx_type_defs[49].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085C9C,0x80085CBC,32,8,-1,fx_type_defs[23].script | fx_type_defs[33].script | fx_type_defs[43].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085CBC,0x80085CD0,20,5,-1,fx_type_defs[24].script | fx_type_defs[34].script | fx_type_defs[44].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085CD0,0x80085CF8,40,10,-1,fx_type_defs[25].script | fx_type_defs[35].script | fx_type_defs[45].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085CF8,0x80085D10,24,6,-1,fx_type_defs[26].script | fx_type_defs[36].script | fx_type_defs[46].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D10,0x80085D28,24,6,-1,fx_type_defs[27].script | fx_type_defs[37].script | fx_type_defs[47].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D28,0x80085D40,24,6,-1,fx_type_defs[28].script | fx_type_defs[38].script | fx_type_defs[48].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D40,0x80085D60,32,8,-1,fx_type_defs[29].script | fx_type_defs[40].script | fx_type_defs[50].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D60,0x80085D80,32,8,-1,fx_type_defs[30].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D80,0x80085D94,20,5,-3,fx_type_defs[31].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085D94,0x80085DA8,20,5,-3,fx_type_defs[11].script | ecd_type_defs[181].default_anim_script | ecd_type_defs[182].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085DA8,0x80085DCC,36,9,-3,fx_type_defs[12].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085DCC,0x80085DE0,20,5,-3,fx_type_defs[15].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085DE0,0x80085E68,136,34,-3,fx_type_defs[16].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085E00,0x80085E68,104,26,-3,fx_type_defs[56].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085E24,0x80085E68,68,17,-3,fx_type_defs[17].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085E44,0x80085E68,36,9,-3,fx_type_defs[9].script | ecd_type_defs[192].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085E68,0x80085E8C,36,9,-3,fx_type_defs[10].script | ecd_type_defs[193].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085E8C,0x80085EC0,52,13,-3,ecd_type_defs[179].default_anim_script | ecd_type_defs[180].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085EC0,0x80085F24,100,25,-3,fx_type_defs[53].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085F24,0x80085F88,100,25,-3,fx_type_defs[54].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085F88,0x80086018,144,36,-3,ecd_type_defs[191].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80085FE4,0x80086018,52,13,-3,fx_type_defs[0].script | fx_type_defs[1].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086018,0x8008604C,52,13,-3,fx_type_defs[2].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008604C,0x80086080,52,13,-3,fx_type_defs[3].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086080,0x800860B4,52,13,-3,fx_type_defs[4].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800860B4,0x800860E0,44,11,-3,fx_type_defs[5].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800860E0,0x80086114,52,13,-3,fx_type_defs[6].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086114,0x80086148,52,13,-3,fx_type_defs[7].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086148,0x8008617C,52,13,-3,fx_type_defs[8].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008617C,0x80086198,28,7,-3,fx_type_defs[18].script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086198,0x800861A4,12,3,-1,ecd_type_defs[178].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800861A8,0x800861BC,20,5,-1,ecd_type_defs[183].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800861C0,0x800861D4,20,5,-1,ecd_type_defs[185].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800861D8,0x800861EC,20,5,-1,ecd_type_defs[184].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800861F0,0x80086204,20,5,-1,ecd_type_defs[186].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086208,0x80086214,12,3,-1,ecd_type_defs[194].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086218,0x80086224,12,3,-1,ecd_type_defs[187].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086228,0x80086234,12,3,-1,ecd_type_defs[188].default_anim_script | ecd_type_defs[189].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086238,0x800862B0,120,30,-1,ecd_type_defs[196].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862A8,0x800862B0,8,2,-1,ecd_type_defs[92].default_anim_script | actor_animation_script_table[0][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862B0,0x800862B8,8,2,-1,actor_animation_script_table[0][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862B8,0x800862C0,8,2,-1,actor_animation_script_table[0][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862C0,0x800862DC,28,7,-1,actor_animation_script_table[0][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862DC,0x800862E4,8,2,-1,actor_animation_script_table[0][4] | actor_animation_script_table[0][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800862E4,0x80086308,36,9,-1,actor_animation_script_table[0][6] | actor_animation_script_table[0][7] | actor_animation_script_table[0][8] | actor_animation_script_table[0][9] | actor_animation_script_table[0][10] | actor_animation_script_table[0][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086300,0x80086308,8,2,-1,actor_animation_script_table[0][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086308,0x80086340,56,14,-1,actor_animation_script_table[0][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086338,0x80086340,8,2,-1,actor_animation_script_table[0][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086340,0x80086348,8,2,-1,ecd_type_defs[93].default_anim_script | actor_animation_script_table[1][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086348,0x80086350,8,2,-1,actor_animation_script_table[1][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086350,0x80086358,8,2,-1,actor_animation_script_table[1][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086358,0x8008636C,20,5,-1,actor_animation_script_table[1][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008636C,0x80086374,8,2,-1,actor_animation_script_table[1][4] | actor_animation_script_table[1][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086374,0x800863DC,104,26,-1,actor_animation_script_table[1][6] | actor_animation_script_table[1][7] | actor_animation_script_table[1][8] | actor_animation_script_table[1][9] | actor_animation_script_table[1][10] | actor_animation_script_table[1][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086390,0x800863DC,76,19,-1,actor_animation_script_table[1][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800863A4,0x800863DC,56,14,-1,actor_animation_script_table[1][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800863D4,0x800863DC,8,2,-1,actor_animation_script_table[1][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800863DC,0x800863E4,8,2,-1,ecd_type_defs[95].default_anim_script | actor_animation_script_table[3][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800863E4,0x800863F4,16,4,-1,actor_animation_script_table[3][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800863F4,0x8008640C,24,6,-1,actor_animation_script_table[3][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008640C,0x80086420,20,5,-1,actor_animation_script_table[3][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086420,0x8008643C,28,7,-1,actor_animation_script_table[3][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008643C,0x80086458,28,7,-1,actor_animation_script_table[3][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086458,0x8008646C,20,5,-1,actor_animation_script_table[3][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008646C,0x80086480,20,5,-1,actor_animation_script_table[3][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086480,0x800864A4,36,9,-1,actor_animation_script_table[3][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800864A4,0x800864C8,36,9,-1,actor_animation_script_table[3][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800864C8,0x800864F4,44,11,-1,actor_animation_script_table[3][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800864F4,0x80086520,44,11,-1,actor_animation_script_table[3][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086520,0x80086530,16,4,-1,actor_animation_script_table[3][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086530,0x8008655C,44,11,-1,actor_animation_script_table[3][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086554,0x8008655C,8,2,-1,actor_animation_script_table[3][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008657C,0x80086584,8,2,-1,ecd_type_defs[101].default_anim_script | actor_animation_script_table[9][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086584,0x80086594,16,4,-1,actor_animation_script_table[9][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086594,0x800865AC,24,6,-1,actor_animation_script_table[9][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800865AC,0x800865C0,20,5,-1,actor_animation_script_table[9][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800865C0,0x800865DC,28,7,-1,actor_animation_script_table[9][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800865DC,0x800865F8,28,7,-1,actor_animation_script_table[9][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800865F8,0x8008660C,20,5,-1,actor_animation_script_table[9][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008660C,0x80086620,20,5,-1,actor_animation_script_table[9][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086620,0x80086644,36,9,-1,actor_animation_script_table[9][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086644,0x80086668,36,9,-1,actor_animation_script_table[9][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086668,0x80086694,44,11,-1,actor_animation_script_table[9][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086694,0x800866C0,44,11,-1,actor_animation_script_table[9][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800866C0,0x800866D0,16,4,-1,actor_animation_script_table[9][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800866D0,0x800866FC,44,11,-1,actor_animation_script_table[9][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800866F4,0x800866FC,8,2,-1,actor_animation_script_table[9][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008671C,0x80086724,8,2,-1,ecd_type_defs[94].default_anim_script | actor_animation_script_table[2][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086724,0x80086734,16,4,-1,actor_animation_script_table[2][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086734,0x80086744,16,4,-1,actor_animation_script_table[2][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086744,0x80086764,32,8,-1,actor_animation_script_table[2][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086764,0x80086780,28,7,-1,actor_animation_script_table[2][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086780,0x8008679C,28,7,-1,actor_animation_script_table[2][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008679C,0x800867B0,20,5,-1,actor_animation_script_table[2][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800867B0,0x800867C4,20,5,-1,actor_animation_script_table[2][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800867C4,0x800867E8,36,9,-1,actor_animation_script_table[2][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800867E8,0x8008680C,36,9,-1,actor_animation_script_table[2][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008680C,0x80086838,44,11,-1,actor_animation_script_table[2][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086838,0x80086864,44,11,-1,actor_animation_script_table[2][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086864,0x80086874,16,4,-1,actor_animation_script_table[2][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086874,0x8008689C,40,10,-1,actor_animation_script_table[2][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086894,0x8008689C,8,2,-1,actor_animation_script_table[2][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800868BC,0x800868C4,8,2,-1,ecd_type_defs[99].default_anim_script | actor_animation_script_table[7][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800868C4,0x800868D4,16,4,-1,actor_animation_script_table[7][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800868D4,0x800868E4,16,4,-1,actor_animation_script_table[7][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800868E4,0x80086904,32,8,-1,actor_animation_script_table[7][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086904,0x80086920,28,7,-1,actor_animation_script_table[7][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086920,0x8008693C,28,7,-1,actor_animation_script_table[7][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008693C,0x80086950,20,5,-1,actor_animation_script_table[7][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086950,0x80086964,20,5,-1,actor_animation_script_table[7][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086964,0x80086988,36,9,-1,actor_animation_script_table[7][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086988,0x800869AC,36,9,-1,actor_animation_script_table[7][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800869AC,0x800869D8,44,11,-1,actor_animation_script_table[7][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800869D8,0x80086A04,44,11,-1,actor_animation_script_table[7][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A04,0x80086A14,16,4,-1,actor_animation_script_table[7][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A14,0x80086A3C,40,10,-1,actor_animation_script_table[7][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A34,0x80086A3C,8,2,-1,actor_animation_script_table[7][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A5C,0x80086A64,8,2,-1,ecd_type_defs[96].default_anim_script | actor_animation_script_table[4][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A64,0x80086A90,44,11,-1,actor_animation_script_table[4][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A80,0x80086A90,16,4,-1,actor_animation_script_table[4][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086A90,0x80086AB0,32,8,-1,actor_animation_script_table[4][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086AB0,0x80086ACC,28,7,-1,actor_animation_script_table[4][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086ACC,0x80086AE8,28,7,-1,actor_animation_script_table[4][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086AE8,0x80086C64,380,95,-1,actor_animation_script_table[4][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086B08,0x80086C64,348,87,-1,actor_animation_script_table[4][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086B28,0x80086C64,316,79,-1,actor_animation_script_table[4][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086B5C,0x80086C64,264,66,-1,actor_animation_script_table[4][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086B90,0x80086C64,212,53,-1,actor_animation_script_table[4][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086BC8,0x80086C64,156,39,-1,actor_animation_script_table[4][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C00,0x80086C64,100,25,-1,actor_animation_script_table[4][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C1C,0x80086C64,72,18,-1,actor_animation_script_table[4][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C5C,0x80086C64,8,2,-1,actor_animation_script_table[4][14],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C64,0x80086C6C,8,2,-1,actor_animation_script_table[4][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C6C,0x80086C74,8,2,-1,ecd_type_defs[97].default_anim_script | actor_animation_script_table[5][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C74,0x80086C98,36,9,-1,actor_animation_script_table[5][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C8C,0x80086C98,12,3,-1,actor_animation_script_table[5][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086C98,0x80086CB8,32,8,-1,actor_animation_script_table[5][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086CB8,0x80086CD4,28,7,-1,actor_animation_script_table[5][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086CD4,0x80086CF0,28,7,-1,actor_animation_script_table[5][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086CF0,0x80086E50,352,88,-1,actor_animation_script_table[5][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086D0C,0x80086E50,324,81,-1,actor_animation_script_table[5][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086D28,0x80086E50,296,74,-1,actor_animation_script_table[5][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086D54,0x80086E50,252,63,-1,actor_animation_script_table[5][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086D80,0x80086E50,208,52,-1,actor_animation_script_table[5][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086DB4,0x80086E50,156,39,-1,actor_animation_script_table[5][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086DE8,0x80086E50,104,26,-1,actor_animation_script_table[5][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E00,0x80086E50,80,20,-1,actor_animation_script_table[5][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E48,0x80086E50,8,2,-1,actor_animation_script_table[5][14],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E50,0x80086E58,8,2,-1,actor_animation_script_table[5][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E58,0x80086E60,8,2,-1,ecd_type_defs[100].default_anim_script | actor_animation_script_table[8][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E60,0x80086ED8,120,30,-1,actor_animation_script_table[8][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E7C,0x80086ED8,92,23,-1,actor_animation_script_table[8][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086E98,0x80086ED8,64,16,-1,actor_animation_script_table[8][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086ED8,0x80086EF4,28,7,-1,actor_animation_script_table[8][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086EF4,0x80086F10,28,7,-1,actor_animation_script_table[8][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086F10,0x800870A0,400,100,-1,actor_animation_script_table[8][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086F30,0x800870A0,368,92,-1,actor_animation_script_table[8][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086F50,0x800870A0,336,84,-1,actor_animation_script_table[8][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086F80,0x800870A0,288,72,-1,actor_animation_script_table[8][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086FB0,0x800870A0,240,60,-1,actor_animation_script_table[8][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80086FE8,0x800870A0,184,46,-1,actor_animation_script_table[8][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087020,0x800870A0,128,32,-1,actor_animation_script_table[8][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008703C,0x800870A0,100,25,-1,actor_animation_script_table[8][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087098,0x800870A0,8,2,-1,actor_animation_script_table[8][14],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800870A0,0x800870A8,8,2,-1,actor_animation_script_table[8][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800870A8,0x800870B0,8,2,-1,ecd_type_defs[98].default_anim_script | actor_animation_script_table[6][0],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800870B0,0x800870BC,12,3,-1,actor_animation_script_table[6][1],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800870BC,0x800870C8,12,3,-1,actor_animation_script_table[6][2],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800870C8,0x8008711C,84,21,-1,actor_animation_script_table[6][3],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008711C,0x80087188,108,27,-1,actor_animation_script_table[6][4],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087148,0x80087188,64,16,-1,actor_animation_script_table[6][5],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087174,0x80087188,20,5,-1,actor_animation_script_table[6][6],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087188,0x80087204,124,31,-1,actor_animation_script_table[6][8],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800871B8,0x80087204,76,19,-1,actor_animation_script_table[6][10],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800871F0,0x80087204,20,5,-1,actor_animation_script_table[6][7],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087204,0x800872E0,220,55,-1,actor_animation_script_table[6][9],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087234,0x800872E0,172,43,-1,actor_animation_script_table[6][11],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008726C,0x800872E0,116,29,-1,actor_animation_script_table[6][12],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x80087288,0x800872E0,88,22,-1,actor_animation_script_table[6][13],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800872D8,0x800872E0,8,2,-1,actor_animation_script_table[6][14],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800872E0,0x800872E8,8,2,-1,actor_animation_script_table[6][15],proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800872E8,0x800872F0,8,2,-1,ecd_type_defs[50].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008733C,0x80087348,12,3,-1,ecd_type_defs[102].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x8008736C,0x800873A0,52,13,-3,ecd_type_defs[190].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800873A0,0x800873C4,36,9,-1,ecd_type_defs[198].default_anim_script | ecd_type_defs[199].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator
+0x800873C4,0x800873CC,8,2,-1,ecd_type_defs[103].default_anim_script,proven table pointer + valid 4-byte entity-script grammar through linear control terminator

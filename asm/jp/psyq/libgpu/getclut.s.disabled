@@ -1,0 +1,14 @@
+.set noreorder
+.set noat
+
+.section .text.getclut,"ax",@progbits
+.balign 4
+
+.globl GetClut
+GetClut:
+    .word 0x00051180  # 8006f158
+    .word 0x00042103  # 8006f15c
+    .word 0x3084003f  # 8006f160
+    .word 0x00441025  # 8006f164
+    .word 0x03e00008  # 8006f168
+    .word 0x3042ffff  # 8006f16c

@@ -1,0 +1,12 @@
+.set noreorder
+.set noat
+
+.section .text.SsSetStereo,"ax",@progbits
+.balign 4
+
+.globl SsSetStereo
+SsSetStereo:
+    .word 0x3c01800f  # 800809fc
+    .word 0xa4205428  # 80080a00
+    .word 0x03e00008  # 80080a04
+    .word 0x00000000  # 80080a08

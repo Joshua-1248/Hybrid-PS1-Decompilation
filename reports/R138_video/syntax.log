@@ -1,5 +1,0 @@
-new/native_geometry_blocks.c: In function 'model_traverse':
-new/native_geometry_blocks.c:291:37: error: implicit declaration of function 'pc_full_model_clip'; did you mean 'pc_full_noclip'? [-Wimplicit-function-declaration]
-  291 |   if(pc_legacy_model_hole_repair()||pc_full_model_clip()||!guest(sp,20,4))return 0;
-      |                                     ^~~~~~~~~~~~~~~~~~
-      |                                     pc_full_noclip

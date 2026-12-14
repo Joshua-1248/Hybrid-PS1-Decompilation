@@ -1,0 +1,6 @@
+name,address,provenance
+g_event_vars,0x80151548,EVT handler code references and recovered runtime layout
+g_weapon_table,0x8008968C,weapon state table; 26 player slots plus attack-definition tail lineage
+g_current_weapon,0x80156DBC,weapon-selection runtime state
+g_weapon_switch_lock,0x80156D78,weapon-selection runtime state
+g_selected_weapon,0x80156D74,weapon-selection runtime state

@@ -1,0 +1,91 @@
+.set noreorder
+.set noat
+
+.section .text.xbuild_80063f44,"ax",@progbits
+.balign 4
+
+.globl func_80063F44
+func_80063F44:
+    .word 0x27bdffe8  # 80063f44
+    .word 0x8fb80028  # 80063f48
+    .word 0xafb1000c  # 80063f4c
+    .word 0x8fb1002c  # 80063f50
+    .word 0x00006021  # 80063f54
+    .word 0xafb20010  # 80063f58
+    .word 0x04810002  # 80063f5c
+    .word 0xafb00008  # 80063f60
+    .word 0x00002021  # 80063f64
+    .word 0x04c10002  # 80063f68
+    .word 0x28a20080  # 80063f6c
+    .word 0x00003021  # 80063f70
+    .word 0x14400002  # 80063f74
+    .word 0x28e20080  # 80063f78
+    .word 0x2405007f  # 80063f7c
+    .word 0x14400002  # 80063f80
+    .word 0x00a4102a  # 80063f84
+    .word 0x2407007f  # 80063f88
+    .word 0x14400039  # 80063f8c
+    .word 0x00041200  # 80063f90
+    .word 0x3c12800e  # 80063f94
+    .word 0x2652bf88  # 80063f98
+    .word 0x24190100  # 80063f9c
+    .word 0x2410ffff  # 80063fa0
+    .word 0x3c038010  # 80063fa4
+    .word 0x24638ff8  # 80063fa8
+    .word 0x00437821  # 80063fac
+    .word 0x00c06821  # 80063fb0
+    .word 0x00ed102a  # 80063fb4
+    .word 0x1440002a  # 80063fb8
+    .word 0x000d1040  # 80063fbc
+    .word 0x004f7021  # 80063fc0
+    .word 0x95c20000  # 80063fc4
+    .word 0x00000000  # 80063fc8
+    .word 0x10400021  # 80063fcc
+    .word 0x00021040  # 80063fd0
+    .word 0x00524821  # 80063fd4
+    .word 0x85220000  # 80063fd8
+    .word 0x00000000  # 80063fdc
+    .word 0x0440001c  # 80063fe0
+    .word 0x000c1040  # 80063fe4
+    .word 0x00585821  # 80063fe8
+    .word 0x1980000b  # 80063fec
+    .word 0x00004021  # 80063ff0
+    .word 0x852a0000  # 80063ff4
+    .word 0x03001821  # 80063ff8
+    .word 0x84620000  # 80063ffc
+    .word 0x00000000  # 80064000
+    .word 0x104a0005  # 80064004
+    .word 0x00000000  # 80064008
+    .word 0x25080001  # 8006400c
+    .word 0x010c102a  # 80064010
+    .word 0x1440fff9  # 80064014
+    .word 0x24630002  # 80064018
+    .word 0x150c0008  # 8006401c
+    .word 0x00000000  # 80064020
+    .word 0x95220000  # 80064024
+    .word 0x258c0001  # 80064028
+    .word 0xa5620000  # 8006402c
+    .word 0x15990003  # 80064030
+    .word 0x256b0002  # 80064034
+    .word 0x0801901e  # 80064038
+    .word 0xae300000  # 8006403c
+    .word 0x25290002  # 80064040
+    .word 0x85220000  # 80064044
+    .word 0x00000000  # 80064048
+    .word 0x0441ffe7  # 8006404c
+    .word 0x00000000  # 80064050
+    .word 0x25ad0001  # 80064054
+    .word 0x00ed102a  # 80064058
+    .word 0x1040ffd9  # 8006405c
+    .word 0x25ce0002  # 80064060
+    .word 0x24840001  # 80064064
+    .word 0x00a4102a  # 80064068
+    .word 0x1040ffd0  # 8006406c
+    .word 0x25ef0100  # 80064070
+    .word 0xae2c0000  # 80064074
+    .word 0x8fb20010  # 80064078
+    .word 0x8fb1000c  # 8006407c
+    .word 0x8fb00008  # 80064080
+    .word 0x27bd0018  # 80064084
+    .word 0x03e00008  # 80064088
+    .word 0x00000000  # 8006408c

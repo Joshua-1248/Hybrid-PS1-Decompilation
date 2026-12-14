@@ -1,0 +1,12 @@
+.set noreorder
+.set noat
+
+.section .text.func_80049974,"ax",@progbits
+.balign 4
+
+.globl func_80049974
+func_80049974:
+    .word 0x27bdffe0  # 80049974
+    .word 0x27bd0020  # 80049978
+    .word 0x03e00008  # 8004997c
+    .word 0x00000000  # 80049980

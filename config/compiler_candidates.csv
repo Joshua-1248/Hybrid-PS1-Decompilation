@@ -1,0 +1,7 @@
+name,path,flags,priority,notes
+gcc-2.6.3-psx-default,toolchains/gcc-2.6.3-psx/gcc,"-O2 -mips1",medium,"Chronology-compatible PSY-Q-era control; use compiler default small-data policy"
+gcc-2.7.2-psx-default,toolchains/gcc-2.7.2-psx/gcc,"-O2 -mips1",highest,"Primary JP 1997 candidate; do not override PSX build's default -G policy"
+gcc-2.7.2-psx-G8,toolchains/gcc-2.7.2-psx/gcc,"-O2 -G8 -mips1",highest,"Explicit small-data test; retail frequently accesses <=8-byte globals through $gp"
+gcc-2.7.2-psx-G0,toolchains/gcc-2.7.2-psx/gcc,"-O2 -G0 -mips1",control,"Control profile retained because earlier Pass 11 sweep forced -G0"
+gcc-2.8.0-psx-default,toolchains/gcc-2.8.0-psx/gcc,"-O2 -mips1",later-control,"Primarily a later-build/control candidate; public 2.8.x chronology postdates JP 1997"
+gcc-2.8.1-psx-default,toolchains/gcc-2.8.1-psx/gcc,"-O2 -mips1",later-control,"Primarily a later-build/control candidate; useful for EU/US 1998 comparison"

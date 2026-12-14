@@ -1,0 +1,90 @@
+.set noreorder
+.set noat
+
+.section .text.vsync,"ax",@progbits
+.balign 4
+
+.globl VSync
+VSync:
+    .word 0x3c028009  # 8006d51c
+    .word 0x8c426ca8  # 8006d520
+    .word 0x3c038009  # 8006d524
+    .word 0x8c636cac  # 8006d528
+    .word 0x27bdffe0  # 8006d52c
+    .word 0xafbf0018  # 8006d530
+    .word 0xafb10014  # 8006d534
+    .word 0xafb00010  # 8006d538
+    .word 0x8c500000  # 8006d53c
+    .word 0x8c620000  # 8006d540
+    .word 0x3c038009  # 8006d544
+    .word 0x8c636cb0  # 8006d548
+    .word 0x00000000  # 8006d54c
+    .word 0x00431023  # 8006d550
+    .word 0x04810005  # 8006d554
+    .word 0x3051ffff  # 8006d558
+    .word 0x3c028009  # 8006d55c
+    .word 0x8c427dcc  # 8006d560
+    .word 0x0801b593  # 8006d564
+    .word 0x00000000  # 8006d568
+    .word 0x24020001  # 8006d56c
+    .word 0x10820036  # 8006d570
+    .word 0x02201021  # 8006d574
+    .word 0x18800007  # 8006d578
+    .word 0x00000000  # 8006d57c
+    .word 0x3c028009  # 8006d580
+    .word 0x8c426cb4  # 8006d584
+    .word 0x00000000  # 8006d588
+    .word 0x2442ffff  # 8006d58c
+    .word 0x0801b568  # 8006d590
+    .word 0x00441021  # 8006d594
+    .word 0x3c028009  # 8006d598
+    .word 0x8c426cb4  # 8006d59c
+    .word 0x18800002  # 8006d5a0
+    .word 0x00002821  # 8006d5a4
+    .word 0x2485ffff  # 8006d5a8
+    .word 0x0c01b599  # 8006d5ac
+    .word 0x00402021  # 8006d5b0
+    .word 0x3c028009  # 8006d5b4
+    .word 0x8c426ca8  # 8006d5b8
+    .word 0x00000000  # 8006d5bc
+    .word 0x8c500000  # 8006d5c0
+    .word 0x3c048009  # 8006d5c4
+    .word 0x8c847dcc  # 8006d5c8
+    .word 0x24050001  # 8006d5cc
+    .word 0x0c01b599  # 8006d5d0
+    .word 0x24840001  # 8006d5d4
+    .word 0x3c020040  # 8006d5d8
+    .word 0x02021024  # 8006d5dc
+    .word 0x10400010  # 8006d5e0
+    .word 0x00000000  # 8006d5e4
+    .word 0x3c038009  # 8006d5e8
+    .word 0x8c636ca8  # 8006d5ec
+    .word 0x00000000  # 8006d5f0
+    .word 0x8c620000  # 8006d5f4
+    .word 0x00000000  # 8006d5f8
+    .word 0x02021026  # 8006d5fc
+    .word 0x04400008  # 8006d600
+    .word 0x00000000  # 8006d604
+    .word 0x3c048000  # 8006d608
+    .word 0x8c620000  # 8006d60c
+    .word 0x00000000  # 8006d610
+    .word 0x02021026  # 8006d614
+    .word 0x00441024  # 8006d618
+    .word 0x1040fffb  # 8006d61c
+    .word 0x00000000  # 8006d620
+    .word 0x3c028009  # 8006d624
+    .word 0x8c427dcc  # 8006d628
+    .word 0x3c038009  # 8006d62c
+    .word 0x8c636cac  # 8006d630
+    .word 0x3c018009  # 8006d634
+    .word 0xac226cb4  # 8006d638
+    .word 0x8c630000  # 8006d63c
+    .word 0x02201021  # 8006d640
+    .word 0x3c018009  # 8006d644
+    .word 0xac236cb0  # 8006d648
+    .word 0x8fbf0018  # 8006d64c
+    .word 0x8fb10014  # 8006d650
+    .word 0x8fb00010  # 8006d654
+    .word 0x27bd0020  # 8006d658
+    .word 0x03e00008  # 8006d65c
+    .word 0x00000000  # 8006d660

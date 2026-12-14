@@ -1,0 +1,13 @@
+.set noreorder
+.set noat
+
+.section .text.auto_leaf_80059070,"ax",@progbits
+.balign 4
+
+.globl auto_leaf_80059070
+auto_leaf_80059070:
+    .word 0xaf80172c  # 80059070
+    .word 0x3c01800a  # 80059074
+    .word 0xac20e804  # 80059078
+    .word 0x03e00008  # 8005907c
+    .word 0x00000000  # 80059080

@@ -1,0 +1,11 @@
+load_evt = 0x80035B34; // high: EVT parser; recognizes 0x5001 magic
+stream_read_s8 = 0x8004CDD8; // high: exact matching asm seeded
+stream_read_u8 = 0x8004CDF4; // high: exact matching asm seeded
+stream_read_s16le = 0x8004CE10; // high: exact matching asm seeded
+stream_read_u16le = 0x8004CE48; // high: exact matching asm seeded
+stream_read_le32_0 = 0x8004CE78; // high: exact matching asm seeded; signedness/source identity not yet proven
+stream_read_le32_1 = 0x8004CECC; // high: exact matching asm seeded; distinct source-level candidate
+load_gun_frames = 0x80056AE8; // medium: string/cross-build anchored
+load_gun_tim = 0x80056CBC; // medium: string/cross-build anchored
+load_level_map = 0x800660B8; // high: cross-build room/LEV parser
+init_mainman_player_ecd = 0x8006C5A4; // high: corrected using Virtuoso MainMan evidence

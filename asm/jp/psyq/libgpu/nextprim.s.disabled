@@ -1,0 +1,15 @@
+.set noreorder
+.set noat
+
+.section .text.nextprim,"ax",@progbits
+.balign 4
+
+.globl NextPrim
+NextPrim:
+    .word 0x3c0300ff  # 8006f210
+    .word 0x8c820000  # 8006f214
+    .word 0x3463ffff  # 8006f218
+    .word 0x00431024  # 8006f21c
+    .word 0x3c038000  # 8006f220
+    .word 0x03e00008  # 8006f224
+    .word 0x00431025  # 8006f228

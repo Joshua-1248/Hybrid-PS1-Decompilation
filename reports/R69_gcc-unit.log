@@ -1,5 +1,0 @@
-176 reserved ADPCM filter/shift combinations: no spurious prediction PASS
-524288 modulated and 524288 plain pitch vectors: signed product, wrap, clamp PASS
-Noise ENDX does not force release; normal one-shot still stops PASS
-CD matrix saturation, per-term rounding, capture before CDON PASS
-Over-range positive/negative voice sums saturate before master gain PASS

@@ -1,0 +1,8 @@
+ammo_class,pickup_type,pickup_name,amount,confidence,evidence
+0,21,Ammo Clip,20,high,pickup type 21 calls player_add_ammo(0 20)
+1,20,Armor Piercing Ammo,15,high,pickup type 20 calls player_add_ammo(1 15)
+2,22,Flechette Clip,12,high,pickup type 22 calls player_add_ammo(2 12)
+3,23,Energy Unit,60,high,pickup type 23 calls player_add_ammo(3 60)
+4,30,Micro Missiles,15,high,pickup type 30 calls player_add_ammo(4 15)
+5,31,Dragonfire Missile,1,high,pickup type 31 calls player_add_ammo(5 1)
+6,29,Mine,1,high,pickup type 29 calls player_add_ammo(6 1)

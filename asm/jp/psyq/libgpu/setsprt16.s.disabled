@@ -1,0 +1,13 @@
+.set noreorder
+.set noat
+
+.section .text.setsprt16,"ax",@progbits
+.balign 4
+
+.globl SetSprt16
+SetSprt16:
+    .word 0x24020003  # 8006f400
+    .word 0xa0820003  # 8006f404
+    .word 0x2402007c  # 8006f408
+    .word 0x03e00008  # 8006f40c
+    .word 0xa0820007  # 8006f410

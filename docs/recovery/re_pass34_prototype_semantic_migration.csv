@@ -1,0 +1,10 @@
+subsystem,role,early_proto,alpha_2_1,jp_5_877,jp_name,confidence,evidence
+player_start,reset_count,,0x8003A328,0x80035738,player_starts_reset,high,"clears count; Alpha s16 count vs JP s32"
+player_start,mark_free,,0x8003A338,0x80035744,player_starts_mark_free,high,"same entry availability field and loop semantics"
+player_start,choose_free,,0x8003A3A8,0x8003579C,player_start_choose_free,high,"random/modulo selection; availability; XYZ copy; same diagnostics"
+player_start,choose_auto,,0x8003A510,0x800359A4,player_start_choose_auto,high,"+0x08 auto flag; XYZ copy; same diagnostics"
+player_start,add,,0x8003A644,0x80035AC0,player_start_add,high,"max 8; same fields and overflow diagnostic"
+mainman,initialize_player_ecd,,0x80051570,0x8006C5A4,init_mainman_player_ecd,high,"same MainMan failure diagnostic and player-start/ECD allocation role; retail path simplified"
+model,load_and_inline_relocate,,0x8002D774,0x8002A000,load_model,high,"same Failed/Loaded model diagnostics; Alpha inlines POD relocation later split into model_relocate + load_model"
+level,load_level_map,0x8001E124,0x8004D68C,0x800660B8,load_level_map,high,"same Couldn't read level file diagnostic across early/Alpha/retail; parser role preserved with size reduction"
+level_resources,coordinate_level_resources,0x8001B2B0,0x8002C9AC,0x80028E1C,load_level_resources,high,"same staged map/event/texture/model resource orchestration; prototype diagnostics anchor Loaded map/event data/textures"

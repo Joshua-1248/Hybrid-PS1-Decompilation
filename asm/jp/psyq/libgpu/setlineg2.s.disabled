@@ -1,0 +1,13 @@
+.set noreorder
+.set noat
+
+.section .text.setlineg2,"ax",@progbits
+.balign 4
+
+.globl SetLineG2
+SetLineG2:
+    .word 0x24020004  # 8006f48c
+    .word 0xa0820003  # 8006f490
+    .word 0x24020050  # 8006f494
+    .word 0x03e00008  # 8006f498
+    .word 0xa0820007  # 8006f49c

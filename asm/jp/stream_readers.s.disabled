@@ -1,0 +1,127 @@
+.set noreorder
+.set noat
+
+.section .text.stream_read_s8,"ax",@progbits
+.balign 4
+.globl stream_read_s8
+.type stream_read_s8, @function
+stream_read_s8:
+    .word 0x8c830000  # 8004cdd8
+    .word 0x00000000  # 8004cddc
+    .word 0x24620001  # 8004cde0
+    .word 0xac820000  # 8004cde4
+    .word 0x80620000  # 8004cde8
+    .word 0x03e00008  # 8004cdec
+    .word 0x00000000  # 8004cdf0
+.size stream_read_s8, .-stream_read_s8
+
+.section .text.stream_read_u8,"ax",@progbits
+.balign 4
+.globl stream_read_u8
+.type stream_read_u8, @function
+stream_read_u8:
+    .word 0x8c830000  # 8004cdf4
+    .word 0x00000000  # 8004cdf8
+    .word 0x24620001  # 8004cdfc
+    .word 0xac820000  # 8004ce00
+    .word 0x90620000  # 8004ce04
+    .word 0x03e00008  # 8004ce08
+    .word 0x00000000  # 8004ce0c
+.size stream_read_u8, .-stream_read_u8
+
+.section .text.stream_read_s16le,"ax",@progbits
+.balign 4
+.globl stream_read_s16le
+.type stream_read_s16le, @function
+stream_read_s16le:
+    .word 0x8c850000  # 8004ce10
+    .word 0x00000000  # 8004ce14
+    .word 0x24a20001  # 8004ce18
+    .word 0xac820000  # 8004ce1c
+    .word 0x90a20000  # 8004ce20
+    .word 0x24a30002  # 8004ce24
+    .word 0xac830000  # 8004ce28
+    .word 0x90a30001  # 8004ce2c
+    .word 0x00000000  # 8004ce30
+    .word 0x00031a00  # 8004ce34
+    .word 0x00431025  # 8004ce38
+    .word 0x00021400  # 8004ce3c
+    .word 0x03e00008  # 8004ce40
+    .word 0x00021403  # 8004ce44
+.size stream_read_s16le, .-stream_read_s16le
+
+.section .text.stream_read_u16le,"ax",@progbits
+.balign 4
+.globl stream_read_u16le
+.type stream_read_u16le, @function
+stream_read_u16le:
+    .word 0x8c830000  # 8004ce48
+    .word 0x00000000  # 8004ce4c
+    .word 0x24620001  # 8004ce50
+    .word 0xac820000  # 8004ce54
+    .word 0x90650000  # 8004ce58
+    .word 0x24620002  # 8004ce5c
+    .word 0xac820000  # 8004ce60
+    .word 0x90620001  # 8004ce64
+    .word 0x00000000  # 8004ce68
+    .word 0x00021200  # 8004ce6c
+    .word 0x03e00008  # 8004ce70
+    .word 0x00a21025  # 8004ce74
+.size stream_read_u16le, .-stream_read_u16le
+
+.section .text.stream_read_le32_0,"ax",@progbits
+.balign 4
+.globl stream_read_le32_0
+.type stream_read_le32_0, @function
+stream_read_le32_0:
+    .word 0x8c830000  # 8004ce78
+    .word 0x00000000  # 8004ce7c
+    .word 0x24620001  # 8004ce80
+    .word 0xac820000  # 8004ce84
+    .word 0x90650000  # 8004ce88
+    .word 0x24620002  # 8004ce8c
+    .word 0xac820000  # 8004ce90
+    .word 0x90660001  # 8004ce94
+    .word 0x24620003  # 8004ce98
+    .word 0xac820000  # 8004ce9c
+    .word 0x90670002  # 8004cea0
+    .word 0x24620004  # 8004cea4
+    .word 0xac820000  # 8004cea8
+    .word 0x90620003  # 8004ceac
+    .word 0x00063200  # 8004ceb0
+    .word 0x00a62825  # 8004ceb4
+    .word 0x00073c00  # 8004ceb8
+    .word 0x00a72825  # 8004cebc
+    .word 0x00021600  # 8004cec0
+    .word 0x03e00008  # 8004cec4
+    .word 0x00a21025  # 8004cec8
+.size stream_read_le32_0, .-stream_read_le32_0
+
+.section .text.stream_read_le32_1,"ax",@progbits
+.balign 4
+.globl stream_read_le32_1
+.type stream_read_le32_1, @function
+stream_read_le32_1:
+    .word 0x8c830000  # 8004cecc
+    .word 0x00000000  # 8004ced0
+    .word 0x24620001  # 8004ced4
+    .word 0xac820000  # 8004ced8
+    .word 0x90650000  # 8004cedc
+    .word 0x24620002  # 8004cee0
+    .word 0xac820000  # 8004cee4
+    .word 0x90660001  # 8004cee8
+    .word 0x24620003  # 8004ceec
+    .word 0xac820000  # 8004cef0
+    .word 0x90670002  # 8004cef4
+    .word 0x24620004  # 8004cef8
+    .word 0xac820000  # 8004cefc
+    .word 0x90620003  # 8004cf00
+    .word 0x00063200  # 8004cf04
+    .word 0x00a62825  # 8004cf08
+    .word 0x00073c00  # 8004cf0c
+    .word 0x00a72825  # 8004cf10
+    .word 0x00021600  # 8004cf14
+    .word 0x03e00008  # 8004cf18
+    .word 0x00a21025  # 8004cf1c
+.size stream_read_le32_1, .-stream_read_le32_1
+

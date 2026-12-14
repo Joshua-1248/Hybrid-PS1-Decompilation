@@ -1,0 +1,14 @@
+.set noreorder
+.set noat
+
+.section .text.termprim,"ax",@progbits
+.balign 4
+
+.globl TermPrim
+TermPrim:
+    .word 0x3c0300ff  # 8006f2e4
+    .word 0x8c820000  # 8006f2e8
+    .word 0x3463ffff  # 8006f2ec
+    .word 0x00431025  # 8006f2f0
+    .word 0x03e00008  # 8006f2f4
+    .word 0xac820000  # 8006f2f8
