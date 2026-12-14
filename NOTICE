@@ -1,0 +1,36 @@
+Hybrid PS1 Decompilation - NOTICE
+=================================
+
+This is an unofficial clean-room-style reverse-engineering / matching-
+decompilation research project for the PlayStation game Hybrid / Psalm 69.
+It is not affiliated with, endorsed by, or sponsored by the original game
+publisher, developer, Sony Computer Entertainment, or any current rights holder.
+
+Original game
+-------------
+Hybrid / Psalm 69 and the original PlayStation program and assets are the work
+of their respective original developers, publishers, and copyright holders.
+MotiveTime / Elite development-era authorship and credit strings preserved in
+the binaries are treated as historical provenance and are not claimed by this
+project.
+
+Sony / Psy-Q
+------------
+The project identifies and reconstructs interfaces and routines associated with
+Sony PlayStation Psy-Q libraries where supported by binary evidence and public
+research. No Sony Psy-Q SDK/compiler binary is distributed in this repository.
+Psy-Q names and interfaces remain associated with their original owners.
+
+Binary policy
+-------------
+No retail or prototype Hybrid/Psalm 69 executable is intended to be committed.
+No historical Sony compiler archive, extracted compiler executable, QEMU helper,
+or extracted copyrighted game asset is intended to be committed. The build and
+verification flow requires the user to supply required external binaries locally.
+
+Provenance
+----------
+Where public reverse-engineering projects or SDK research were used to
+corroborate symbol identities or behavior, this repository records that fact in
+THIRD_PARTY_NOTICES.md and in pass-specific provenance notes. Such references
+are evidence sources; their code is not silently relicensed as project code.
