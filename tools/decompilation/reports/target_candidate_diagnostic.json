@@ -1,0 +1,68 @@
+{
+  "compiler": "modern Clang MIPS-I -O2; no historical cc1 executed",
+  "gp_startup": "0x8009d054",
+  "gp_offsets": {
+    "entity_free_count": "0x1574",
+    "draw_angle": "0x1768",
+    "draw_shade": "0x17a0"
+  },
+  "results": [
+    {
+      "target": "auto_func_80023818",
+      "target_address": "0x80023818",
+      "candidate_address": "0x80023818",
+      "address_correct": true,
+      "expected_bytes": 636,
+      "candidate_bytes": 760,
+      "expected_sha256": "159cf24697c113eed5ad871e0d2e39e16273bc76f8d6fd78908883023775baef",
+      "candidate_sha256": "c096a6632dc6d25932b6fa4202ac628fbe567bb3528fee286952fe30e14fc939",
+      "exact_bytes_at_address": false,
+      "positional_word_distance": 189,
+      "aligned_edit_word_count": 226,
+      "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+    },
+    {
+      "target": "split_8003372c",
+      "target_address": "0x8003372c",
+      "candidate_address": "0x8003372c",
+      "address_correct": true,
+      "expected_bytes": 756,
+      "candidate_bytes": 816,
+      "expected_sha256": "ff07d881ed3e7c9e2e5a85b23d7df53340d98fe7bf652bc93ee84836fa87fab4",
+      "candidate_sha256": "de018d62d94439c1a1c2104a03f0f5cd993e317beda85442ee21ce845701f567",
+      "exact_bytes_at_address": false,
+      "positional_word_distance": 200,
+      "aligned_edit_word_count": 300,
+      "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+    },
+    {
+      "target": "split_80033dd0",
+      "target_address": "0x80033dd0",
+      "candidate_address": "0x80033dd0",
+      "address_correct": true,
+      "expected_bytes": 432,
+      "candidate_bytes": 544,
+      "expected_sha256": "67c6e9a75382d689bb969e2ab8583f1d5064f5fd6a9517b5d5827ae7df709fe5",
+      "candidate_sha256": "fb6b8c1b759c5902e073971ae04100f6fe012ec41073a016c29ddab8465051c8",
+      "exact_bytes_at_address": false,
+      "positional_word_distance": 131,
+      "aligned_edit_word_count": 198,
+      "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+    },
+    {
+      "target": "split_800354c0",
+      "target_address": "0x800354c0",
+      "candidate_address": "0x800354c0",
+      "address_correct": true,
+      "expected_bytes": 632,
+      "candidate_bytes": 792,
+      "expected_sha256": "871c398b6d837d2455e74157b05c426f488c7ebe68905627256304dd6cb9b68f",
+      "candidate_sha256": "54742cca67807bc8716d52564d3330879ac71ef9c3ca7235b28e5b3e63895fe5",
+      "exact_bytes_at_address": false,
+      "positional_word_distance": 193,
+      "aligned_edit_word_count": 268,
+      "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+    }
+  ],
+  "scope": "Target ABI diagnostic only; no new C promotions."
+}

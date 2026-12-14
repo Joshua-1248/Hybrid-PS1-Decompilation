@@ -1,0 +1,7 @@
+All 50 fixed gain/readback registers PASS
+Linear increase/decrease, negative phase, zero-waveform voice sweep PASS
+Fractional clock and all-ones rate hold PASS
+Exponential threshold and decrease PASS
+Mid-sweep snapshot preserves rate clock and current level PASS
+R69 audio section migration (885040 bytes) PASS
+Current main volume write affects actual mix PASS

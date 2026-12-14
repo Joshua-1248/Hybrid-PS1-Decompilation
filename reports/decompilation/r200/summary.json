@@ -1,0 +1,222 @@
+{
+  "revision": "R200",
+  "baseline": "R199",
+  "baseline_sha256": "789aa085427c42c3815457666d6abe77236ea8185ec1add3835e91d7857bb72d",
+  "matching_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "new_exact_functions": 0,
+  "attempts": 77,
+  "counts": {
+    "nonmatching": 75,
+    "failed": 2
+  },
+  "drafts": [
+    {
+      "name": "CdGetToc2",
+      "source": "tools/decompilation/target_candidates/r200/CdGetToc2/target10/CdGetToc2.c",
+      "expected_bytes": 548,
+      "candidate_bytes": 548,
+      "aligned_edit_word_count": 14,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80081818",
+      "status": "nonmatching",
+      "description": "CD table of contents and track addresses",
+      "variant": "target10"
+    },
+    {
+      "name": "auto_func_80023bcc",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_80023bcc/symbol_o2/auto_func_80023bcc.c",
+      "expected_bytes": 1196,
+      "candidate_bytes": 1204,
+      "aligned_edit_word_count": 193,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80023bcc",
+      "status": "nonmatching",
+      "description": "Gameplay reset and per-type resource allocation",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_func_80049984",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_80049984/symbol_o2/auto_func_80049984.c",
+      "expected_bytes": 960,
+      "candidate_bytes": 928,
+      "aligned_edit_word_count": 157,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80049984",
+      "status": "nonmatching",
+      "description": "Two-choice menu and controller input",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_func_80049d44",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_80049d44/symbol_o2/auto_func_80049d44.c",
+      "expected_bytes": 1164,
+      "candidate_bytes": 1180,
+      "aligned_edit_word_count": 167,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80049d44",
+      "status": "nonmatching",
+      "description": "Eight-row menu and option adjustment",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_func_8004b1ac",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_8004b1ac/nv_o2/auto_func_8004b1ac.c",
+      "expected_bytes": 1012,
+      "candidate_bytes": 980,
+      "aligned_edit_word_count": 167,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8004b1ac",
+      "status": "nonmatching",
+      "description": "Eleven-row menu and selection state",
+      "variant": "nv_o2"
+    },
+    {
+      "name": "auto_func_80052668",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_80052668/symbol_o2/auto_func_80052668.c",
+      "expected_bytes": 920,
+      "candidate_bytes": 928,
+      "aligned_edit_word_count": 74,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80052668",
+      "status": "nonmatching",
+      "description": "Memory-card load menu and error flow",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_func_8005a27c",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_8005a27c/nv_o1/auto_func_8005a27c.c",
+      "expected_bytes": 876,
+      "candidate_bytes": 852,
+      "aligned_edit_word_count": 76,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005a27c",
+      "status": "nonmatching",
+      "description": "Scrolling wide-text display",
+      "variant": "nv_o1"
+    },
+    {
+      "name": "auto_func_8005c4cc",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_8005c4cc/nv_o2/auto_func_8005c4cc.c",
+      "expected_bytes": 756,
+      "candidate_bytes": 736,
+      "aligned_edit_word_count": 112,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005c4cc",
+      "status": "nonmatching",
+      "description": "Numbered scrollable text display",
+      "variant": "nv_o2"
+    },
+    {
+      "name": "auto_func_8005d12c",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_8005d12c/symbol_o2/auto_func_8005d12c.c",
+      "expected_bytes": 1040,
+      "candidate_bytes": 1052,
+      "aligned_edit_word_count": 115,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005d12c",
+      "status": "nonmatching",
+      "description": "Timed menu and inactivity handling",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_func_800692e4",
+      "source": "tools/decompilation/target_candidates/r200/auto_func_800692e4/symbol_o2/auto_func_800692e4.c",
+      "expected_bytes": 1028,
+      "candidate_bytes": 1052,
+      "aligned_edit_word_count": 85,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800692e4",
+      "status": "nonmatching",
+      "description": "Sound/sequence slot allocation and initialization",
+      "variant": "symbol_o2"
+    },
+    {
+      "name": "auto_large_80061ffc",
+      "source": "tools/decompilation/target_candidates/r200/auto_large_80061ffc/nv_o2/auto_large_80061ffc.c",
+      "expected_bytes": 1160,
+      "candidate_bytes": 1236,
+      "aligned_edit_word_count": 308,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80061ffc",
+      "status": "nonmatching",
+      "description": "Fixed-point quadrilateral edge intersection",
+      "variant": "nv_o2"
+    },
+    {
+      "name": "xbuild_8001b448",
+      "source": "tools/decompilation/target_candidates/r200/xbuild_8001b448/o2/xbuild_8001b448.c",
+      "expected_bytes": 684,
+      "candidate_bytes": 648,
+      "aligned_edit_word_count": 100,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8001b448",
+      "status": "nonmatching",
+      "description": "Memory-card directory and icon/header listing",
+      "variant": "o2"
+    }
+  ],
+  "draft_retail_bytes": 11344,
+  "inventory_filter": "No dedicated candidate found in R189\u2013R199 candidate directories or existing semantic drafts by filename; prior R188 M2C drafts used. Not proof of absence of historical research.",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "behavioral_validation": false,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173"
+}

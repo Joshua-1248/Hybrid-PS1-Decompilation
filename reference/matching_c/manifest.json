@@ -1,0 +1,429 @@
+{
+  "runtime_revision": "R173",
+  "decompilation_revision": "R197",
+  "base_archive_sha256": "03d9fdee741c7a349ebd0430006dfefaf10dfa12383bb089efaa63e616aa5e21",
+  "baseline": {
+    "c_ranges": 1126,
+    "asm_ranges": 256,
+    "c_bytes": 229424,
+    "asm_bytes": 229364,
+    "code_bytes": 458788,
+    "percent": 50.006538967889306
+  },
+  "merged_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "reported_r183_inventory": {
+    "c_ranges": 1131,
+    "asm_ranges": 251,
+    "c_bytes": 230716,
+    "asm_bytes": 228072,
+    "code_bytes": 458788,
+    "percent": 50.28815051832219
+  },
+  "new_matching_functions": [
+    {
+      "name": "xbuild_8005defc",
+      "revision": 182,
+      "start": "0x8005DEFC",
+      "end": "0x8005E040",
+      "bytes": 324,
+      "source": "reference/matching_c/xbuild_8005defc.c",
+      "source_sha256": "332606db972df7ca8f7f5da91caa97fee1eefa0938d617f1489ed001e197c107",
+      "linked_script": "reference/matching_c/xbuild_8005defc.ld",
+      "retail_sha256": "1475a8aa1ea48730989fe313005939f034bc84f0fc6fa351b4287dd6a2d54969",
+      "report": "reports/decompilation/r182/xbuild_8005defc.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2"
+      ]
+    },
+    {
+      "name": "gte_nclip_positive",
+      "revision": 182,
+      "start": "0x80029D6C",
+      "end": "0x80029DA4",
+      "bytes": 56,
+      "source": "reference/matching_c/gte_nclip_positive.c",
+      "source_sha256": "2c56322e445cfecd48329666ca346dcdc814173bccc028ecfc4b46e6a97dca90",
+      "linked_script": "reference/matching_c/gte_nclip_positive.ld",
+      "retail_sha256": "12a75348254e0d738a0deb8918aa4015a0a1451089bb584af10110b24b9495c7",
+      "report": "reports/decompilation/r182/gte_nclip_positive.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2"
+      ]
+    },
+    {
+      "name": "xbuild_80020128",
+      "revision": 183,
+      "start": "0x80020128",
+      "end": "0x800202F8",
+      "bytes": 464,
+      "source": "reference/matching_c/xbuild_80020128.c",
+      "source_sha256": "f00840cf600a9451fc0e0440ad2bf0e5730068785a72012534081b647fd8d7cf",
+      "linked_script": "reference/matching_c/xbuild_80020128.ld",
+      "retail_sha256": "5a5b84f2b49193db81408f204f3c8f7c32f823412930d695b54bcc0d48df43a6",
+      "report": "reports/decompilation/r183/xbuild_80020128.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2"
+      ]
+    },
+    {
+      "name": "split_8003207c",
+      "revision": 183,
+      "start": "0x8003207C",
+      "end": "0x8003213C",
+      "bytes": 192,
+      "source": "reference/matching_c/split_8003207c.c",
+      "source_sha256": "806fce3aa9b05ad73a8d5d5e35e85cd87d0201b3bab5eeb28a579a85511640f3",
+      "linked_script": "reference/matching_c/split_8003207c.ld",
+      "retail_sha256": "2e82197fe8bb821cf57bfa2c78cdff56e8c5d6feb04eb370eee8dd4c948f5c97",
+      "report": "reports/decompilation/r183/split_8003207c.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ]
+    },
+    {
+      "name": "model_pipeline_p37_000",
+      "revision": 184,
+      "start": "0x8002A0FC",
+      "end": "0x8002A1FC",
+      "bytes": 256,
+      "source": "reference/matching_c/model_pipeline_p37_000.c",
+      "source_sha256": "92204eb0ad5889ea8688397de00e67a0d53c7884a8681d9ee1b4104872509722",
+      "linked_script": "reference/matching_c/model_pipeline_p37_000.ld",
+      "retail_sha256": "4936f39be78255041ddf084def57ecf47d3002c5844db17b8eb4f3a0721f1aee",
+      "report": "reports/decompilation/r184/model_pipeline_p37_000.json",
+      "classification": "exact C with fixed GP-relative global aliases and empty compiler constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "xbuild_8006e85c",
+      "revision": 184,
+      "start": "0x8006E85C",
+      "end": "0x8006E87C",
+      "bytes": 32,
+      "source": "reference/matching_c/xbuild_8006e85c.c",
+      "source_sha256": "4bb625c54194da343df1657350068369968dc6c2768dc1babaaddcf34beac813",
+      "linked_script": "reference/matching_c/xbuild_8006e85c.ld",
+      "retail_sha256": "7c5febbc8fceb4e4b3065c8276416832651867316006f05c53e0a20b893d522d",
+      "report": "reports/decompilation/r184/xbuild_8006e85c.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "xbuild_8006e72c",
+      "revision": 184,
+      "start": "0x8006E72C",
+      "end": "0x8006E74C",
+      "bytes": 32,
+      "source": "reference/matching_c/xbuild_8006e72c.c",
+      "source_sha256": "814ecbb2f9b35bd94cf29b1fd90f538abdff2db89bbafde64e7e7eca4d26b90a",
+      "linked_script": "reference/matching_c/xbuild_8006e72c.ld",
+      "retail_sha256": "2f228789930df0a6d6db76e145ba3301694d7c01b9df2dbf45d2f48ad7aaee1e",
+      "report": "reports/decompilation/r184/xbuild_8006e72c.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "xbuild_8006e6cc",
+      "revision": 185,
+      "start": "0x8006E6CC",
+      "end": "0x8006E6FC",
+      "bytes": 48,
+      "source": "reference/matching_c/xbuild_8006e6cc.c",
+      "source_sha256": "20da54b4db14744b44f8a5e9e16136a6c889b102341aace0cc2770f78e681649",
+      "linked_script": "reference/matching_c/xbuild_8006e6cc.ld",
+      "retail_sha256": "095799477a23b46afa40d99dc027e7ef467cd14b8e135234d7e5b5c9ebc07883",
+      "report": "reports/decompilation/r185/xbuild_8006e6cc.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "xbuild_8006e6fc",
+      "revision": 185,
+      "start": "0x8006E6FC",
+      "end": "0x8006E72C",
+      "bytes": 48,
+      "source": "reference/matching_c/xbuild_8006e6fc.c",
+      "source_sha256": "c1383cac4a93c488c08edfdcdef39ebb93510ac4cd5a70ba21c4c6da65f9309e",
+      "linked_script": "reference/matching_c/xbuild_8006e6fc.ld",
+      "retail_sha256": "32169d0ce375b3a1a24a5beadfd11cd857ce0a89d610ddf3a1f3855fa6ed34f6",
+      "report": "reports/decompilation/r185/xbuild_8006e6fc.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "set_geom_offset",
+      "revision": 185,
+      "start": "0x8006E87C",
+      "end": "0x8006E894",
+      "bytes": 24,
+      "source": "reference/matching_c/set_geom_offset.c",
+      "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+      "linked_script": "reference/matching_c/set_geom_offset.ld",
+      "retail_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+      "report": "reports/decompilation/r185/set_geom_offset.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "auto_func_8001a85c",
+      "revision": 190,
+      "start": "0x8001A85C",
+      "end": "0x8001A9F0",
+      "bytes": 404,
+      "source": "reference/matching_c/auto_func_8001a85c.c",
+      "source_sha256": "75c3dfcf3c1c7439de0b1ca5682ab3b8a85c6361ee1b535f7e64a891f330e80d",
+      "linked_script": "reference/matching_c/auto_func_8001a85c.ld",
+      "retail_sha256": "ed35ac3940b8c3bf5fa5e27dc82f76f907981a67b33076c3b9477a6e6b9b9dfc",
+      "report": "reports/decompilation/r190/auto_func_8001a85c.json",
+      "classification": "exact C with empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 8
+    },
+    {
+      "name": "split_8003abbc",
+      "revision": 190,
+      "start": "0x8003ABBC",
+      "end": "0x8003ACC4",
+      "bytes": 264,
+      "source": "reference/matching_c/split_8003abbc.c",
+      "source_sha256": "8f9bdc9002bc10351b0214dc1de4e7a7b7b40b2b44f20d721caa8660e57ac28d",
+      "linked_script": "reference/matching_c/split_8003abbc.ld",
+      "retail_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+      "report": "reports/decompilation/r190/split_8003abbc.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "xbuild_80020410",
+      "revision": 190,
+      "start": "0x80020410",
+      "end": "0x800205F0",
+      "bytes": 480,
+      "source": "reference/matching_c/xbuild_80020410.c",
+      "source_sha256": "16be8cc5da451c51bcfb048b40a2f9c643122de0c9babf98f395bab9e27c3f55",
+      "linked_script": "reference/matching_c/xbuild_80020410.ld",
+      "retail_sha256": "04aca6184a132a2e11090c2494a8114c05260657fed465351d0f4f935a0ea6ca",
+      "report": "reports/decompilation/r190/xbuild_80020410.json",
+      "classification": "exact C with GTE hardware intrinsics",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "world_debug_label_render",
+      "revision": 191,
+      "start": "0x8002E584",
+      "end": "0x8002E664",
+      "bytes": 224,
+      "source": "reference/matching_c/world_debug_label_render.c",
+      "source_sha256": "1362bbe153b1db4927021d355cf478fbae36e29f9f4c5ae4fc907929cf459fcd",
+      "linked_script": "reference/matching_c/world_debug_label_render.ld",
+      "retail_sha256": "a48e47a2f723698ca76a9ce922f226e8075eb65681811da526c106604a5f0989",
+      "report": "reports/decompilation/r191/world_debug_label_render.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "room_render_gte_setup",
+      "revision": 192,
+      "start": "0x8002F7F4",
+      "end": "0x8002F918",
+      "bytes": 292,
+      "source": "reference/matching_c/room_render_gte_setup.c",
+      "source_sha256": "c23d89b2c67c04dacab4d7247141426679f7a43a8f1898e410a0be4ae4ca7df8",
+      "linked_script": "reference/matching_c/room_render_gte_setup.ld",
+      "retail_sha256": "4cea240a0532ece0a42c8f2b8f1d14088fba783ab561b4979f2bfff2c7443882",
+      "report": "reports/decompilation/r192/room_render_gte_setup.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "gpu_emit_world_line",
+      "revision": 192,
+      "start": "0x8002E664",
+      "end": "0x8002E7FC",
+      "bytes": 408,
+      "source": "reference/matching_c/gpu_emit_world_line.c",
+      "source_sha256": "d319175f5d3ca696f0f6bb9457e8368af17c9a2258a87e80e902a9ab03d2527b",
+      "linked_script": "reference/matching_c/gpu_emit_world_line.ld",
+      "retail_sha256": "344cd030048933fabfc935a713fbf9231bc9ec22a1466f750af5256cf08227ee",
+      "report": "reports/decompilation/r192/gpu_emit_world_line.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "gpu_project_emit_poly_f4_marker",
+      "revision": 193,
+      "start": "0x8002FA1C",
+      "end": "0x8002FB88",
+      "bytes": 364,
+      "source": "reference/matching_c/gpu_project_emit_poly_f4_marker.c",
+      "source_sha256": "5ae8703d1fe149a55afd1f2333ef75e32b1397ad5646156904de278247502cf2",
+      "linked_script": "reference/matching_c/gpu_project_emit_poly_f4_marker.ld",
+      "retail_sha256": "5cc819d971a20a667e14cb2c5f5986d2b708802b9d527dcbb543f3ba387d6d6d",
+      "report": "reports/decompilation/r193/gpu_project_emit_poly_f4_marker.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "gpu_project_emit_line_f2",
+      "revision": 194,
+      "start": "0x8002FB88",
+      "end": "0x8002FD7C",
+      "bytes": 500,
+      "source": "reference/matching_c/gpu_project_emit_line_f2.c",
+      "source_sha256": "1a85e4fec3723e5604f400be63825019060d3f823f733835e35027ff8cd8fe39",
+      "linked_script": "reference/matching_c/gpu_project_emit_line_f2.ld",
+      "retail_sha256": "388d93a5df93bc012d4a6d972fe2fc65c66c3f3bd038b2c01d9a9439ba1e5f20",
+      "report": "reports/decompilation/r194/gpu_project_emit_line_f2.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "auto_func_8001fda4",
+      "revision": 195,
+      "start": "0x8001FDA4",
+      "end": "0x8001FF94",
+      "bytes": 496,
+      "source": "reference/matching_c/auto_func_8001fda4.c",
+      "source_sha256": "2c7cd2d7a92ab7c074f0077009d4c17eaf5d1b12ea777e69f701fe853226eed8",
+      "linked_script": "reference/matching_c/auto_func_8001fda4.ld",
+      "retail_sha256": "f70a06b76b10238af09207dd1d8a39e2e89fc27e6b8909a420ea14d563d8bb8b",
+      "report": "reports/decompilation/r195/auto_func_8001fda4.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "xbuild_8005fb0c",
+      "revision": 195,
+      "start": "0x8005FB0C",
+      "end": "0x8005FCA4",
+      "bytes": 408,
+      "source": "reference/matching_c/xbuild_8005fb0c.c",
+      "source_sha256": "863f9968ebd5cdba0c790a87ce9b0b2169e5ec06a2b3ced5f49286be8439ce8c",
+      "linked_script": "reference/matching_c/xbuild_8005fb0c.ld",
+      "retail_sha256": "dfbbd563ff8acdf415ea7637a5c7ddc2efa04f9cde6a8cfdabe98715b9070413",
+      "report": "reports/decompilation/r196/xbuild_8005fb0c.json",
+      "classification": "exact C with GTE hardware intrinsics and empty register constraints",
+      "compiler_flags": [
+        "-O2",
+        "-G0",
+        "-fno-cse-follow-jumps"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "gpu_emit_clipped_poly_ft4",
+      "revision": 197,
+      "start": "0x8002FD7C",
+      "end": "0x8002FFDC",
+      "bytes": 608,
+      "source": "reference/matching_c/gpu_emit_clipped_poly_ft4.c",
+      "source_sha256": "4291c9625b7b5ae81869083dae14903cc01e5282e751dbd18b9869066aa21c10",
+      "linked_script": "reference/matching_c/gpu_emit_clipped_poly_ft4.ld",
+      "retail_sha256": "a101f94d1e0efc8636bbaef54d6f7a746d585309164dd96f5918c9d7a7e27a8b",
+      "report": "reports/decompilation/r197/gpu_emit_clipped_poly_ft4.json",
+      "classification": "exact C with empty compiler register and memory constraints; no GTE or handwritten instructions",
+      "compiler_flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    }
+  ],
+  "missing_exact_source": [],
+  "unmatched_candidates": {
+    "count": 7,
+    "bytes": 4212,
+    "status": "not exact; preserved R180 versions",
+    "paths": [
+      "tools/decompilation/c89_render_candidates",
+      "tools/decompilation/target_candidates"
+    ]
+  },
+  "runtime_layout": "reference/jp_layout.csv",
+  "decompilation_layout": "reference/jp_layout_decomp.csv",
+  "historical_reported_layout": "reference/jp_layout_R183_reported.csv",
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "fresh_historical_compilation": true,
+  "restored_source": [
+    {
+      "name": "model_pipeline_p37_000",
+      "original_revision": 181,
+      "reconstructed_revision": 184,
+      "bytes": 256,
+      "note": "independently reconstructed from authenticated retail and verified exactly; original R181 source archive still unavailable"
+    }
+  ],
+  "previous_cumulative_archive_sha256": "84aaa71496f2625413cf2c9f35861548920744a85ed52b9642224155d694084e"
+}

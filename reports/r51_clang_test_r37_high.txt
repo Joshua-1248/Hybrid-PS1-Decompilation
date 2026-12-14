@@ -1,0 +1,52 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL enhanced triangle parity mismatch at 16,9; retaining CPU enhanced rasterizer.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL compact enhanced parity mismatch; retaining CPU enhanced rasterizer.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+CPU enhanced GP0 sequence hashes 112 PASS
+GL enhanced GP0 sequence hashes 112 PASS
+enhanced gpu=122 checks=100 failures=0 bytes=64627048
+mixed enhanced/CPU fallback: exact full frame and VRAM PASS
+corrupted first enhanced result: CPU oracle preserved PASS
+malformed verified enhanced result: CPU fallback preserves full frame PASS
+corrupted first compact span result: whole-rectangle CPU oracle preserved PASS
+1920x1440 native-grid and True Color plus tagged perspective compute and subpixel/seam CPU fallback: 5 exact frame hashes PASS
+enhanced compute override leaves native OpenGL available PASS
+active enhanced True Color quicksave/restore: exact full display and native VRAM; next frame replay PASS
+enhanced-to-native compute transition: identical VRAM to CPU PASS
+exact half-step interpolation ties, clipped gradient and winding reversal PASS
+CPU color=0 rep=0 frames=20 fps=138.667 ms=7.212 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=1 frames=20 fps=135.848 ms=7.361 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=2 frames=20 fps=138.685 ms=7.211 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 median 138.667 FPS 7.212 ms
+CPU color=1 rep=0 frames=20 fps=103.399 ms=9.671 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=1 frames=20 fps=109.694 ms=9.116 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=2 frames=20 fps=113.189 ms=8.835 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 median 109.694 FPS 9.116 ms
+GL color=0 rep=0 frames=20 fps=69.608 ms=14.366 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=1 frames=20 fps=71.696 ms=13.948 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=2 frames=20 fps=70.799 ms=14.124 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 median 70.799 FPS 14.124 ms
+GL color=1 rep=0 frames=20 fps=61.673 ms=16.215 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=1 frames=20 fps=51.115 ms=19.564 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=2 frames=20 fps=53.477 ms=18.700 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 median 53.477 FPS 18.700 ms
+enhanced benchmark commits=1630 checks=20 failures=0 bytes=436815832
+compact benchmark draws=1630 checks=6 saved_bytes=550272128
+destination benchmark draws=540 upload_bytes=74143448 checks=12

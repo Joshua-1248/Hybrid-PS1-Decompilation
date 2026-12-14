@@ -1,0 +1,12 @@
+gcc gl=0 matrix: 64/64 identical display and native VRAM hashes
+gcc gl=0 timed 960x720: 10/10 identical display and native VRAM hashes
+gcc gl=0 timed 1920x1440: 3/3 identical display and native VRAM hashes
+gcc gl=1 matrix: 64/64 identical display and native VRAM hashes
+gcc gl=1 timed 960x720: 10/10 identical display and native VRAM hashes
+gcc gl=1 timed 1920x1440: 3/3 identical display and native VRAM hashes
+clang gl=0 matrix: 64/64 identical display and native VRAM hashes
+clang gl=0 timed 960x720: 10/10 identical display and native VRAM hashes
+clang gl=0 timed 1920x1440: 3/3 identical display and native VRAM hashes
+clang gl=1 matrix: 64/64 identical display and native VRAM hashes
+clang gl=1 timed 960x720: 10/10 identical display and native VRAM hashes
+clang gl=1 timed 1920x1440: 3/3 identical display and native VRAM hashes

@@ -1,0 +1,33 @@
+{
+  "baseline": "Hybrid_PC_R93_SKIP_INTRO_SOURCE_LINUX_GCC_CLANG.zip",
+  "unchanged_existing_files": 2108,
+  "modified_existing_files": [
+    "Makefile",
+    "README.md",
+    "decomp_drafts/README.md"
+  ],
+  "added_files": [
+    "decomp_drafts/ecd_geometry_8002c768.c",
+    "decomp_drafts/ecd_vertical_8002d760.c",
+    "reports/R94_RELEASE_NOTES.md",
+    "reports/R94_compiler_preflight.json",
+    "reports/R94_decomp_inventory/rendering_address_window.csv",
+    "reports/R94_decomp_inventory/summary.json",
+    "reports/R94_decomp_inventory/unmatched_asm.csv",
+    "reports/r94_clang_ecd_full.log",
+    "reports/r94_clang_vertical.log",
+    "reports/r94_gcc_ecd_full.log",
+    "reports/r94_gcc_vertical.log",
+    "tests/test_r94_ecd_full.c",
+    "tests/test_r94_vertical.c",
+    "tools/decomp_compiler_preflight.py",
+    "tools/decomp_inventory.py",
+    "reports/R94_SOURCE_INTEGRITY.json"
+  ],
+  "removed_files": [],
+  "binary_sha256": {
+    "bin/hybrid_pc_gcc": "c95e89bbc4986a7868465475b4184ccec26dc458400c16f54eacd71a1983e671",
+    "bin/hybrid_pc_clang": "c9fd60b385224eed92d76b77318e0c97d8efba3fc5c05b49809be22833cfa647"
+  },
+  "note": "Integrity report itself is an added file. Production binaries and source retained from R93."
+}

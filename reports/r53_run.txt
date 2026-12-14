@@ -1,0 +1,16 @@
+gcc test_r52_schedule_fault 0
+gcc test_r52_quad_schedule 0
+gcc test_r37_high 0
+gcc test_r40_blend 0
+gcc test_r42_perspective 0
+gcc startup 0 0
+gcc startup 1 0
+gcc retail 0
+clang test_r52_schedule_fault 0
+clang test_r52_quad_schedule 0
+clang test_r37_high 0
+clang test_r40_blend 0
+clang test_r42_perspective 0
+clang startup 0 0
+clang startup 1 0
+clang retail 0

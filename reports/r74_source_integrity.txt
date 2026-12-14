@@ -1,0 +1,31 @@
+1779 unchanged, 12 modified, 15 added, 0 removed
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/micro_ops.h
+src/controls.c
+src/controls.h
+src/frontend.c
+src/gte.c
+src/main.c
+src/pc_menu.c
+src/runtime.c
+Added:
+new/render_distance.h
+tests/test_r74_distance.c
+reports/R74_RELEASE_NOTES.md
+reports/r74_binary_sha256.txt
+reports/r74_source_integrity.txt
+reports/r74_gcc_build.txt
+reports/r74_gcc_extra_build.txt
+reports/r74_gcc_tests.txt
+reports/r74_gcc_legacy.txt
+reports/r74_gcc_preferences.txt
+reports/r74_clang_build.txt
+reports/r74_clang_extra_build.txt
+reports/r74_clang_tests.txt
+reports/r74_clang_legacy.txt
+reports/r74_clang_preferences.txt
+Original reference, generated sources and tools byte-identical.

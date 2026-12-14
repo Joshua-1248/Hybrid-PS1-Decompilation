@@ -1,0 +1,16 @@
+{
+  "target": "stream_read_u8",
+  "target_address": "0x8004cdf4",
+  "candidate_address": "0x8004cdf4",
+  "address_correct": true,
+  "expected_bytes": 28,
+  "candidate_bytes": 28,
+  "expected_sha256": "01ec0739cacef50a0b68672335d1a78fe7ef7d29ffabab404727de4fef0a66f9",
+  "candidate_sha256": "01ec0739cacef50a0b68672335d1a78fe7ef7d29ffabab404727de4fef0a66f9",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+}

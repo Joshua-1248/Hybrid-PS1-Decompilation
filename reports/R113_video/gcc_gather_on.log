@@ -1,0 +1,35 @@
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+retail mode=0 frames=24 elapsed_ms=358.031 avg_ms=14.918 GL_reads=0 resident_downloads=0 resident_bytes=0 direct=0 triangles=0 raster=0 blocks=0 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=0 uploads=0 cache_hits=0
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=0 texture_skipped_bytes=0 texture_invalidations=0
+compute_barriers=0 barriers_saved=0 uniform_updates=0 uniform_saved=0
+rect_batches=0 rect_triangles=0
+native_run_triangles=0 runs=0 bytes=0 replays=0
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=4272 CPU_enhanced_box_pixels=35069067 CPU_native_loops=595 CPU_precise_loops=3677
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+retail mode=1 frames=24 elapsed_ms=407.822 avg_ms=16.993 GL_reads=11 resident_downloads=0 resident_bytes=0 direct=0 triangles=0 raster=0 blocks=0 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=549272 uploads=3 cache_hits=3
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=0 texture_skipped_bytes=0 texture_invalidations=0
+compute_barriers=0 barriers_saved=0 uniform_updates=0 uniform_saved=0
+rect_batches=0 rect_triangles=0
+native_run_triangles=0 runs=0 bytes=0 replays=0
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=4260 CPU_enhanced_box_pixels=29504907 CPU_native_loops=595 CPU_precise_loops=3677
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+retail mode=2 frames=24 elapsed_ms=920.972 avg_ms=38.374 GL_reads=191 resident_downloads=0 resident_bytes=0 direct=24 triangles=4272 raster=244 blocks=47986 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=2097152 uploads=16 cache_hits=46446
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=9385312 texture_skipped_bytes=80277504 texture_invalidations=383
+compute_barriers=3936 barriers_saved=92 uniform_updates=13432 uniform_saved=16494
+rect_batches=0 rect_triangles=0
+native_run_triangles=3509 runs=191 bytes=11481488 replays=0
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=0 CPU_enhanced_box_pixels=0 CPU_native_loops=595 CPU_precise_loops=168

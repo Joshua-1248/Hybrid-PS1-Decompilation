@@ -1,0 +1,4 @@
+R33 archive: 110 source/build-input members unchanged and verified against R33 compiled tree.
+Changed source members: new/gl_primitives.c, new/gl_primitives.h, tests/test_r33_gl.c.
+All src/, reference/, tools/, Makefile and generated original AOT/optional micro C identical.
+Both compiler builds incrementally recompiled changed host module and dependent units and relinked, reusing unchanged R33 objects.

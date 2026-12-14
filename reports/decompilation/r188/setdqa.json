@@ -1,0 +1,26 @@
+{
+  "name": "setdqa",
+  "size": 12,
+  "status": "exact",
+  "target": "setdqa",
+  "target_address": "0x8006e844",
+  "candidate_address": "0x8006e844",
+  "address_correct": true,
+  "expected_bytes": 12,
+  "candidate_bytes": 12,
+  "expected_sha256": "137430d515cfca2b9014536398a80cdb7341660e9b7ae4b91b8ffbe4fe866406",
+  "candidate_sha256": "137430d515cfca2b9014536398a80cdb7341660e9b7ae4b91b8ffbe4fe866406",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "012b0fdf1575567f5dc28c7e67a9d1c71c6baea47105e368b5a64ca25a61fc06",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

@@ -1,0 +1,9 @@
+WARNING: the original disc files were not found (bin/game/STARTUP/FONT.MUF is missing).
+Copy the WHOLE disc (all folders: DEMOS, ENDGAME, FRONT, GUNS, LEV00-LEV09, LEV99, MODELS, SFX, STARTUP)
+into bin/game/, or put a BIN/CUE image in bin/disc/. Without them the game keeps retrying and shows nothing.
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+Frames presented: 120 in 2.07 s (58.04 fps), guest vblanks 120, audio samples 88187
+exit=0

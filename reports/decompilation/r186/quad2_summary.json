@@ -1,0 +1,428 @@
+{
+  "target": "split_8003abbc",
+  "compiler_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "layout_sha256": "9bf2c0f402724c7ff38a4bd959ffe05a973a56666744ead9083d2a9983a6f160",
+  "recipe_sha256": "e45551a0b91b61bc1185c6b24df7557cb581522f615b8a214ae428af9871a312",
+  "linker_sha256": "bd2898d2db7dd3eb83d90262595e8bfb124c526f6c1e2ff5a2ba19a5c1428207",
+  "requested_trials": 16,
+  "unique_trials": 16,
+  "compiled": 4,
+  "failed": 12,
+  "distinct_outputs": 2,
+  "exact_trials": 0,
+  "exact_repeat": null,
+  "elapsed_seconds": 9.381,
+  "baseline": {
+    "id": "trial_0000",
+    "choices": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "0614a454359fda66b4d95539f4d7558326a59be8b7bd5880643e510605929639",
+    "status": "compiled",
+    "score": [
+      false,
+      28,
+      8,
+      63
+    ],
+    "candidate_bytes": 256,
+    "expected_bytes": 264,
+    "candidate_sha256": "2ac3b9a10f4e6fd4e8c11d2d3a006d3d93fb9e596b5e945c095dbe15a105c78b",
+    "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+    "exact_bytes_at_address": false,
+    "aligned_edit_word_count": 28,
+    "positional_word_distance": 63,
+    "seconds": 3.14
+  },
+  "best": {
+    "id": "trial_0008",
+    "choices": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "6979fddd51614a7e32435e88c398b81f02828729ffc1cd0155049dc56fd9aefd",
+    "status": "compiled",
+    "score": [
+      false,
+      26,
+      8,
+      62
+    ],
+    "candidate_bytes": 256,
+    "expected_bytes": 264,
+    "candidate_sha256": "29a5b438d157828b0322252e11664ce6176461e19cbc551627365dbde5789130",
+    "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+    "exact_bytes_at_address": false,
+    "aligned_edit_word_count": 26,
+    "positional_word_distance": 62,
+    "seconds": 2.609
+  },
+  "ranked": [
+    {
+      "id": "trial_0008",
+      "choices": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "6979fddd51614a7e32435e88c398b81f02828729ffc1cd0155049dc56fd9aefd",
+      "status": "compiled",
+      "score": [
+        false,
+        26,
+        8,
+        62
+      ],
+      "candidate_bytes": 256,
+      "expected_bytes": 264,
+      "candidate_sha256": "29a5b438d157828b0322252e11664ce6176461e19cbc551627365dbde5789130",
+      "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+      "exact_bytes_at_address": false,
+      "aligned_edit_word_count": 26,
+      "positional_word_distance": 62,
+      "seconds": 2.609
+    },
+    {
+      "id": "trial_0012",
+      "choices": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "5ac3114a423ef79dd9d75ef85d42f14a242d67d6c2746212c52bc985d6d406ec",
+      "status": "compiled",
+      "score": [
+        false,
+        26,
+        8,
+        62
+      ],
+      "candidate_bytes": 256,
+      "expected_bytes": 264,
+      "candidate_sha256": "29a5b438d157828b0322252e11664ce6176461e19cbc551627365dbde5789130",
+      "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+      "exact_bytes_at_address": false,
+      "aligned_edit_word_count": 26,
+      "positional_word_distance": 62,
+      "seconds": 2.697
+    },
+    {
+      "id": "trial_0000",
+      "choices": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "0614a454359fda66b4d95539f4d7558326a59be8b7bd5880643e510605929639",
+      "status": "compiled",
+      "score": [
+        false,
+        28,
+        8,
+        63
+      ],
+      "candidate_bytes": 256,
+      "expected_bytes": 264,
+      "candidate_sha256": "2ac3b9a10f4e6fd4e8c11d2d3a006d3d93fb9e596b5e945c095dbe15a105c78b",
+      "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+      "exact_bytes_at_address": false,
+      "aligned_edit_word_count": 28,
+      "positional_word_distance": 63,
+      "seconds": 3.14
+    },
+    {
+      "id": "trial_0004",
+      "choices": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "86886d56b0975b6d5f0c246d8a974d1a4675ed676341a8976123af692c969d74",
+      "status": "compiled",
+      "score": [
+        false,
+        28,
+        8,
+        63
+      ],
+      "candidate_bytes": 256,
+      "expected_bytes": 264,
+      "candidate_sha256": "2ac3b9a10f4e6fd4e8c11d2d3a006d3d93fb9e596b5e945c095dbe15a105c78b",
+      "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+      "exact_bytes_at_address": false,
+      "aligned_edit_word_count": 28,
+      "positional_word_distance": 63,
+      "seconds": 2.973
+    }
+  ],
+  "failures": [
+    {
+      "id": "trial_0001",
+      "choices": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "e24b21faa9600959807515863177e3d8ffa530b6f997f5508aabd202a6d627be",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:27: parse error before `register'\n/input.i:29: `y0' undeclared (first use this function)\n/input.i:29: (Each undeclared identifier is reported only once\n/input.i:29: for each function it appears in.)\n/input.i:29: `y1' undeclared (first use this function)\n/input.i:29: `x0' undeclared (first use this function)\n/input.i:29: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.936
+    },
+    {
+      "id": "trial_0002",
+      "choices": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "db275d65566b31ee7c8620027520e6e1a5441305e4cd7f8ba4844d10aee64c8a",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:24: `j' undeclared (first use this function)\n/input.i:24: (Each undeclared identifier is reported only once\n/input.i:24: for each function it appears in.)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[174, 174, 295, 295, 197, 3, 197, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.958
+    },
+    {
+      "id": "trial_0003",
+      "choices": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "7f2b4eb4e06ab283d6afdb81e72f036ed736c53bfa6a8157cf041cc25147c532",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:24: `j' undeclared (first use this function)\n/input.i:24: (Each undeclared identifier is reported only once\n/input.i:24: for each function it appears in.)\n/input.i:27: parse error before `register'\n/input.i:29: `y0' undeclared (first use this function)\n/input.i:29: `y1' undeclared (first use this function)\n/input.i:29: `x0' undeclared (first use this function)\n/input.i:29: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.928
+    },
+    {
+      "id": "trial_0005",
+      "choices": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "475c1a1ba481c9eb4589b9b3c562fa6e087a6a47f9311da2688588a027ef705f",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:27: parse error before `register'\n/input.i:29: `y0' undeclared (first use this function)\n/input.i:29: (Each undeclared identifier is reported only once\n/input.i:29: for each function it appears in.)\n/input.i:29: `y1' undeclared (first use this function)\n/input.i:29: `x0' undeclared (first use this function)\n/input.i:29: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.763
+    },
+    {
+      "id": "trial_0006",
+      "choices": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "260b321c5c0e0c56fe971916bdc8f241b2841cbd4106a7062d2652f2c0534fbe",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:24: `j' undeclared (first use this function)\n/input.i:24: (Each undeclared identifier is reported only once\n/input.i:24: for each function it appears in.)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[174, 174, 295, 295, 197, 3, 197, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.803
+    },
+    {
+      "id": "trial_0007",
+      "choices": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "9daec68a2e869362f9ee7bf2ea85335ef8dfdc5a4335d79ed853e684ba2ee6e5",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:24: `j' undeclared (first use this function)\n/input.i:24: (Each undeclared identifier is reported only once\n/input.i:24: for each function it appears in.)\n/input.i:27: parse error before `register'\n/input.i:29: `y0' undeclared (first use this function)\n/input.i:29: `y1' undeclared (first use this function)\n/input.i:29: `x0' undeclared (first use this function)\n/input.i:29: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.737
+    },
+    {
+      "id": "trial_0009",
+      "choices": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "9df4cb4d696749928780b12b3b9a14e9e49102dbd8d7a012e288994e26505057",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:28: parse error before `register'\n/input.i:30: `y0' undeclared (first use this function)\n/input.i:30: (Each undeclared identifier is reported only once\n/input.i:30: for each function it appears in.)\n/input.i:30: `y1' undeclared (first use this function)\n/input.i:30: `x0' undeclared (first use this function)\n/input.i:30: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.891
+    },
+    {
+      "id": "trial_0010",
+      "choices": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "930676335db0c522d21602a44919def368d4a4c58fbd4c11bfeaa5da7c6c39ba",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:25: `j' undeclared (first use this function)\n/input.i:25: (Each undeclared identifier is reported only once\n/input.i:25: for each function it appears in.)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[174, 174, 295, 295, 197, 3, 197, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.659
+    },
+    {
+      "id": "trial_0011",
+      "choices": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "1fa1ae4352a3b7ae4cc23d3da629d8ea79d1a2190208945b2afc3539068aa48d",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:25: `j' undeclared (first use this function)\n/input.i:25: (Each undeclared identifier is reported only once\n/input.i:25: for each function it appears in.)\n/input.i:28: parse error before `register'\n/input.i:30: `y0' undeclared (first use this function)\n/input.i:30: `y1' undeclared (first use this function)\n/input.i:30: `x0' undeclared (first use this function)\n/input.i:30: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.656
+    },
+    {
+      "id": "trial_0013",
+      "choices": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "7218909ea6a914f9232f2fb583ddcca543be6560522160018d75839fd51e2c34",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:28: parse error before `register'\n/input.i:30: `y0' undeclared (first use this function)\n/input.i:30: (Each undeclared identifier is reported only once\n/input.i:30: for each function it appears in.)\n/input.i:30: `y1' undeclared (first use this function)\n/input.i:30: `x0' undeclared (first use this function)\n/input.i:30: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.633
+    },
+    {
+      "id": "trial_0014",
+      "choices": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "899d6a74d9a1f1cd2ef5af44386633a5becf1f9b14b030d93f4efdb4bb0e4fd5",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:25: `j' undeclared (first use this function)\n/input.i:25: (Each undeclared identifier is reported only once\n/input.i:25: for each function it appears in.)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[174, 174, 295, 295, 197, 3, 197, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.736
+    },
+    {
+      "id": "trial_0015",
+      "choices": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "4c707a4e661f46da1566fa0e3cfd0d5682ed634e3ae81ac5ab8764dd7d282ea4",
+      "status": "failed",
+      "stage": "cc1",
+      "error": "/mnt/data/r184work/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py: /input.i: In function `split_8003abbc':\n/input.i:25: `j' undeclared (first use this function)\n/input.i:25: (Each undeclared identifier is reported only once\n/input.i:25: for each function it appears in.)\n/input.i:28: parse error before `register'\n/input.i:30: `y0' undeclared (first use this function)\n/input.i:30: `y1' undeclared (first use this function)\n/input.i:30: `x0' undeclared (first use this function)\n/input.i:30: `x1' undeclared (first use this function)\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 45, 4, 3, 6, 6, 252]\n",
+      "seconds": 1.667
+    }
+  ],
+  "scope": "Candidate search only; no automatic promotion."
+}

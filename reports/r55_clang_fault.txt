@@ -1,0 +1,7 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL enhanced quad parity mismatch; CPU result retained.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+first combined scheduled quad corruption: exact CPU result preserved for 12 frames PASS
+combined scheduled True Color quicksave and next-frame replay PASS

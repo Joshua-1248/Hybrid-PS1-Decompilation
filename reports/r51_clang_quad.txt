@@ -1,0 +1,22 @@
+case pass=0 288 frames: pairs=0 checks=0 reads=0 failures=0
+quad bench pass=0 color=0 median=65.165 FPS ms=15.346 reads=0 pair_commits=0 hash=3ad1e0cc4fbce94a
+quad bench pass=0 color=1 median=53.890 FPS ms=18.556 reads=0 pair_commits=0 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=1 288 frames: pairs=0 checks=0 reads=0 failures=0
+quad bench pass=1 color=0 median=38.363 FPS ms=26.067 reads=576 pair_commits=0 hash=3ad1e0cc4fbce94a
+quad bench pass=1 color=1 median=32.260 FPS ms=30.998 reads=576 pair_commits=0 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=2 288 frames: pairs=158 checks=2 reads=160 failures=0
+quad bench pass=2 color=0 median=39.676 FPS ms=25.204 reads=288 pair_commits=360 hash=3ad1e0cc4fbce94a
+quad bench pass=2 color=1 median=34.016 FPS ms=29.398 reads=288 pair_commits=360 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL enhanced quad parity mismatch; CPU result retained.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+first paired readback corruption: whole-rectangle CPU result retained PASS
+texture feedback / mask-check / blend: ordinary ordered path PASS
+active quad backend quicksave and exact next draw replay PASS
+malformed verified pair: both CPU triangles retained PASS

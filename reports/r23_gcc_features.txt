@@ -1,0 +1,5 @@
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Classic/Modern independent binding and native action mask override PASS
+native target lock suppression and hostile-only native damage PASS
+full noclip: native sector lookup, void fallback and valid sector transition PASS

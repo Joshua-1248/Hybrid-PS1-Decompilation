@@ -1,0 +1,4 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_renderer.c src/controls.c src/pc_menu.c -o build/clang/test_renderer
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_renderer_sdl.c -ldl -o build/clang/test_renderer_sdl
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_controls.c src/controls.c src/pc_menu.c -o build/clang/test_controls
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_menu_layout.c src/controls.c -o build/clang/test_menu_layout

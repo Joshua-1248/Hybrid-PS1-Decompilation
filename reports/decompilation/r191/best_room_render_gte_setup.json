@@ -1,0 +1,176 @@
+{
+  "name": "room_render_gte_setup",
+  "variant": "roomc18",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 292,
+  "target": "room_render_gte_setup",
+  "target_address": "0x8002f7f4",
+  "candidate_address": "0x8002f7f4",
+  "address_correct": true,
+  "expected_bytes": 292,
+  "candidate_bytes": 292,
+  "expected_sha256": "4cea240a0532ece0a42c8f2b8f1d14088fba783ab561b4979f2bfff2c7443882",
+  "candidate_sha256": "d62d94ad2630997293af531659b2d286be0730101bd6c8eee51ff0812f12d62b",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 13,
+  "aligned_edit_word_count": 7,
+  "mismatches": [
+    {
+      "offset": "0x00000008",
+      "retail": "afb1002c",
+      "candidate": "afbf0034",
+      "retail_asm": "sw $s1, 44($sp)",
+      "candidate_asm": "sw $ra, 52($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000000c",
+      "retail": "3c118010",
+      "candidate": "afb20030",
+      "retail_asm": "lui $s1, 0x8010",
+      "candidate_asm": "sw $s2, 48($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000010",
+      "retail": "263114c8",
+      "candidate": "afb1002c",
+      "retail_asm": "addiu $s1, $s1, 5320",
+      "candidate_asm": "sw $s1, 44($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000014",
+      "retail": "3c03800a",
+      "candidate": "afb00028",
+      "retail_asm": "lui $v1, 0x800a",
+      "candidate_asm": "sw $s0, 40($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000018",
+      "retail": "8c63e7b8",
+      "candidate": "3c118010",
+      "retail_asm": "lw $v1, -6216($v1)",
+      "candidate_asm": "lui $s1, 0x8010",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000001c",
+      "retail": "3c02800a",
+      "candidate": "263114c8",
+      "retail_asm": "lui $v0, 0x800a",
+      "candidate_asm": "addiu $s1, $s1, 5320",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000020",
+      "retail": "9442e826",
+      "candidate": "3c03800a",
+      "retail_asm": "lhu $v0, -6106($v0)",
+      "candidate_asm": "lui $v1, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000024",
+      "retail": "02202821",
+      "candidate": "8c63e7b8",
+      "retail_asm": "addu $a1, $s1, $zero",
+      "candidate_asm": "lw $v1, -6216($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000028",
+      "retail": "afbf0034",
+      "candidate": "3c02800a",
+      "retail_asm": "sw $ra, 52($sp)",
+      "candidate_asm": "lui $v0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000002c",
+      "retail": "afb20030",
+      "candidate": "9442e826",
+      "retail_asm": "sw $s2, 48($sp)",
+      "candidate_asm": "lhu $v0, -6106($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000030",
+      "retail": "afb00028",
+      "candidate": "02202821",
+      "retail_asm": "sw $s0, 40($sp)",
+      "candidate_asm": "addu $a1, $s1, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000034",
+      "retail": "a7a00014",
+      "candidate": "00021023",
+      "retail_asm": "sh $zero, 20($sp)",
+      "candidate_asm": "subu $v0, $zero, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000038",
+      "retail": "00021023",
+      "candidate": "a7a00014",
+      "retail_asm": "subu $v0, $zero, $v0",
+      "candidate_asm": "sh $zero, 20($sp)",
+      "same_mnemonic": false
+    }
+  ],
+  "alignment": [
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        2,
+        2
+      ],
+      "candidate_word_range": [
+        2,
+        4
+      ]
+    },
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        3,
+        3
+      ],
+      "candidate_word_range": [
+        5,
+        6
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        10,
+        13
+      ],
+      "candidate_word_range": [
+        13,
+        14
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        14,
+        15
+      ],
+      "candidate_word_range": [
+        15,
+        15
+      ]
+    }
+  ],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "nonmatching",
+  "source_sha256": "955d4bcff6e5cc68d71f6150ae3709f54b3dc2f14d6217cd34f61b2ea27d0079",
+  "maspsx_small_data": 0
+}

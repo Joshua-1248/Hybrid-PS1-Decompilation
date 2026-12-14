@@ -1,0 +1,15 @@
+R56 entries 1418; unchanged 1406; changed 12; new 26
+All src/, reference/, tools/ and THIRD_PARTY_NOTICES.md entries unchanged byte-for-byte.
+Changed existing files:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high.inc
+new/gl_high_bridge.h
+new/gl_high_pair.inc
+new/gl_primitives.c
+new/gl_primitives.h
+tests/test_r40_blend.c
+new/gl_high_dma_pair.h
+tests/test_r56_dma_pair.c

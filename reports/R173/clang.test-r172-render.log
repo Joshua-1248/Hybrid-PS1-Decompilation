@@ -1,0 +1,54 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r172_uniform_render.c -ldl -lm -o build/clang/test_r172_uniform_render
+In file included from tests/test_r172_uniform_render.c:3:
+In file included from tests/test_r168_barriers.c:7:
+In file included from tests/../new/gl_primitives.c:423:
+tests/../new/gl_surface.inc:864:13: warning: unused function 'pb_replace_all' [-Wunused-function]
+  864 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
+      |             ^~~~~~~~~~~~~~
+In file included from tests/test_r172_uniform_render.c:3:
+tests/test_r168_barriers.c:39:13: warning: unused function 'run' [-Wunused-function]
+   39 | static void run(GLPContext current,int legacy,int depth,int scale,int layers,int blend){
+      |             ^~~
+2 warnings generated.
+build/clang/test_r172_uniform_render
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+depth=0 scale=1 layers=8 batch=0 linear=1 probes=2112 uniforms=59 saved=190 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+depth=0 scale=1 layers=8 batch=0 linear=0 probes=273 uniforms=59 saved=190 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1024, True Color=1, raster=1, direct display ready.
+depth=0 scale=2 layers=33 batch=1 linear=1 probes=234 uniforms=19 saved=26 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1024, True Color=1, raster=1, direct display ready.
+depth=0 scale=2 layers=33 batch=1 linear=0 probes=45 uniforms=19 saved=26 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+depth=1 scale=1 layers=8 batch=0 linear=1 probes=504 uniforms=31 saved=113 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+depth=1 scale=1 layers=8 batch=0 linear=0 probes=144 uniforms=31 saved=113 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1024, True Color=1, raster=1, direct display ready.
+depth=1 scale=2 layers=33 batch=1 linear=1 probes=90 uniforms=17 saved=13 PASS
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1024, True Color=1, raster=1, direct display ready.
+depth=1 scale=2 layers=33 batch=1 linear=0 probes=30 uniforms=17 saved=13 PASS
+R172 four full-surface uniform index A/B comparisons PASS

@@ -1,0 +1,25 @@
+{
+  "retail_exe_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "layout_intervals": 3974,
+  "historical_bytes": {
+    "data": 366863,
+    "align": 2394,
+    "asm": 229364,
+    "c": 229424,
+    "reserve": 1395
+  },
+  "historical_sections": {
+    "data": 1627,
+    "align": 961,
+    "asm": 256,
+    "c": 1126,
+    "reserve": 4
+  },
+  "historical_matching_c_percent": 50.006538967889306,
+  "staged_complete_sections": 21,
+  "staged_original_asm_bytes": 18940,
+  "unstaged_historical_asm_sections": 235,
+  "unstaged_historical_asm_bytes": 210424,
+  "new_matching_promotions": 0,
+  "scope": "Updated from R97 retained authenticated layout inventory and R98 two tested semantic drafts; original EXE and historical compiler unavailable. No fresh authentication or matching promotion. ASM includes special assembly routines."
+}

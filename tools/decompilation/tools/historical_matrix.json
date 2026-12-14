@@ -1,0 +1,13 @@
+{
+  "command": ["{python}", "{tool_dir}/historical_psx_adapter.py", "--source", "{source}", "--elf", "{elf}", "--symbol", "{symbol}", "--address", "{address}", "--", "{flags}"],
+  "profiles": [
+    {"name":"O1", "flags":["-O1"]},
+    {"name":"O2", "flags":["-O2"]},
+    {"name":"O2_omit", "flags":["-O2","-fomit-frame-pointer"]},
+    {"name":"O2_no_strength", "flags":["-O2","-fno-strength-reduce"]},
+    {"name":"O2_omit_no_strength", "flags":["-O2","-fomit-frame-pointer","-fno-strength-reduce"]},
+    {"name":"O2_no_inline", "flags":["-O2","-fno-inline"]},
+    {"name":"O3", "flags":["-O3"]},
+    {"name":"O3_no_strength", "flags":["-O3","-fno-strength-reduce"]}
+  ]
+}

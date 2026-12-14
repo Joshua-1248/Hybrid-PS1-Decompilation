@@ -1,0 +1,13 @@
+python3 new/generate_bootstrap.py "bin/game/SLPS_011.02" build/bootstrap/boot_aot.c
+Traceback (most recent call last):
+  File "/mnt/data/work/Hybrid_PC_R161/new/generate_bootstrap.py", line 9, in <module>
+    b=Path(sys.argv[1]).read_bytes()
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'bin/game/SLPS_011.02'
+make: *** [Makefile:315: build/bootstrap/boot_aot.c] Error 1
+exit=2

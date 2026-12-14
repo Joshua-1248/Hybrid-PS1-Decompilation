@@ -1,0 +1,322 @@
+=== test_r87_model_cull ===
+2048 original NCLIP branches: 95 recoverable false rejections, 956 true back-facing rejections, 245 other ordinary, 752 remaining
+10 overwritten/expired/wrong-face/double-sided safety cases PASS
+PASS test_r87_model_cull
+=== test_r91_quad_saturation ===
+64 shared saturation quad cases: 0 wrong-side pixels
+PASS test_r91_quad_saturation
+=== test_r91_model_near ===
+micro=0 case=0 face=0 coverage=0/0
+micro=0 case=0 face=1 coverage=0/0
+micro=0 case=0 face=2 coverage=0/0
+micro=0 case=0 face=3 coverage=0/0
+micro=0 case=0 face=4 coverage=0/0
+micro=0 case=0 face=5 coverage=0/0
+micro=0 case=0 face=6 coverage=0/0
+micro=0 case=0 face=7 coverage=0/0
+micro=0 case=1 face=0 coverage=0/0
+micro=0 case=1 face=1 coverage=0/0
+micro=0 case=1 face=2 coverage=0/0
+micro=0 case=1 face=3 coverage=0/0
+micro=0 case=1 face=4 coverage=0/0
+micro=0 case=1 face=5 coverage=0/0
+micro=0 case=1 face=6 coverage=0/0
+micro=0 case=1 face=7 coverage=0/0
+micro=0 case=2 face=0 coverage=0/0
+micro=0 case=2 face=1 coverage=0/0
+micro=0 case=2 face=2 coverage=0/0
+micro=0 case=2 face=3 coverage=0/0
+micro=0 case=2 face=4 coverage=0/0
+micro=0 case=2 face=5 coverage=0/0
+micro=0 case=2 face=6 coverage=0/0
+micro=0 case=2 face=7 coverage=0/0
+micro=0 case=3 face=0 coverage=0/0
+micro=0 case=3 face=1 coverage=0/0
+micro=0 case=3 face=2 coverage=0/0
+micro=0 case=3 face=3 coverage=0/0
+micro=0 case=3 face=4 coverage=0/0
+micro=0 case=3 face=5 coverage=0/0
+micro=0 case=3 face=6 coverage=0/0
+micro=0 case=3 face=7 coverage=0/0
+micro=1 case=0 face=0 coverage=0/0
+micro=1 case=0 face=1 coverage=0/0
+micro=1 case=0 face=2 coverage=0/0
+micro=1 case=0 face=3 coverage=0/0
+micro=1 case=0 face=4 coverage=0/0
+micro=1 case=0 face=5 coverage=0/0
+micro=1 case=0 face=6 coverage=0/0
+micro=1 case=0 face=7 coverage=0/0
+micro=1 case=1 face=0 coverage=0/0
+micro=1 case=1 face=1 coverage=0/0
+micro=1 case=1 face=2 coverage=0/0
+micro=1 case=1 face=3 coverage=0/0
+micro=1 case=1 face=4 coverage=0/0
+micro=1 case=1 face=5 coverage=0/0
+micro=1 case=1 face=6 coverage=0/0
+micro=1 case=1 face=7 coverage=0/0
+micro=1 case=2 face=0 coverage=0/0
+micro=1 case=2 face=1 coverage=0/0
+micro=1 case=2 face=2 coverage=0/0
+micro=1 case=2 face=3 coverage=0/0
+micro=1 case=2 face=4 coverage=0/0
+micro=1 case=2 face=5 coverage=0/0
+micro=1 case=2 face=6 coverage=0/0
+micro=1 case=2 face=7 coverage=0/0
+micro=1 case=3 face=0 coverage=0/0
+micro=1 case=3 face=1 coverage=0/0
+micro=1 case=3 face=2 coverage=0/0
+micro=1 case=3 face=3 coverage=0/0
+micro=1 case=3 face=4 coverage=0/0
+micro=1 case=3 face=5 coverage=0/0
+micro=1 case=3 face=6 coverage=0/0
+micro=1 case=3 face=7 coverage=0/0
+64 wholly-near model faces: 0 visible when all vertices below plane
+PASS test_r91_model_near
+=== test_r85_direct_near ===
+fix=0 micro=0 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=0 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=0 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=0 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=0 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=0 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=0 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=0 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=0 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=0 pattern=3 lose=0 near=0 native_black=3445 high_black=13778
+fix=1 micro=0 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=0 micro=1 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=1 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=1 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=1 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=1 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=1 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=1 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=1 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=1 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=1 pattern=3 lose=0 near=0 native_black=3445 high_black=13778
+fix=1 micro=1 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=1 micro=0 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=3 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=3 near=1 native_black=0 high_black=0
+30 original direct flat room cases complete
+PASS test_r85_direct_near
+=== test_r84_flat_near ===
+fix=0 micro=0 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=0 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=0 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=0 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=0 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=0 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=0 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=0 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=0 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=0 pattern=3 lose=0 near=0 native_black=3445 high_black=13778
+fix=1 micro=0 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=0 micro=1 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=1 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=1 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=1 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=1 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=1 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=1 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=1 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=1 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=1 pattern=3 lose=0 near=0 native_black=3445 high_black=13778
+fix=1 micro=1 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=1 micro=0 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=3 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=3 near=1 native_black=0 high_black=0
+30 original flat room leaf cases complete
+PASS test_r84_flat_near
+=== test_r83_near ===
+micro=0 fix=0 pattern=0 tex=0 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=0 tex=1 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=0 tex=2 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=1 tex=0 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=1 tex=1 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=1 tex=2 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=2 tex=0 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=2 tex=1 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=2 tex=2 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=3 tex=0 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=3 tex=1 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=3 tex=2 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=4 tex=0 emitted=1 native=3200 high=12800
+micro=0 fix=0 pattern=4 tex=1 emitted=1 native=3200 high=12800
+micro=0 fix=0 pattern=4 tex=2 emitted=1 native=0 high=0
+micro=0 fix=0 pattern=5 tex=0 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=5 tex=1 emitted=0 native=0 high=0
+micro=0 fix=0 pattern=5 tex=2 emitted=0 native=0 high=0
+micro=0 fix=1 pattern=0 tex=0 emitted=1 native=9839 high=39126
+micro=0 fix=1 pattern=0 tex=1 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=0 tex=2 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=1 tex=0 emitted=1 native=12006 high=47889
+micro=0 fix=1 pattern=1 tex=1 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=1 tex=2 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=2 tex=0 emitted=1 native=1948 high=7787
+micro=0 fix=1 pattern=2 tex=1 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=2 tex=2 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=3 tex=0 emitted=0 native=0 high=0
+micro=0 fix=1 pattern=3 tex=1 emitted=0 native=0 high=0
+micro=0 fix=1 pattern=3 tex=2 emitted=0 native=0 high=0
+micro=0 fix=1 pattern=4 tex=0 emitted=1 native=3445 high=13778
+micro=0 fix=1 pattern=4 tex=1 emitted=1 native=3200 high=12800
+micro=0 fix=1 pattern=4 tex=2 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=5 tex=0 emitted=1 native=9617 high=38699
+micro=0 fix=1 pattern=5 tex=1 emitted=1 native=0 high=0
+micro=0 fix=1 pattern=5 tex=2 emitted=1 native=0 high=0
+micro=1 fix=0 pattern=0 tex=0 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=0 tex=1 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=0 tex=2 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=1 tex=0 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=1 tex=1 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=1 tex=2 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=2 tex=0 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=2 tex=1 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=2 tex=2 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=3 tex=0 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=3 tex=1 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=3 tex=2 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=4 tex=0 emitted=1 native=3200 high=12800
+micro=1 fix=0 pattern=4 tex=1 emitted=1 native=3200 high=12800
+micro=1 fix=0 pattern=4 tex=2 emitted=1 native=0 high=0
+micro=1 fix=0 pattern=5 tex=0 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=5 tex=1 emitted=0 native=0 high=0
+micro=1 fix=0 pattern=5 tex=2 emitted=0 native=0 high=0
+micro=1 fix=1 pattern=0 tex=0 emitted=1 native=9839 high=39126
+micro=1 fix=1 pattern=0 tex=1 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=0 tex=2 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=1 tex=0 emitted=1 native=12006 high=47889
+micro=1 fix=1 pattern=1 tex=1 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=1 tex=2 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=2 tex=0 emitted=1 native=1948 high=7787
+micro=1 fix=1 pattern=2 tex=1 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=2 tex=2 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=3 tex=0 emitted=0 native=0 high=0
+micro=1 fix=1 pattern=3 tex=1 emitted=0 native=0 high=0
+micro=1 fix=1 pattern=3 tex=2 emitted=0 native=0 high=0
+micro=1 fix=1 pattern=4 tex=0 emitted=1 native=3445 high=13778
+micro=1 fix=1 pattern=4 tex=1 emitted=1 native=3200 high=12800
+micro=1 fix=1 pattern=4 tex=2 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=5 tex=0 emitted=1 native=9617 high=38699
+micro=1 fix=1 pattern=5 tex=1 emitted=1 native=0 high=0
+micro=1 fix=1 pattern=5 tex=2 emitted=1 native=0 high=0
+79 near-plane original-emitter cases PASS (including mixed texels and analytical bounds)
+PASS test_r83_near
+=== test_r88_vertex_cache ===
+48 repeated-frame collision cases, 0 inconsistent images; 180 noncanonical SXY quad cases, 0 inconsistent images
+Four-way exact-address collision, partial overwrite, wrong word and expiry checks PASS
+PASS test_r88_vertex_cache
+=== test_r88_gte_depth ===
+262144 depth/UNR projection cases, 0 mismatches
+65536 AVSZ3/4 depth ordering cases PASS
+1024 MVMVA discarded far-color MAC cases, 0 mismatches
+PASS test_r88_gte_depth
+=== test_r87_gte_mac ===
+1536 signed MAC/IR boundary cases, 0 mismatches
+PASS test_r87_gte_mac
+=== test_gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+PASS test_gte_cmds
+=== test_r89_oversize_quad ===
+2688 partial-tag oversized quad cases: 0 inconsistent images
+PASS test_r89_oversize_quad
+=== test_r87_quad_consistency ===
+2688 partial-tag quad cases, 0 inconsistent renders
+PASS test_r87_quad_consistency
+=== test_r89_model_policy ===
+128 actual model face emissions across independent options: 0 incorrect vertex tags
+16 original face emissions: disabling crack fix hides all saved repair-only tags PASS
+PASS test_r89_model_policy
+=== test_r86_model_tags ===
+original model projection + F4 writer micro=0 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=0 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=0 fix=1 saturated=0 tags=4 pixels=14926/59698
+original model projection + F4 writer micro=0 fix=1 saturated=1 tags=4 pixels=26240/104960
+original model projection + F4 writer micro=1 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=1 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=1 fix=1 saturated=0 tags=4 pixels=14926/59698
+original model projection + F4 writer micro=1 fix=1 saturated=1 tags=4 pixels=26240/104960
+32 original F3/F4/G3/G4/FT3/FT4/GT3/GT4 face emissions preserve packet coordinates and correct tags
+252 exact-site model copy checks: raw-word identity, freshness, option, source/destination, IRQ and unrelated writer rejection PASS
+new model clears stale tail tags PASS
+PASS test_r86_model_tags
+=== test_r90_ecd_tags ===
+32 original ECD FT4 packet cases, 88 eligible projected words, 0 lost tags
+44 exact-site copy safety cases PASS
+PASS test_r90_ecd_tags
+=== test_r74_distance ===
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+PASS test_r74_distance
+=== test_r75_fog ===
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS
+PASS test_r75_fog
+=== test_r78_cracks ===
+24 original-shaped 3E room/model cases: two-pixel cracks closed in native, window-resolution and true color
+STP blended and transparent textures retain byte-identical coverage, including true color and enhanced resolution
+Unrelated writers, rewritten and expired DMA headers do not qualify
+4-bit and 8-bit CLUT resolved opaque/STP/zero texels PASS
+Gouraud STP interpolation and coverage unchanged with/without perspective and precision options
+GPU mask-protected seam pixels retained in both surfaces
+Tagged semi-enabled polygons also close one-pixel opaque seams
+Native room emitter micro=0 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=0 fix=1 native holes=0 enhanced holes=0
+Native room emitter micro=1 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=1 fix=1 native holes=0 enhanced holes=0
+PASS test_r78_cracks
+=== test_r79_cracks ===
+56 oversized horizontal/vertical 3E cases: authenticated projected or canonical integer opaque coverage restored, clipping, STP, zero and stale/unrelated rejection PASS
+Mixed opaque/STP/transparent texture: only opaque region recovered on native and enhanced surfaces PASS
+Retail 0x80032610 oversized room quad: micro=0 fix=0 native nonblack=0 high nonblack=0
+Retail 0x80032610 oversized room quad: micro=0 fix=1 native nonblack=26240 high nonblack=104960
+Retail 0x80032610 oversized room quad: micro=1 fix=0 native nonblack=0 high nonblack=0
+Retail 0x80032610 oversized room quad: micro=1 fix=1 native nonblack=26240 high nonblack=104960
+PASS test_r79_cracks
+=== test_r80_cracks ===
+288 canonical/partial, saturated, noncanonical, stale, unrelated and transparent oversized cases PASS
+JP original room emitter, SXY tags erased, micro=0 fix=0: native=0 high=0
+JP original room emitter, SXY tags erased, micro=0 fix=1: native=26240 high=104960
+JP original room emitter, SXY tags erased, micro=1 fix=0: native=0 high=0
+JP original room emitter, SXY tags erased, micro=1 fix=1: native=26240 high=104960
+PASS test_r80_cracks
+=== test_r81_cracks ===
+384 flat/Gouraud oversized polygon cases PASS (horizontal/vertical, native/high, true color, fix-off, blended and unsafe provenance rejection)
+JP 0x8003207c black room emitter, tags erased micro=0 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=0 fix=1 native=26240 high=104960
+JP 0x8003207c black room emitter, tags erased micro=1 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=1 fix=1 native=26240 high=104960
+PASS test_r81_cracks
+=== test_r82_cracks ===
+retail saturated quad micro=0 fix=0 tex=0 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=0 tex=1 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=0 tex=2 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=1 tex=0 drawn=26240/104960 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=0 fix=1 tex=1 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=0 fix=1 tex=2 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=0 tex=0 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=0 tex=1 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=0 tex=2 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=1 tex=0 drawn=26240/104960 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=1 tex=1 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=1 tex=2 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+40 GTE projection metadata tests: register/FLAG parity, near-plane, negative depth, bound and overwrite rejection PASS
+PASS test_r82_cracks
+=== test_r87_title ===
+32 title masks, menu navigation and settings persistence PASS
+PASS test_r87_title
+/tmp/h92/regress.sh: line 16: 31933 Aborted                 /tmp/h92/$c-replay /tmp/h66/disc/Japan/STARTUP/P69.EXE /tmp/h66/disc/Japan /tmp/h88/live/run/controls.cfg.quicksave > /tmp/h92/$c-replay.log 2>&1

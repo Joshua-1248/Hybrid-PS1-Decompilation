@@ -1,0 +1,20 @@
+auto_func_80046328 = 0x80046328;
+auto_func_80046c08 = 0x80046c08;
+auto_func_800488d8 = 0x800488d8;
+auto_func_80048c94 = 0x80048c94;
+auto_func_8004c03c = 0x8004c03c;
+auto_func_8005b9d8 = 0x8005b9d8;
+auto_func_8006849c = 0x8006849c;
+auto_leaf_8004990c = 0x8004990c;
+data_8008cd44 = 0x8008cd44;
+data_8008cd58 = 0x8008cd58;
+data_8009e96c = 0x8009e96c;
+data_800ed0d4 = 0x800ed0d4;
+data_800ed0e8 = 0x800ed0e8;
+data_800ed114 = 0x800ed114;
+data_80176218 = 0x80176218;
+vsync = 0x8006d51c;
+xbuild_8001d204 = 0x8001d204;
+xbuild_8001d5c0 = 0x8001d5c0;
+xbuild_80049920 = 0x80049920;
+SECTIONS { .text 0x8005d12c : SUBALIGN(4) { *(.text.auto_func_8005d12c) *(.text .text.*) } }

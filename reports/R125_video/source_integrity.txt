@@ -1,0 +1,63 @@
+Unchanged: 2898
+Updated: 10
+Added (including this report): 45
+Removed: 0
+
+Updated files:
+README.md
+RELEASE_COMPLIANCE.md
+SOURCE_PROVENANCE.md
+Makefile
+tests/test_r108_retail_surface.c
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/native_geometry_blocks.h
+new/native_geometry_blocks.c
+src/main.c
+
+Added files:
+new/native_room_surfaces.inc
+new/native_room_wall_grid.inc
+reports/R125_RELEASE_NOTES.md
+reports/R125_video/binary_sha256.txt
+reports/R125_video/clang_build.log
+reports/R125_video/clang_grid_aot.log
+reports/R125_video/clang_grid_micro.log
+reports/R125_video/clang_lighting_aot.log
+reports/R125_video/clang_lighting_micro.log
+reports/R125_video/clang_retail_off.log
+reports/R125_video/clang_retail_on.log
+reports/R125_video/clang_retail_pair.log
+reports/R125_video/clang_room_aot.log
+reports/R125_video/clang_room_micro.log
+reports/R125_video/clang_surface_aot.log
+reports/R125_video/clang_surface_micro.log
+reports/R125_video/clang_test_r116_native_geometry.log
+reports/R125_video/clang_test_r117_subdivision.log
+reports/R125_video/clang_test_r118_flat_subdivision.log
+reports/R125_video/clang_test_r121_full_model.log
+reports/R125_video/clang_wallgrid_aot.log
+reports/R125_video/clang_wallgrid_micro.log
+reports/R125_video/gcc_build.log
+reports/R125_video/gcc_grid_aot.log
+reports/R125_video/gcc_grid_micro.log
+reports/R125_video/gcc_lighting_aot.log
+reports/R125_video/gcc_lighting_micro.log
+reports/R125_video/gcc_retail_off.log
+reports/R125_video/gcc_retail_on.log
+reports/R125_video/gcc_retail_pair.log
+reports/R125_video/gcc_room_aot.log
+reports/R125_video/gcc_room_micro.log
+reports/R125_video/gcc_surface_aot.log
+reports/R125_video/gcc_surface_micro.log
+reports/R125_video/gcc_test_r116_native_geometry.log
+reports/R125_video/gcc_test_r117_subdivision.log
+reports/R125_video/gcc_test_r118_flat_subdivision.log
+reports/R125_video/gcc_test_r121_full_model.log
+reports/R125_video/gcc_wallgrid_aot.log
+reports/R125_video/gcc_wallgrid_micro.log
+reports/R125_video/remaining_room_blocks.csv
+reports/R125_video/room_coverage.csv
+tests/test_r125_room_surfaces.c
+tests/test_r125_wall_grid.c
+reports/R125_video/source_integrity.txt

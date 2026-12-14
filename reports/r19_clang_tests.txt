@@ -1,0 +1,96 @@
+=== controls ===
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+=== options ===
+R19 options: independent pitch preferences, stick look clamps, analog movement and native dispatch, one-shot inventory grant, R16 regression, moon-jump held/released velocity, acceleration override and restoration, menu toggles PASS
+=== clock ===
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+R17: 29 clock multipliers, exact device elapsed time, VBlank, Timer2, SPU sample count, multiplier transition and menu checks PASS
+=== raster ===
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+=== platform ===
+Timer 2 divide-by-8, target-reset, repeated IRQ6 and sticky flags passed
+Timer 1 HBlank progression, sync release, target/overflow flags, IRQ mask and load-delay gating, hook context save/restore, invalid exception return passed
+Platform checks passed: CD detach, critical sections, setjmp layout, IRQ hook, clear flags, I_STAT/I_MASK, DPCR/DICR, timer setup, GP0 NOP, polygon packet acceptance, Timer 2 register reads
+=== gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+=== devices ===
+Disc: ISO9660 synthesised from /tmp/r19-dev-clang/bin/game (2 files, 2 directories, 182 data sectors, 0 audio tracks)
+Device checks passed: 9 groups (CD controller reading a synthesised ISO9660 volume: PVD, directories, 3-sector file, IRQ; INT5 on invalid command; SPU ADPCM voice output; B(15h) controller word layout; BIOS string/memory/rand functions; heap allocator; BIOS events; Krom2RawAdd glyphs)
+=== differential ===
+BIOS caller=00000000 a0=00000000 a1=00000000
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+8001bdfc: 128/128 passed
+80027db4: 128/128 passed
+80032dd4: 128/128 passed
+8004446c: 128/128 passed
+80044560: 128/128 passed
+80049158: 128/128 passed
+8006a038: 128/128 passed
+8006c8b8: 128/128 passed
+8006f11c: 128/128 passed
+8006f158: 128/128 passed
+80082258: 128/128 passed
+8004cdd8: 128/128 passed
+8004cdf4: 128/128 passed
+8004ce10: 128/128 passed
+8004ce48: 128/128 passed
+8006f210: 128/128 passed
+8006f22c: 128/128 passed
+8004d038: 128/128 passed (translated caller -> native random -> translated caller)
+80038ee4: 128/128 passed (native C -> translated angle helper -> native C)
+80038f40: 128/128 passed (native C -> translated angle helper -> native C)
+2560 differential cases passed
+3 fail-closed boundary tests passed
+Retail boot passed previous CD_init blocker: 50000003 steps, 124 IRQ0 deliveries, guest VBlank callback counter=124
+=== retail clock 100 ===
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+clock=100% CPU-work=33863881 device=33863881 VBlank=120 SPU samples=88187 PC=8006d68c stop=
+=== retail clock 200 ===
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /mnt/data/Hybrid_PC_R10/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+clock=200% CPU-work=67727763 device=33863881 VBlank=120 SPU samples=88187 PC=8006d6d8 stop=
+=== retail clock 800 ===
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /mnt/data/Hybrid_PC_R10/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+clock=800% CPU-work=270911046 device=33863880 VBlank=120 SPU samples=88187 PC=8006d6d8 stop=
+ALL PASS

@@ -1,0 +1,16 @@
+{
+  "jp_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "eu_sha256": "1ed9da06062c19fdc9decfc1915542b428ae865125c273219c323eaea381188d",
+  "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+  "unique_whole_shape_caller_ranges": 884,
+  "aligned_direct_calls": 3081,
+  "distinct_jp_callees": 668,
+  "candidate_pairs": 668,
+  "status_counts": {
+    "multi_caller_lead": 104,
+    "anchor_agreement": 467,
+    "single_caller_lead": 97
+  },
+  "unmatched_callee_leads_without_whole_range_anchor": 38,
+  "scope": "Heuristic: unique whole-range shapes and aligned JAL targets, not authenticated EU function boundaries. Conflicts retained; no promotions."
+}

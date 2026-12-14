@@ -1,0 +1,26 @@
+{
+  "name": "setrgbfifo",
+  "size": 20,
+  "status": "exact",
+  "target": "setrgbfifo",
+  "target_address": "0x8006e79c",
+  "candidate_address": "0x8006e79c",
+  "address_correct": true,
+  "expected_bytes": 20,
+  "candidate_bytes": 20,
+  "expected_sha256": "ad199cbaca41bcea007b37230fbf5b5b4d7564f69951259361790ac0a5b136cb",
+  "candidate_sha256": "ad199cbaca41bcea007b37230fbf5b5b4d7564f69951259361790ac0a5b136cb",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "6e3db292243ed0675c8bf96a670a90e5e9316134103c2ea34251d68ba3e6d9fe",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

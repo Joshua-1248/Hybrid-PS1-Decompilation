@@ -1,0 +1,22 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=2293760 readback_bytes=0; enhanced triangles=6 checks=16 failures=0 readback_bytes=21015392
+OpenGL enhanced blend/mask audit: committed=6 oracle_checks=10 destination_upload_bytes=8408896
+OpenGL enhanced exact upload cache: destination_saved=43008 plan_saved=133848 destination_hits=0 plan_hits=26
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=28 avoided_readback_bytes=9593696 stores=18 misses=18
+OpenGL compact enhanced audit: committed=6 oracle_checks=4 readback_bytes_saved=2227344
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL compact enhanced parity mismatch; retaining CPU enhanced rasterizer.
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=0 checks=1 failures=1 readback_bytes=861824
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=5148 destination_hits=0 plan_hits=1
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=1
+OpenGL compact enhanced audit: committed=0 oracle_checks=1 readback_bytes_saved=0
+CPU: 72 exact frame/native VRAM hash comparisons
+OpenGL replay: 72 exact frame/native VRAM hash comparisons
+hits=28 bytes=9593696 stores=18 misses=18 failures=0
+corrupted cache candidate rejected: exact CPU frame preserved PASS
+R43 replay dependency and context reset PASS

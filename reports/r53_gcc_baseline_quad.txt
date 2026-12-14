@@ -1,0 +1,47 @@
+case pass=0 288 frames: pairs=0 checks=0 reads=0 failures=0
+paired scheduling pass=0 draws=0 avoided=0
+paired schedule bench pass=0 color=0 draws=0 avoided=0
+quad bench pass=0 color=0 median=62.876 FPS ms=15.904 reads=0 pair_commits=0 hash=3ad1e0cc4fbce94a
+paired schedule bench pass=0 color=1 draws=0 avoided=0
+quad bench pass=0 color=1 median=65.718 FPS ms=15.216 reads=0 pair_commits=0 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=1 288 frames: pairs=0 checks=0 reads=0 failures=0
+paired scheduling pass=1 draws=0 avoided=0
+paired schedule bench pass=1 color=0 draws=0 avoided=0
+quad bench pass=1 color=0 median=37.896 FPS ms=26.388 reads=576 pair_commits=0 hash=3ad1e0cc4fbce94a
+paired schedule bench pass=1 color=1 draws=0 avoided=0
+quad bench pass=1 color=1 median=36.379 FPS ms=27.488 reads=576 pair_commits=0 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=2 288 frames: pairs=158 checks=2 reads=160 failures=0
+paired scheduling pass=2 draws=0 avoided=0
+paired schedule bench pass=2 color=0 draws=0 avoided=0
+quad bench pass=2 color=0 median=37.435 FPS ms=26.713 reads=288 pair_commits=360 hash=3ad1e0cc4fbce94a
+paired schedule bench pass=2 color=1 draws=0 avoided=0
+quad bench pass=2 color=1 median=33.733 FPS ms=29.644 reads=288 pair_commits=360 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=3 288 frames: pairs=0 checks=0 reads=0 failures=0
+paired scheduling pass=3 draws=0 avoided=0
+paired schedule bench pass=3 color=0 draws=0 avoided=0
+quad bench pass=3 color=0 median=40.757 FPS ms=24.536 reads=576 pair_commits=0 hash=3ad1e0cc4fbce94a
+paired schedule bench pass=3 color=1 draws=0 avoided=0
+quad bench pass=3 color=1 median=42.590 FPS ms=23.480 reads=576 pair_commits=0 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+case pass=4 288 frames: pairs=156 checks=4 reads=160 failures=0
+paired scheduling pass=4 draws=262 avoided=296346
+paired schedule bench pass=4 color=0 draws=552 avoided=156750
+quad bench pass=4 color=0 median=44.750 FPS ms=22.346 reads=288 pair_commits=360 hash=3ad1e0cc4fbce94a
+paired schedule bench pass=4 color=1 draws=648 avoided=317238
+quad bench pass=4 color=1 median=39.663 FPS ms=25.213 reads=288 pair_commits=360 hash=8b5d5c825136e25a
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL enhanced quad parity mismatch; CPU result retained.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+first paired readback corruption: whole-rectangle CPU result retained PASS
+texture feedback / mask-check / blend: ordinary ordered path PASS
+active quad backend quicksave and exact next draw replay PASS
+malformed verified pair: both CPU triangles retained PASS

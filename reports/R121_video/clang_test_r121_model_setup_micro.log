@@ -1,0 +1,56 @@
+model setup block 8002a304: 512 full-state comparisons passed (micro/AOT), original_ns=559631 native_ns=274087
+branch 8002a34c=256
+branch 8002a370=256
+model setup block 8002a34c: 512 full-state comparisons passed (micro/AOT), original_ns=624491 native_ns=252003
+branch 8002a3ac=512
+model setup block 8002a370: 512 full-state comparisons passed (micro/AOT), original_ns=319559 native_ns=160612
+branch 8002a3ac=512
+model setup block 8002a3ac: 512 full-state comparisons passed (micro/AOT), original_ns=184061 native_ns=58896
+branch 8002b2fc=256
+branch 8002a3cc=256
+model setup block 8002a3cc: 512 full-state comparisons passed (micro/AOT), original_ns=467785 native_ns=141205
+branch 8002a408=369
+branch 8002a404=143
+model setup block 8002a404: 512 full-state comparisons passed (micro/AOT), original_ns=115939 native_ns=60648
+branch 8002a408=512
+model setup block 8002a408: 512 full-state comparisons passed (micro/AOT), original_ns=534134 native_ns=238062
+branch 8002a4b4=8
+branch 8002a46c=504
+model setup block 8002a4b4: 512 full-state comparisons passed (micro/AOT), original_ns=585432 native_ns=204691
+branch 8002a52c=512
+model setup block 8002a578: 512 full-state comparisons passed (micro/AOT), original_ns=354254 native_ns=146656
+branch 8002a5d0=288
+branch 8002a5cc=224
+model setup block 8002a5cc: 512 full-state comparisons passed (micro/AOT), original_ns=238537 native_ns=185908
+branch 8002a5d0=512
+model setup block 8002a5d0: 512 full-state comparisons passed (micro/AOT), original_ns=122631 native_ns=56008
+branch 8002a5dc=176
+branch 8002a5e0=336
+model setup block 8002a5dc: 512 full-state comparisons passed (micro/AOT), original_ns=143072 native_ns=60566
+branch 8002a5e0=512
+model setup block 8002a5e0: 512 full-state comparisons passed (micro/AOT), original_ns=387688 native_ns=179650
+branch 8002b2fc=256
+branch 8002a61c=256
+model setup block 8002a61c: 512 full-state comparisons passed (micro/AOT), original_ns=114411 native_ns=61376
+branch 8002a640=344
+branch 8002a62c=168
+model setup block 8002a62c: 512 full-state comparisons passed (micro/AOT), original_ns=205207 native_ns=94890
+branch 8002a64c=512
+model setup block 8002a640: 512 full-state comparisons passed (micro/AOT), original_ns=171213 native_ns=98815
+branch 8002a64c=512
+model setup block 8002a64c: 512 full-state comparisons passed (micro/AOT), original_ns=224566 native_ns=102193
+branch 8002b2fc=176
+branch 8002a664=336
+model setup block 8002a664: 512 full-state comparisons passed (micro/AOT), original_ns=92195 native_ns=76742
+branch 8002a670=512
+model setup block 8002b2fc: 512 full-state comparisons passed (micro/AOT), original_ns=303982 native_ns=174278
+branch d24ffff3=1
+branch 556f6561=1
+branch db32bbdf=1
+branch 907c76ed=1
+branch 0bfc8e0b=1
+branch 98f35cb9=1
+branch 32a58277=1
+branch e2b8c2c5=1
+304 exact-budget comparisons and 304 one-step-short guards passed
+107 invalid state guards passed

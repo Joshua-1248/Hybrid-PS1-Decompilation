@@ -1,0 +1,27 @@
+{
+  "target": "gpu_project_emit_line_f2",
+  "target_address": "0x8002fb88",
+  "candidate_address": "0x8002fb88",
+  "address_correct": true,
+  "expected_bytes": 500,
+  "candidate_bytes": 500,
+  "expected_sha256": "388d93a5df93bc012d4a6d972fe2fc65c66c3f3bd038b2c01d9a9439ba1e5f20",
+  "candidate_sha256": "388d93a5df93bc012d4a6d972fe2fc65c66c3f3bd038b2c01d9a9439ba1e5f20",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "name": "gpu_project_emit_line_f2",
+  "variant": "repeat",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 0,
+  "source_sha256": "1a85e4fec3723e5604f400be63825019060d3f823f733835e35027ff8cd8fe39",
+  "source": "reference/matching_c/gpu_project_emit_line_f2.c",
+  "status": "exact",
+  "independent_recompilation_exact": true
+}

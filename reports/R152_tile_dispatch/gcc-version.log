@@ -1,0 +1,9 @@
+Hybrid PC R152
+Usage: bin/hybrid_pc_gcc                      play in a window when a display is available, otherwise boot headless
+       bin/hybrid_pc_gcc play [scale] [aot]   windowed real-time play (SDL2), scale 1-8 (default 3)
+       bin/hybrid_pc_gcc boot [budget] [aot] [--frame FILE.ppm] [--vram FILE.ppm]   headless boot for a step budget
+       bin/hybrid_pc_gcc call ADDRESS A0 A1 A2 A3 [aot]
+       bin/hybrid_pc_gcc P69.EXE play|boot|call ...
+       bin/hybrid_pc_gcc music-check
+Default executable: bin/game/STARTUP/P69.EXE (or game/STARTUP/P69.EXE); Red Book audio: music/ (or bin/music/).
+Keys: arrows=D-pad Z=Cross X=Circle A=Square S=Triangle Q=L1 W=R1 1=L2 2=R2 Enter=Start Backspace=Select Tab=fast Esc=quit

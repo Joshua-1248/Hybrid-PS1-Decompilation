@@ -1,0 +1,22 @@
+Unchanged 1805, modified 9, added 9, removed 0
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/qs_audio.h
+src/audio.c
+src/main.c
+tests/test_r60_audio_timing.c
+tests/test_r63_audio.c
+Added:
+new/spu_adsr.h
+tests/test_r76_adsr.c
+reports/R76_RELEASE_NOTES.md
+reports/r76_gcc_build.txt
+reports/r76_clang_build.txt
+reports/r76_gcc_tests.txt
+reports/r76_clang_tests.txt
+reports/r76_binary_sha256.txt
+reports/r76_source_integrity.txt
+Original reference and AOT generators unchanged.

@@ -1,0 +1,26 @@
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_003.c -o build/gcc/block_003.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_004.c -o build/gcc/block_004.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_005.c -o build/gcc/block_005.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_006.c -o build/gcc/block_006.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_007.c -o build/gcc/block_007.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_008.c -o build/gcc/block_008.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_009.c -o build/gcc/block_009.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_010.c -o build/gcc/block_010.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_011.c -o build/gcc/block_011.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_012.c -o build/gcc/block_012.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_013.c -o build/gcc/block_013.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_014.c -o build/gcc/block_014.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_015.c -o build/gcc/block_015.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_016.c -o build/gcc/block_016.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_017.c -o build/gcc/block_017.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_018.c -o build/gcc/block_018.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_019.c -o build/gcc/block_019.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_020.c -o build/gcc/block_020.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_021.c -o build/gcc/block_021.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_022.c -o build/gcc/block_022.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_023.c -o build/gcc/block_023.o
+gcc -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_024.c -o build/gcc/block_024.o
+make: *** [Makefile:22: build/gcc/block_021.o] Terminated
+make: *** [Makefile:22: build/gcc/block_024.o] Terminated
+make: *** [Makefile:22: build/gcc/block_023.o] Terminated
+make: *** [Makefile:22: build/gcc/block_022.o] Terminated

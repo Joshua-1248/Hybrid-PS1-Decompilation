@@ -1,0 +1,32 @@
+Disabled SPU drains CD stream: no delayed stale sector after enable PASS
+CD input independent of voice enable/mute bits PASS
+Frame-boundary tail submission: no duplicate or lost generated samples PASS
+Voice disable stops active voices, preserves CD input PASS
+Snapshot preserves CD cursor and unsent partial buffer PASS
+Host pre-submit queue threshold 40ms instead of 150ms PASS
+Disc: ISO9660 synthesised from /tmp/hybrid-r60-ivbfmX/game (0 files, 1 directories, 177 data sectors, 0 audio tracks)
+CD Pause preserves 1024 elapsed audible frames before queue flush PASS
+DMA4 preserves elapsed voice samples before sound RAM overwrite PASS
+SPU aligned start/repeat, repeated release, retrigger envelope and output PASS
+SPU one-shot completion and ENDX retrigger PASS
+Original native request/cooldown, forced dispatch and PC mute distinguished PASS
+IRQ enable, latch, CPU acknowledgement and rearm PASS
+Active ADPCM fetch second 8-byte IRQ address PASS
+Late enable on active block PASS
+Manual transfer wrap PASS
+DMA4 read and write IRQ PASS
+Host audio draining, bounded stall, fast-forward and threshold PASS
+KON waits for pair boundary and sees current start address PASS
+KOFF/KON arbitration and release boundary PASS
+Halfword replacement, high voice bits, readback PASS
+CD capture contents, IRQ9, half status and wrap PASS
+Voice 1 and 3 post-envelope capture PASS
+Unconfigured capture RAM gating PASS
+Pending KON and capture cursor survive snapshot PASS
+Legacy audio snapshot does not replay old writes PASS
+TSA latch independent of manual transfer cursor and wrap PASS
+TSA latch independent of DMA read/write cursor PASS
+Loop-start LSAX guest readback and loop target PASS
+End+Mute continues silent ADPCM progression and IRQ9 PASS
+Released voice continues silent ADPCM progression and IRQ9 PASS
+R65 MDEC quant/scale, zero DC RGB24, DMA0/1, IRQ and snapshot bounds PASS

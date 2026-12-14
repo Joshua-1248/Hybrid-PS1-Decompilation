@@ -1,0 +1,9 @@
+80 native activation block cases; both conditions, existing counter clear, optimized memory path, adjacent counter preservation, saved modifier PASS
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+Renderer: Software
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Renderer: Software
+Same-window software/GL texture readback, 2 actual GL drivers, fallback and recreation PASS

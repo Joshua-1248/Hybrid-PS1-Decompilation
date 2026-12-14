@@ -1,0 +1,38 @@
+{
+  "function": "auto_func_80023818",
+  "profile": "O2",
+  "flags": [
+    "-O2"
+  ],
+  "repeat": false,
+  "source_sha256": "8cdefb871223c40c0e827a94e68bde50e356e95c715685446182ddc8f9171811",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "stage": "compare",
+  "preprocessed_sha256": "5f21c02138deb872da154d39f691a1ab3656fb278e61597612204248237e5ab4",
+  "cc1_returncode": 0,
+  "assembly_sha256": "b63cc39703145728f520599b0b252799ccbcdb775babd999816bd1df0629d85b",
+  "backend": "Clang integrated assembler (experimental)",
+  "maspsx_sha256": "7c165d0fd32768b9e9d4ffc6f8cb685721135b2ee275545c5b49c65c9352fd23",
+  "aspsx_version": "2.86",
+  "g": 8,
+  "function_address": "0x80023818",
+  "function_size": 904,
+  "function_sha256": "32ce46134804cf958705def2be546446a9c5a7d7a8f89906b1a82ac8fd6652bf",
+  "symbol_map": {
+    "distance_2d": 2147763688,
+    "collision_check": 2147619276
+  },
+  "target": "auto_func_80023818",
+  "target_address": "0x80023818",
+  "candidate_address": "0x80023818",
+  "address_correct": true,
+  "expected_bytes": 636,
+  "candidate_bytes": 904,
+  "expected_sha256": "159cf24697c113eed5ad871e0d2e39e16273bc76f8d6fd78908883023775baef",
+  "candidate_sha256": "32ce46134804cf958705def2be546446a9c5a7d7a8f89906b1a82ac8fd6652bf",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 225,
+  "aligned_edit_word_count": 227,
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "different"
+}

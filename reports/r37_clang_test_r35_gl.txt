@@ -1,0 +1,16 @@
+CPU quad parity: 560 full-VRAM comparisons
+CPU synthetic rep=0 frames=30 seconds=0.067001 fps=447.753 ms=2.233 hash=b693dd67a77fd826
+CPU synthetic rep=1 frames=30 seconds=0.065602 fps=457.302 ms=2.187 hash=b693dd67a77fd826
+CPU synthetic rep=2 frames=30 seconds=0.065571 fps=457.517 ms=2.186 hash=b693dd67a77fd826
+CPU median 457.302 FPS 2.187 ms/frame
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL quad parity: 560 full-VRAM comparisons
+parity gpu=870 checks=110 failures=0
+parity batches=310 readbacks=670 unbatched=980
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL synthetic rep=0 frames=30 seconds=0.120906 fps=248.126 ms=4.030 hash=b693dd67a77fd826
+GL synthetic rep=1 frames=30 seconds=0.119657 fps=250.717 ms=3.989 hash=b693dd67a77fd826
+GL synthetic rep=2 frames=30 seconds=0.133911 fps=224.029 ms=4.464 hash=b693dd67a77fd826
+GL median 248.126 FPS 4.030 ms/frame
+benchmark gpu=2724 checks=12 upload=113115136 readback bytes=36345024
+benchmark batches=1356 readbacks=1380 unbatched=2736

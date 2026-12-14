@@ -1,0 +1,405 @@
+[
+  {
+    "name": "world_debug_label_render",
+    "address": "0x8002e584",
+    "size": 224,
+    "unsupported_words": [
+      "0x8002e608"
+    ],
+    "external_calls": {
+      "sprintf": "0x80084d88",
+      "auto_func_80027c28": "0x80027c28"
+    },
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "split_8003abbc",
+    "address": "0x8003abbc",
+    "size": 264,
+    "unsupported_words": [
+      "0x8003ac3c",
+      "0x8003aca4"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "room_render_gte_setup",
+    "address": "0x8002f7f4",
+    "size": 292,
+    "unsupported_words": [],
+    "external_calls": {
+      "func_8006E8AC": "0x8006e8ac",
+      "xbuild_8006e69c": "0x8006e69c",
+      "setfognear": "0x8006e248",
+      "xbuild_8006e85c": "0x8006e85c"
+    },
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "gpu_project_emit_poly_f4_marker",
+    "address": "0x8002fa1c",
+    "size": 364,
+    "unsupported_words": [
+      "0x8002fa38"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_8001a85c",
+    "address": "0x8001a85c",
+    "size": 404,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_80019f84": "0x80019f84",
+      "libapi_firstfile2": "0x8006ca20",
+      "auto_func_800194bc": "0x800194bc",
+      "auto_func_8001a264": "0x8001a264"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "gpu_emit_world_line",
+    "address": "0x8002e664",
+    "size": 408,
+    "unsupported_words": [
+      "0x8002e714",
+      "0x8002e74c"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_8005fb0c",
+    "address": "0x8005fb0c",
+    "size": 408,
+    "unsupported_words": [
+      "0x8005fc28"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "split_80033dd0",
+    "address": "0x80033dd0",
+    "size": 432,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_80064090": "0x80064090",
+      "xbuild_8002104c": "0x8002104c"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_80020410",
+    "address": "0x80020410",
+    "size": 480,
+    "unsupported_words": [
+      "0x8002047c",
+      "0x800204e8",
+      "0x80020550",
+      "0x800205b8"
+    ],
+    "external_calls": {
+      "xbuild_800202f8": "0x800202f8"
+    },
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_8001fda4",
+    "address": "0x8001fda4",
+    "size": 496,
+    "unsupported_words": [
+      "0x8001fe28",
+      "0x8001fe54",
+      "0x8001fee4",
+      "0x8001ff0c"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "gpu_project_emit_line_f2",
+    "address": "0x8002fb88",
+    "size": 500,
+    "unsupported_words": [
+      "0x8002fbe8",
+      "0x8002fc30"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "auto_trap_80049714",
+    "address": "0x80049714",
+    "size": 504,
+    "unsupported_words": [],
+    "external_calls": {
+      "auto_func_800448cc": "0x800448cc"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_leaf_80057144",
+    "address": "0x80057144",
+    "size": 504,
+    "unsupported_words": [],
+    "external_calls": {},
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_800448cc",
+    "address": "0x800448cc",
+    "size": 512,
+    "unsupported_words": [],
+    "external_calls": {},
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_static_8001bafc",
+    "address": "0x8001bafc",
+    "size": 520,
+    "unsupported_words": [],
+    "external_calls": {
+      "auto_leaf_80081b6c": "0x80081b6c",
+      "auto_func_8001c3f0": "0x8001c3f0",
+      "auto_func_8001c5d8": "0x8001c5d8",
+      "auto_leaf_80081cf0": "0x80081cf0",
+      "CdComstr": "0x80081c30",
+      "libapi_printf": "0x80084d78"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_8001a514",
+    "address": "0x8001a514",
+    "size": 596,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_8006a038": "0x8006a038",
+      "libapi_open": "0x8006c9c0",
+      "libapi_lseek": "0x8006c9d0",
+      "libapi_write": "0x8006c9f0",
+      "libapi_close": "0x8006ca00",
+      "libapi_read": "0x8006c9e0",
+      "auto_func_800194bc": "0x800194bc"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "gpu_emit_clipped_poly_ft4",
+    "address": "0x8002fd7c",
+    "size": 608,
+    "unsupported_words": [],
+    "external_calls": {},
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "split_800354c0",
+    "address": "0x800354c0",
+    "size": 632,
+    "unsupported_words": [],
+    "external_calls": {
+      "ecd_free": "0x80033b90",
+      "room_get_draw_order_list": "0x8006595c",
+      "split_800350a8": "0x800350a8"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_80023818",
+    "address": "0x80023818",
+    "size": 636,
+    "unsupported_words": [],
+    "external_calls": {
+      "auto_func_800445e8": "0x800445e8",
+      "auto_trap_800211cc": "0x800211cc"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_trap_80021fdc",
+    "address": "0x80021fdc",
+    "size": 640,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_80044560": "0x80044560"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_8001b448",
+    "address": "0x8001b448",
+    "size": 684,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_80019f84": "0x80019f84",
+      "auto_func_800199d8": "0x800199d8",
+      "libapi_firstfile2": "0x8006ca20",
+      "libapi_strncpy": "0x80084d48",
+      "libapi_nextfile": "0x8006ca30",
+      "auto_func_8001a264": "0x8001a264",
+      "func_80044880": "0x80044880"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_8001cbf0",
+    "address": "0x8001cbf0",
+    "size": 684,
+    "unsupported_words": [],
+    "external_calls": {
+      "auto_func_80081d08": "0x80081d08",
+      "libapi_printf": "0x80084d78",
+      "auto_func_80081c98": "0x80081c98",
+      "xbuild_8001beb8": "0x8001beb8",
+      "auto_func_80081cb8": "0x80081cb8",
+      "auto_func_800820d0": "0x800820d0",
+      "auto_func_80082134": "0x80082134",
+      "xbuild_8001be24": "0x8001be24"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_80027fd0",
+    "address": "0x80027fd0",
+    "size": 684,
+    "unsupported_words": [],
+    "external_calls": {
+      "resetgraph": "0x8006f810",
+      "auto_leaf_8006e220": "0x8006e220",
+      "setdefdrawenv": "0x8006f028",
+      "setdefdispenv": "0x8006f0e0",
+      "setdispmask": "0x8006fc34",
+      "clearotagr": "0x800701d8",
+      "putdrawenv": "0x80070344",
+      "putdispenv": "0x8007059c",
+      "drawotag": "0x800702d0",
+      "drawsync": "0x8006fcd0",
+      "vsync": "0x8006d51c"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_unusual_80045fc0",
+    "address": "0x80045fc0",
+    "size": 692,
+    "unsupported_words": [],
+    "external_calls": {},
+    "status": "failed",
+    "returncode": 1,
+    "diagnostic": "\n/*\nDecompilation failure in function auto_unusual_80045fc0:\n\nUnable to determine jump table for jr instruction at input.s line 105.\n\nThere must be a read of a variable before the instruction\nwhich has a name starting with with \"jtbl\"/\"jpt_\"/\"lbl_\"/\"jumptable_\".\n*/\n"
+  },
+  {
+    "name": "auto_func_8005a5e8",
+    "address": "0x8005a5e8",
+    "size": 700,
+    "unsupported_words": [],
+    "external_calls": {
+      "xbuild_8004507c": "0x80045078",
+      "func_80046bcc": "0x80046bcc",
+      "auto_func_8005b754": "0x8005b754",
+      "xbuild_8005a1e0": "0x8005a1e0",
+      "auto_leaf_80045064": "0x80045064",
+      "xbuild_8001d204": "0x8001d204",
+      "auto_func_8001d658": "0x8001d658",
+      "xbuild_8004849c": "0x8004849c",
+      "auto_func_800491ac": "0x800491ac",
+      "auto_func_80046c08": "0x80046c08",
+      "xbuild_80044f14": "0x80044f14",
+      "auto_func_80046274": "0x80046274",
+      "auto_func_80045ed0": "0x80045ed0",
+      "xbuild_800458b4": "0x800458b0",
+      "auto_func_80048c94": "0x80048c94",
+      "auto_func_80048b30": "0x80048b30",
+      "xbuild_8001d5c0": "0x8001d5c0"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_80024340",
+    "address": "0x80024340",
+    "size": 704,
+    "unsupported_words": [],
+    "external_calls": {
+      "auto_func_800692e4": "0x800692e4",
+      "auto_trap_80060e74": "0x80060e74",
+      "auto_func_80068330": "0x80068330"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "auto_func_8006ae08",
+    "address": "0x8006ae08",
+    "size": 704,
+    "unsupported_words": [],
+    "external_calls": {
+      "libapi_printf": "0x80084d78"
+    },
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_8001fac0",
+    "address": "0x8001fac0",
+    "size": 732,
+    "unsupported_words": [
+      "0x8001fb5c",
+      "0x8001fb88",
+      "0x8001fc04",
+      "0x8001fc2c"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  },
+  {
+    "name": "auto_leaf_80059084",
+    "address": "0x80059084",
+    "size": 740,
+    "unsupported_words": [],
+    "external_calls": {},
+    "status": "draft",
+    "returncode": 0
+  },
+  {
+    "name": "xbuild_80064358",
+    "address": "0x80064358",
+    "size": 744,
+    "unsupported_words": [
+      "0x800643b0",
+      "0x80064400",
+      "0x800644a0",
+      "0x800644f0"
+    ],
+    "external_calls": {},
+    "status": "partial",
+    "returncode": 0
+  }
+]

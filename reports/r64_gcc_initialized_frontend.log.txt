@@ -1,0 +1,15 @@
+Renderer: Software
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Quickload restored [/tmp/hybrid-r64-bhnpgnu9/controls.cfg.quicksave]
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Quickload restored [/tmp/hybrid-r64-bhnpgnu9/controls.cfg.quicksave]
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Quickload restored [/tmp/hybrid-r64-bhnpgnu9/controls.cfg.quicksave]
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=26624 latency_dropped=0 queue_error=0
+Frames presented: 60 in 1.91 s (31.37 fps), guest vblanks 1097, audio samples 806236
+
+R64 SDL startup, open overlay, repeated load, held input and unchanged snapshot PASS

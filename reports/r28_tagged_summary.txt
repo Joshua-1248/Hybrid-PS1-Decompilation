@@ -1,0 +1,9 @@
+gcc threads=1 PASS
+gcc threads=2 PASS
+gcc threads=4 PASS
+gcc threads=8 PASS
+clang threads=1 PASS
+clang threads=2 PASS
+clang threads=4 PASS
+clang threads=8 PASS
+TAGGED_ALL_PASS

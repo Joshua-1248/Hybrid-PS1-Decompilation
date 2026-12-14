@@ -1,0 +1,10 @@
+hybrid_pc_clang modern save and two restores via real SDL key events PASS
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quicksave saved [/tmp/h59/run/hybrid_pc_clang-modern.cfg.quicksave]
+Quickload restored [/tmp/h59/run/hybrid_pc_clang-modern.cfg.quicksave]
+Quickload restored [/tmp/h59/run/hybrid_pc_clang-modern.cfg.quicksave]
+Frames presented: 104 in 1.87 s (55.64 fps), guest vblanks 74, audio samples 54382
+Host phase audit: frames=104 guest_frames=102 guest_ms=554.839 extraction_ms=1.391 presentation_ms=372.229 pacing_ms=803.053 (totals; guest includes GPU readbacks)
+

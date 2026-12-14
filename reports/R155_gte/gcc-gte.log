@@ -1,0 +1,7 @@
+PASS 450560 mixed GTE exact state comparisons, 524288 depth/focal boundary comparisons
+RTPT distinct 500000 commands median old=33.861 ms new=27.935 ms
+RTPT all duplicate 500000 commands median old=23.980 ms new=12.226 ms
+RTPT distinct varied depth 500000 commands median old=33.896 ms new=29.002 ms
+MVMVA 500000 commands median old=8.821 ms new=7.310 ms
+NCDT distinct 500000 commands median old=50.539 ms new=49.059 ms
+NCDT all duplicate 500000 commands median old=53.843 ms new=18.370 ms

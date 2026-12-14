@@ -1,0 +1,49 @@
+{
+  "checks": [
+    "historical compiler SHA authenticated",
+    "wrong compiler refused",
+    "preflight evidence records attempts",
+    "real MASPSX + assembler + link, control has exact retail bytes",
+    "independent assembly replay reproduces bytes",
+    "same instruction bytes at wrong address rejected",
+    "existing output refused",
+    "invalid target symbol refused",
+    "unaligned address refused",
+    "target alias override refused",
+    "explicit external relocation resolved to supplied retail address",
+    "unresolved external relocation refused",
+    "failed link emits no final ELF",
+    "freestanding preprocessing auto_func_800448cc.c",
+    "freestanding preprocessing auto_leaf_80027db4.c",
+    "freestanding preprocessing auto_leaf_80057144.c",
+    "freestanding preprocessing auto_leaf_80059084.c",
+    "freestanding preprocessing auto_leaf_8006c8b8.c",
+    "freestanding preprocessing stream_read_u8.c",
+    "blocked historical compile produces no fallback ELF"
+  ],
+  "passed": 20,
+  "historical_cc1_executed": false,
+  "preflight": {
+    "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+    "attempts": [
+      {
+        "runner": [],
+        "error": "[Errno 8] Exec format error: '/mnt/data/recovered_toolchains/gcc-2.7.2-psx/cc1'"
+      }
+    ],
+    "passed": false,
+    "scope": "historical cc1 execution only; not matching C"
+  },
+  "assembly_control": {
+    "backend": "Clang integrated assembler (experimental)",
+    "maspsx_sha256": "7c165d0fd32768b9e9d4ffc6f8cb685721135b2ee275545c5b49c65c9352fd23",
+    "aspsx_version": "2.86",
+    "g": 0,
+    "function_address": "0x8006c8b8",
+    "function_size": 8,
+    "function_sha256": "6d64edf91449c1b17746c1ef18afa2eb25c70bdf1322ab3df5a2630993b7e2f1",
+    "symbol_map": {}
+  },
+  "assembly_control_exact": true,
+  "scope": "Synthetic assembly control only unless historical_cc1_executed is true. No new C promotions."
+}

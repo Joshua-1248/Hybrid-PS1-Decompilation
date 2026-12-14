@@ -1,0 +1,26 @@
+{
+  "name": "setmac123",
+  "size": 20,
+  "status": "exact",
+  "target": "setmac123",
+  "target_address": "0x8006e824",
+  "candidate_address": "0x8006e824",
+  "address_correct": true,
+  "expected_bytes": 20,
+  "candidate_bytes": 20,
+  "expected_sha256": "54b7eeb51ac9b243c2caf48a078814305b17ea82899ad749dc26ca4c547f5cbd",
+  "candidate_sha256": "54b7eeb51ac9b243c2caf48a078814305b17ea82899ad749dc26ca4c547f5cbd",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "6cbe81ac7d43937aa5563eccd549149ba6d0ee25afb269f74de9aca773e60bb1",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

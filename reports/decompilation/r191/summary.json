@@ -1,0 +1,61 @@
+{
+  "revision": "R191",
+  "previous_inventory": {
+    "c_ranges": 1139,
+    "asm_ranges": 243,
+    "c_bytes": 232048,
+    "asm_bytes": 226740,
+    "code_bytes": 458788,
+    "percent": 50.57848069260748
+  },
+  "inventory": {
+    "c_ranges": 1140,
+    "asm_ranges": 242,
+    "c_bytes": 232272,
+    "asm_bytes": 226516,
+    "code_bytes": 458788,
+    "percent": 50.62730498618098
+  },
+  "new_functions": [
+    [
+      "world_debug_label_render",
+      224
+    ]
+  ],
+  "trial_count": 192,
+  "status_counts": {
+    "nonmatching": 182,
+    "exact": 10
+  },
+  "independent_recompilations": 1,
+  "best_candidates": {
+    "gpu_project_emit_poly_f4_marker": {
+      "attempts": 19,
+      "variant": "markerb10",
+      "expected_bytes": 364,
+      "candidate_bytes": 356,
+      "aligned_edit_word_count": 33,
+      "status": "nonmatching"
+    },
+    "room_render_gte_setup": {
+      "attempts": 118,
+      "variant": "roomc18",
+      "expected_bytes": 292,
+      "candidate_bytes": 292,
+      "aligned_edit_word_count": 7,
+      "status": "nonmatching"
+    },
+    "world_debug_label_render": {
+      "attempts": 55,
+      "variant": "labelc1",
+      "expected_bytes": 224,
+      "candidate_bytes": 224,
+      "aligned_edit_word_count": 0,
+      "status": "exact"
+    }
+  },
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "hardware_only_wrappers_bytes_excluded": 284
+}

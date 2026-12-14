@@ -1,0 +1,34 @@
+subpixel span coverage: 3832320 samples PASS
+CPU 120 tagged warp sequences PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+GL 120 tagged warp sequences PASS
+warp commits=112 checks=240 failures=0
+warp mode=0 color=0 perspective=0 median 67.454 FPS 14.825 ms
+warp mode=0 color=0 perspective=1 median 61.865 FPS 16.164 ms
+warp mode=0 color=1 perspective=0 median 65.086 FPS 15.364 ms
+warp mode=0 color=1 perspective=1 median 53.410 FPS 18.723 ms
+warp benchmark mode=0 commits=0 checks=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+warp mode=1 color=0 perspective=0 median 70.987 FPS 14.087 ms
+warp mode=1 color=0 perspective=1 median 60.176 FPS 16.618 ms
+warp mode=1 color=1 perspective=0 median 53.416 FPS 18.721 ms
+warp mode=1 color=1 perspective=1 median 44.668 FPS 22.387 ms
+warp benchmark mode=1 commits=0 checks=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+warp mode=2 color=0 perspective=0 median 43.467 FPS 23.006 ms
+warp mode=2 color=0 perspective=1 median 37.449 FPS 26.703 ms
+warp mode=2 color=1 perspective=0 median 37.458 FPS 26.697 ms
+warp mode=2 color=1 perspective=1 median 29.974 FPS 33.362 ms
+warp benchmark mode=2 commits=832 checks=24 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+1920x1440 subpixel parity PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+full fine-grid overflow: exact CPU fallback PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+malformed subpixel output: exact CPU fallback PASS

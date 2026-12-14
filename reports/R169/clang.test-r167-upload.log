@@ -1,0 +1,49 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r167_upload.c -ldl -lm -o build/clang/test_r167_upload
+In file included from tests/test_r167_upload.c:5:
+In file included from tests/../new/gl_primitives.c:423:
+tests/../new/gl_surface.inc:784:13: warning: unused function 'pb_replace_all' [-Wunused-function]
+  784 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
+      |             ^~~~~~~~~~~~~~
+1 warning generated.
+build/clang/test_r167_upload
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=0, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1536, True Color=0, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=0, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1536, True Color=0, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1536, True Color=1, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 2048x1536, True Color=1, raster=1, direct display ready.
+scale=1x1 RGB=0 legacy=1 startup=32 islands=14 CPU_write=9 exact GPU parity
+scale=2x3 RGB=0 legacy=1 startup=32 islands=14 CPU_write=9 exact GPU parity
+scale=1x1 RGB=0 legacy=0 startup=4 islands=4 CPU_write=2 exact GPU parity
+scale=2x3 RGB=0 legacy=0 startup=4 islands=4 CPU_write=2 exact GPU parity
+scale=1x1 RGB=1 legacy=1 startup=64 islands=28 CPU_write=18 exact GPU parity
+scale=2x3 RGB=1 legacy=1 startup=64 islands=28 CPU_write=18 exact GPU parity
+scale=1x1 RGB=1 legacy=0 startup=8 islands=8 CPU_write=4 exact GPU parity
+scale=2x3 RGB=1 legacy=0 startup=8 islands=8 CPU_write=4 exact GPU parity
+R167 enhanced upload coalescing full GPU parity PASS

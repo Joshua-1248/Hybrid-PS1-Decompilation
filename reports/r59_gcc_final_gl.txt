@@ -1,0 +1,26 @@
+pass=0 color=0 median=57.552 FPS 17.376 ms reads=0 blocking_ms=0.000 (36 frames)
+pass=0 color=1 median=68.195 FPS 14.664 ms reads=0 blocking_ms=0.000 (36 frames)
+admission new_job_checks=0 prior_job_rescans_avoided=0
+pass=0 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=1 color=0 median=44.394 FPS 22.525 ms reads=216 blocking_ms=12.317 (36 frames)
+pass=1 color=1 median=41.206 FPS 24.268 ms reads=216 blocking_ms=16.121 (36 frames)
+admission new_job_checks=0 prior_job_rescans_avoided=0
+pass=1 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=2 color=0 median=41.846 FPS 23.897 ms reads=36 blocking_ms=11.030 (36 frames)
+pass=2 color=1 median=39.596 FPS 25.255 ms reads=36 blocking_ms=26.057 (36 frames)
+admission new_job_checks=3438 prior_job_rescans_avoided=17244
+pass=2 exact cases=44 runs=300 triangles=3113 checks=21 reads=321 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+malformed long-run readback: exact CPU replay PASS
+long-run True Color quicksave and next DMA replay PASS

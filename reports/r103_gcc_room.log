@@ -1,0 +1,5 @@
+{'sections': 1382, 'code_bytes': 458788, 'matching_source_bytes': 229424, 'block_entries': 20426, 'translation_units': 58, 'immutable_code_ranges': 17, 'unsupported_instruction_emissions': {'trap': 188}, 'unsupported_delay_sites': []}
+gcc: fresh authenticated JP instruction blocks, hash-pinned R93 runtime services; synthetic fixtures
+room stage 0: 512 comparisons passed; wall-or-tail/advance/full 236/236/40; packets 5382 (GT4 4662 F4 720 other 0)
+room stage 1: 512 comparisons passed; wall-or-tail/advance/full 480/0/32; packets 5665 (GT4 4614 F4 1051 other 0)
+room stage 2: 512 comparisons passed; return/unused/other 512/0/0; packets 20711 (GT4 13698 F4 6405 other 608)

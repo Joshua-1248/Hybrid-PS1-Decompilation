@@ -1,0 +1,1 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -ffunction-sections -fdata-sections tests/test_r131_resident_2d.c src/gpu.c new/gl_primitives.c -Wl,--gc-sections -ldl -pthread -o build/clang/test_r131_resident_2d

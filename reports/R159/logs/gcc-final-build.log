@@ -1,0 +1,44 @@
+In file included from tests/test_r159_pair_batch.c:12:
+tests/test_r149_rapid_effects.c:5:13: warning: 'rapid' defined but not used [-Wunused-function]
+    5 | static void rapid(int blend,int mask,int layers){
+      |             ^~~~~
+In file included from tests/test_r149_rapid_effects.c:3:
+tests/test_r148_close_effects.c:17:13: warning: 'effects' defined but not used [-Wunused-function]
+   17 | static void effects(int size,int blend,int mask){
+      |             ^~~~~~~
+In file included from tests/test_r148_close_effects.c:3:
+tests/test_r106_corrected_batch.c:32:17: warning: 'options' defined but not used [-Wunused-function]
+   32 | static unsigned options(int style,int color){return (color?PC_TRUE_COLOR:0)|(style==0?PC_NO_WARP:style==1?PC_NO_AFFINE:PC_NO_WARP|PC_NO_AFFINE);}
+      |                 ^~~~~~~
+tests/test_r106_corrected_batch.c:31:13: warning: 'overlay_resolve' defined but not used [-Wunused-function]
+   31 | static void*overlay_resolve(const char*n){void*p=count_resolve(n);if(!strcmp(n,"glGetBufferSubData")){void(*f)(unsigned,ptrdiff_t,ptrdiff_t,void*)=overlay_fault_read;memcpy(&p,&f,sizeof p);}return p;}
+      |             ^~~~~~~~~~~~~~~
+tests/test_r106_corrected_batch.c:7:13: warning: 'tagged_run' defined but not used [-Wunused-function]
+    7 | static void tagged_run(int count,int style,int variation,int split){
+      |             ^~~~~~~~~~
+In file included from tests/test_r106_corrected_batch.c:3:
+tests/test_r56_dma_pair.c:33:13: warning: 'automatic_policy' defined but not used [-Wunused-function]
+   33 | static void automatic_policy(int enabled){for(unsigned i=0;i<5;i++){if(enabled)assert(!unsetenv(policy_env[i]));else assert(!setenv(policy_env[i],"0",1));}}
+      |             ^~~~~~~~~~~~~~~~
+tests/test_r56_dma_pair.c:31:56: warning: 'bench_vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                                        ^~~~~~~~
+tests/test_r56_dma_pair.c:31:42: warning: 'bench_hash' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                          ^~~~~~~~~~
+tests/test_r56_dma_pair.c:31:30: warning: 'vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                              ^~
+tests/test_r56_dma_pair.c:31:17: warning: 'ref' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                 ^~~
+tests/test_r56_dma_pair.c:18:13: warning: 'scene' defined but not used [-Wunused-function]
+   18 | static void scene(int f,int kind){
+      |             ^~~~~
+In file included from tests/test_r56_dma_pair.c:3:
+tests/test_r52_quad_schedule.c:33:13: warning: 'benchmark' defined but not used [-Wunused-function]
+   33 | static void benchmark(int pass,int color){double fps[3];uint64_t total_reads=0,b0=0,b1=0,d0,s0,d1,s1;glh_pair_stats(&b0,NULL,NULL);glh_pair_schedule_stats(&d0,&s0);
+      |             ^~~~~~~~~
+tests/test_r52_quad_schedule.c:19:13: warning: 'cases' defined but not used [-Wunused-function]
+   19 | static void cases(int pass,int color,int wide){
+      |             ^~~~~

@@ -1,0 +1,43 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+CPU 240 tagged perspective GP0 sequences PASS
+GL 240 tagged perspective GP0 sequences PASS
+perspective commits=354 checks=366 ambiguous=0 failures=0
+color=0 explicit UV tie: exact CPU fallback PASS
+color=1 explicit UV tie: exact CPU fallback PASS
+perspective malformed result preserves CPU frame and VRAM PASS
+perspective override preserves affine OpenGL PASS
+partial vertex tags retain affine output PASS
+extreme bounded reciprocal-depth full display/VRAM parity PASS
+perspective quicksave/restore and next tagged DMA replay PASS
+perspective CPU color=0 rep=0 FPS=70.236 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 rep=1 FPS=74.585 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 rep=2 FPS=77.502 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 median 74.585 FPS 13.408 ms
+perspective CPU color=1 rep=0 FPS=80.350 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 rep=1 FPS=76.621 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 rep=2 FPS=79.278 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 median 79.278 FPS 12.614 ms
+perspective GL color=0 rep=0 FPS=46.384 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 rep=1 FPS=48.094 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 rep=2 FPS=47.297 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 median 47.297 FPS 21.143 ms
+perspective GL color=1 rep=0 FPS=40.872 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 rep=1 FPS=40.654 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 rep=2 FPS=39.017 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 median 40.654 FPS 24.598 ms
+perspective benchmark commits=814 checks=14 ambiguous=0 failures=0

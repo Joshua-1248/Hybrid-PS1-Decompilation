@@ -1,0 +1,40 @@
+=== test_raster ===
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+=== test_r28_parallel ===
+options=00000000 native=8d2a65798fa15cc1 frame=11bd3e327d78482d wrapped=144240759b6cfabc
+options=00004000 native=9bd9e65170af9c65 frame=e42e333030d9491b wrapped=10ed75ee6b7f0067
+options=00008000 native=af02a81e9da91e68 frame=c928a10c4cb62426 wrapped=2dba92c643994cac
+options=0000c000 native=36bb9a9785c6fdee frame=1f1cf611b1c76b34 wrapped=005a77b1ee9feb78
+options=08000000 native=ae09560d4395bda8 frame=3cd4c50327abfe85 wrapped=24a1b6368c24e939
+options=08004000 native=be015b1f9e1335b1 frame=14364269ebc5925f wrapped=2a2f5446967bd8eb
+options=08008000 native=f0747fcc835ef1fe frame=b6b88dba99a9a047 wrapped=1917289679ba4122
+options=0800c000 native=63a03f8a9629630f frame=73466d98548b808a wrapped=cbc17ccae213edd7
+options=00800000 native=8d2a65798fa15cc1 frame=743fed5300d0d41f wrapped=cf25c75f21ec2c21
+options=00804000 native=9bd9e65170af9c65 frame=7ffcf14fd2bbf8d7 wrapped=accce12847e7f2ae
+options=00808000 native=af02a81e9da91e68 frame=67e876f59fa2427e wrapped=b583c634e5c6d7ee
+options=0080c000 native=36bb9a9785c6fdee frame=b7328343e3a98603 wrapped=5da9670ad6416a68
+options=08800000 native=ae09560d4395bda8 frame=cdc3c25dbb4b3ab6 wrapped=d79aacda42eb72fd
+options=08804000 native=be015b1f9e1335b1 frame=253b374f670d5291 wrapped=c783077dd355ac6d
+options=08808000 native=f0747fcc835ef1fe frame=6896f121a14ecc87 wrapped=c2bbb3285c5a2490
+options=0880c000 native=63a03f8a9629630f frame=c5e231686c68d276 wrapped=e4556b63126fde73
+=== test_renderer ===
+Renderer menu, default, saved settings, invalid/legacy settings, reset preservation and GPU candidate policy PASS
+=== test_gpu ===
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop
+=== test_menu_layout ===
+426 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+=== test_r30_geometry ===
+Oversized projected opaque triangle recovered; retail, untagged and semi-transparent culls retained PASS
+Partial quad fix=0 interior holes=486
+Partial quad fix=1 interior holes=0
+Mixed metadata quad seam PASS
+=== test_r31 ===
+80 native activation block cases; both conditions, existing counter clear, optimized memory path, adjacent counter preservation, saved modifier PASS
+=== test_renderer_sdl ===
+Renderer: Software
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Renderer: Software
+Same-window software/GL texture readback, 2 actual GL drivers, fallback and recreation PASS

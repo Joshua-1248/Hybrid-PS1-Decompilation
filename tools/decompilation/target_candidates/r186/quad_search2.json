@@ -1,0 +1,44 @@
+{
+  "source": "../r185/split_8003abbc.c",
+  "linker": "../r185/split_8003abbc.ld",
+  "symbol": "split_8003abbc",
+  "profiles": [
+    {
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8
+    }
+  ],
+  "edits": [
+    {
+      "name": "stack_frame",
+      "find": " int result;",
+      "replace": [
+        " int scratch[5];\n #define result scratch[0]\n __asm__ volatile(\"\" : \"=m\"(scratch));"
+      ]
+    },
+    {
+      "name": "index_arithmetic",
+      "find": "(short*)v+i;",
+      "replace": [
+        "(short*)((char*)v+((int)(short)i*2));"
+      ]
+    },
+    {
+      "name": "branch_layout",
+      "find": "if(result>=0)return 0; i=next;\n }while(i<3);",
+      "replace": [
+        "if(result<0){ i=next; } else { return 0; }\n }while(j<3);"
+      ]
+    },
+    {
+      "name": "closing_pack",
+      "find": "register unsigned p __asm__(\"$4\")=(unsigned short)px|((unsigned)py<<16);",
+      "replace": [
+        "register unsigned p __asm__(\"$4\")=(unsigned short)px; py=(unsigned)py<<16; p|=py;"
+      ]
+    }
+  ]
+}

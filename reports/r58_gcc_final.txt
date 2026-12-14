@@ -1,0 +1,23 @@
+pass=0 color=0 median=68.360 FPS 14.628 ms reads=0 blocking_ms=0.000 (36 frames)
+pass=0 color=1 median=69.314 FPS 14.427 ms reads=0 blocking_ms=0.000 (36 frames)
+pass=0 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=1 color=0 median=42.866 FPS 23.328 ms reads=216 blocking_ms=8.859 (36 frames)
+pass=1 color=1 median=38.289 FPS 26.117 ms reads=216 blocking_ms=20.285 (36 frames)
+pass=1 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=2 color=0 median=42.000 FPS 23.809 ms reads=36 blocking_ms=7.569 (36 frames)
+pass=2 color=1 median=39.383 FPS 25.391 ms reads=36 blocking_ms=25.993 (36 frames)
+pass=2 exact cases=44 runs=300 triangles=3113 checks=21 reads=321 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+malformed long-run readback: exact CPU replay PASS
+long-run True Color quicksave and next DMA replay PASS

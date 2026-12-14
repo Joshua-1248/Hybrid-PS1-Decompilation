@@ -1,0 +1,8 @@
+KON waits for pair boundary and sees current start address PASS
+KOFF/KON arbitration and release boundary PASS
+Halfword replacement, high voice bits, readback PASS
+CD capture contents, IRQ9, half status and wrap PASS
+Voice 1 and 3 post-envelope capture PASS
+Unconfigured capture RAM gating PASS
+Pending KON and capture cursor survive snapshot PASS
+Legacy audio snapshot does not replay old writes PASS

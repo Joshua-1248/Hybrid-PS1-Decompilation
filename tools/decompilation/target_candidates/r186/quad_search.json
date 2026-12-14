@@ -1,0 +1,46 @@
+{
+  "source": "../r185/split_8003abbc.c",
+  "linker": "../r185/split_8003abbc.ld",
+  "symbol": "split_8003abbc",
+  "profiles": [
+    {
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8
+    }
+  ],
+  "edits": [
+    {
+      "name": "coordinate_load_order",
+      "find": "ya=a[12]; yb=b[12]; x0=(unsigned short)a[8]; x1=(unsigned short)b[8];",
+      "replace": [
+        "yb=b[12]; ya=a[12]; x1=(unsigned short)b[8]; x0=(unsigned short)a[8];",
+        "x0=(unsigned short)a[8]; x1=(unsigned short)b[8]; ya=a[12]; yb=b[12];"
+      ]
+    },
+    {
+      "name": "initial_constraint_order",
+      "find": "HOLD2(v,i); HOLD2(px,py);",
+      "replace": [
+        "HOLD2(px,py); HOLD2(v,i);",
+        "HOLD2(v,px); HOLD2(i,py);"
+      ]
+    },
+    {
+      "name": "loop_increment",
+      "find": "if(result>=0)return 0; i=next;",
+      "replace": [
+        "if(result>=0)return 0; i=j;"
+      ]
+    },
+    {
+      "name": "closing_edge_register_order",
+      "find": "HOLD2(y0,y1);x0|=y0;x1|=y1;",
+      "replace": [
+        "HOLD2(y0,y1);x1|=y1;x0|=y0;"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "target": "SendPAD",
+  "target_address": "0x8006d354",
+  "candidate_address": "0x8006d354",
+  "address_correct": true,
+  "expected_bytes": 40,
+  "candidate_bytes": 40,
+  "expected_sha256": "859302ede60c7bbaeab79fce741187e62e4b13fa36df0e9b42aa945a98a0d6d9",
+  "candidate_sha256": "d2c29d55de3a23becfbed359a7a1201ab5d84e07bd1c0b51e9391e10422310b0",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 2,
+  "aligned_edit_word_count": 2,
+  "mismatches": [
+    {
+      "offset": "0x0000000c",
+      "retail": "afbf0014",
+      "candidate": "afbf0010",
+      "retail_asm": "sw $ra, 20($sp)",
+      "candidate_asm": "sw $ra, 16($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000018",
+      "retail": "8fbf0014",
+      "candidate": "8fbf0010",
+      "retail_asm": "lw $ra, 20($sp)",
+      "candidate_asm": "lw $ra, 16($sp)",
+      "same_mnemonic": true
+    }
+  ],
+  "alignment": [
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        3,
+        4
+      ],
+      "candidate_word_range": [
+        3,
+        4
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        6,
+        7
+      ],
+      "candidate_word_range": [
+        6,
+        7
+      ]
+    }
+  ],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+}

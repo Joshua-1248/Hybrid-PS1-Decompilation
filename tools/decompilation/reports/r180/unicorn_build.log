@@ -1,0 +1,129 @@
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+Install prefix    /usr/local
+binary directory  /usr/local/bin
+library directory /usr/local/lib
+libexec directory /usr/local/libexec
+include directory /usr/local/include
+config directory  /usr/local/etc
+local state directory   /usr/local/var
+ELF interp prefix /usr/gnemul/qemu-%M
+Build directory   /tmp/r180-uc/unicorn-master/build
+Source path       /tmp/r180-uc/unicorn-master/qemu
+GIT binary        git
+GIT submodules    
+C compiler        /usr/bin/cc
+Host C compiler   cc
+C++ compiler      c++
+Objective-C compiler clang
+ARFLAGS           rv
+CFLAGS            -g 
+QEMU_CFLAGS       -fPIE -DPIE -m64 -mcx16 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -Wstrict-prototypes -Wredundant-decls -Wall -Wundef -Wwrite-strings -Wmissing-prototypes -fno-strict-aliasing -fno-common -fwrapv -std=gnu99  -DUNICORN_HAS_X86 -fPIC -Wexpansion-to-defined -Wendif-labels -Wno-shift-negative-value -Wno-missing-include-dirs -Wempty-body -Wnested-externs -Wformat-security -Wformat-y2k -Winit-self -Wignored-qualifiers -Wold-style-declaration -Wold-style-definition -Wtype-limits -fstack-protector-strong
+QEMU_LDFLAGS      -Wl,--warn-common -Wl,-z,relro -Wl,-z,now -pie -m64  -DUNICORN_HAS_X86 -fPIC -fstack-protector-strong
+make              make
+install           install
+host CPU          x86_64
+host big endian   no
+target list       x86_64-softmmu   
+strip binaries    yes
+static build      no
+mingw32 support   no
+PIE               yes
+TCG support       yes
+malloc trim support yes
+membarrier        no
+madvise           yes
+posix_madvise     yes
+posix_memalign    yes
+debug stack usage no
+tcmalloc support  no
+jemalloc support  no
+avx2 optimization yes
+avx512f optimization no
+-- Configuring done (3.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/r180-uc/unicorn-master/build
+[1/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/glist.c.o
+[2/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/gtestutils.c.o
+[3/80] Building C object CMakeFiles/unicorn-common.dir/list.c.o
+[4/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/gmem.c.o
+[5/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/grand.c.o
+[6/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/gslice.c.o
+[7/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/cutils.c.o
+[8/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/bitops.c.o
+[9/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/gpattern.c.o
+[10/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/crc32c.c.o
+[11/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/bitmap.c.o
+[12/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/gtree.c.o
+[13/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/getauxval.c.o
+[14/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/osdep.c.o
+[15/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/host-utils.c.o
+[16/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/guest-random.c.o
+[17/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/qemu-timer-common.c.o
+[18/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/garray.c.o
+[19/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/qemu-timer.c.o
+[20/80] Building C object CMakeFiles/unicorn-common.dir/glib_compat/glib_compat.c.o
+[21/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/cacheinfo.c.o
+[22/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/range.c.o
+[23/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/pagesize.c.o
+[24/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/qemu-thread-posix.c.o
+[25/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/qht.c.o
+[26/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/exec-vary.c.o
+[27/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/oslib-posix.c.o
+[28/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/softmmu/ioport.c.o
+[29/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/softmmu/memory_mapping.c.o
+[30/80] Building C object CMakeFiles/unicorn-common.dir/qemu/util/qdist.c.o
+[31/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/softmmu/cpus.c.o
+[32/80] Building C object CMakeFiles/unicorn-common.dir/qemu/crypto/aes.c.o
+[33/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/tcg/optimize.c.o
+[34/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/softmmu/memory.c.o
+[35/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/cpu-exec.c.o
+[36/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/tcg/tcg-op-vec.c.o
+[37/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/tcg-all.c.o
+[38/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/cpu-exec-common.c.o
+[39/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/tcg-runtime.c.o
+[40/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/exec.c.o
+[41/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/translator.c.o
+[42/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/softmmu/unicorn_vtlb.c.o
+[43/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/translate-all.c.o
+[44/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/tcg/tcg.c.o
+[45/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/hw/i386/x86.c.o
+[46/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/arch_memory_mapping.c.o
+[47/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/bpt_helper.c.o
+[48/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/cc_helper.c.o
+[49/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/tcg/tcg-op-gvec.c.o
+[50/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/excp_helper.c.o
+[51/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/cputlb.c.o
+[52/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/helper.c.o
+[53/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/machine.c.o
+[54/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/cpu.c.o
+[55/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/tcg/tcg-op.c.o
+[56/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/int_helper.c.o
+[57/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/mem_helper.c.o
+[58/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/misc_helper.c.o
+[59/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/smm_helper.c.o
+[60/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/mpx_helper.c.o
+[61/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/xsave_helper.c.o
+[62/80] Linking C static library libunicorn-common.a
+[63/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/svm_helper.c.o
+[64/80] Building C object CMakeFiles/unicorn.dir/qemu/softmmu/vl.c.o
+[65/80] Building C object CMakeFiles/unicorn.dir/qemu/hw/core/cpu.c.o
+[66/80] Building C object CMakeFiles/unicorn.dir/uc.c.o
+[67/80] Building C object CMakeFiles/unicorn_static.dir/qemu/softmmu/vl.c.o
+[68/80] Building C object CMakeFiles/unicorn_static.dir/qemu/hw/core/cpu.c.o
+[69/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/unicorn.c.o
+[70/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/fpu_helper.c.o
+[71/80] Building C object CMakeFiles/unicorn_static.dir/uc.c.o
+[72/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/seg_helper.c.o
+[73/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/accel/tcg/tcg-runtime-gvec.c.o
+[74/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/fpu/softfloat.c.o
+[75/80] Building C object CMakeFiles/x86_64-softmmu.dir/qemu/target/i386/translate.c.o
+[76/80] Linking C static library libx86_64-softmmu.a
+[77/80] Linking C static library libunicorn_static.a
+[78/80] Linking C shared library libunicorn.so.2
+[79/80] Creating library symlink libunicorn.so
+[80/80] Linking C static library libunicorn.a

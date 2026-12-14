@@ -1,0 +1,13 @@
+{
+  "command": ["{python}", "{tool_dir}/clang_mips_adapter.py", "--source", "{source}", "--elf", "{elf}", "--symbol", "{symbol}", "--address", "{address}", "--", "{flags}"],
+  "profiles": [
+    {"name": "O0", "flags": ["-O0"]},
+    {"name": "O1", "flags": ["-O1", "-fomit-frame-pointer"]},
+    {"name": "O2", "flags": ["-O2", "-fomit-frame-pointer"]},
+    {"name": "O3", "flags": ["-O3", "-fomit-frame-pointer"]},
+    {"name": "Os", "flags": ["-Os", "-fomit-frame-pointer"]},
+    {"name": "Oz", "flags": ["-Oz", "-fomit-frame-pointer"]},
+    {"name": "O2_frame", "flags": ["-O2", "-fno-omit-frame-pointer"]},
+    {"name": "O2_no_inline", "flags": ["-O2", "-fomit-frame-pointer", "-fno-inline"]}
+  ]
+}

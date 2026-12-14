@@ -1,0 +1,26 @@
+{
+  "name": "setrii",
+  "size": 20,
+  "status": "exact",
+  "target": "setrii",
+  "target_address": "0x8006e810",
+  "candidate_address": "0x8006e810",
+  "address_correct": true,
+  "expected_bytes": 20,
+  "candidate_bytes": 20,
+  "expected_sha256": "ebf2ab5b55d34164ce9d996740d82449e99f98e4a65da7dcd9ad6e2f3cae7f17",
+  "candidate_sha256": "ebf2ab5b55d34164ce9d996740d82449e99f98e4a65da7dcd9ad6e2f3cae7f17",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "ecb8a5e5a67bfd8a418d8996f6673a3aacf6b6605ed33bc6eb00629ae779cfe4",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

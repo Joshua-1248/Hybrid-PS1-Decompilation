@@ -1,0 +1,149 @@
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r164_packed_gather.c -ldl -lm -o build/gcc/test_r164_packed_gather
+In file included from tests/../new/gl_primitives.c:423,
+                 from tests/test_r164_packed_gather.c:6:
+tests/../new/gl_surface.inc: In function 'rg_tile_upload':
+tests/../new/gl_surface.inc:188:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  188 |   if(!rg.tile_ssbo)glGenBuffers(1,&rg.tile_ssbo);if(!rg.tile_ssbo)return 0;
+      |   ^~
+tests/../new/gl_surface.inc:188:50: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  188 |   if(!rg.tile_ssbo)glGenBuffers(1,&rg.tile_ssbo);if(!rg.tile_ssbo)return 0;
+      |                                                  ^~
+tests/../new/gl_surface.inc: In function 'rg_compile_tile':
+tests/../new/gl_surface.inc:289:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  289 |  if(!s)return 0;unsigned prog=0;
+      |  ^~
+tests/../new/gl_surface.inc:289:17: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  289 |  if(!s)return 0;unsigned prog=0;
+      |                 ^~~~~~~~
+tests/../new/gl_surface.inc: In function 'rg_depth_init':
+tests/../new/gl_surface.inc:329:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  329 |  if(rg.depth_failed)return 0;if(rg.depth_program&&rg.depth_buffer)return 1;
+      |  ^~
+tests/../new/gl_surface.inc:329:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  329 |  if(rg.depth_failed)return 0;if(rg.depth_program&&rg.depth_buffer)return 1;
+      |                              ^~
+tests/../new/gl_surface.inc: In function 'ng_init':
+tests/../new/gl_surface.inc:347:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  347 |  if(ng.disabled)return 0;if(ng.program[0]&&ng.program[1])return 1;
+      |  ^~
+tests/../new/gl_surface.inc:347:26: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  347 |  if(ng.disabled)return 0;if(ng.program[0]&&ng.program[1])return 1;
+      |                          ^~
+tests/../new/gl_surface.inc: In function 'glr_native_run_finish':
+tests/../new/gl_surface.inc:422:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  422 |  if(!ng.dirty)return 0;if(ng.disabled||!live()||!rgb)return 0;
+      |  ^~
+tests/../new/gl_surface.inc:422:24: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  422 |  if(!ng.dirty)return 0;if(ng.disabled||!live()||!rgb)return 0;
+      |                        ^~
+tests/../new/gl_surface.inc: In function 'rg_upload':
+tests/../new/gl_surface.inc:507:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  507 |  if(!bits)return 1;glMemoryBarrier(BUFFER_UPDATE_BARRIER|SHADER_STORAGE_BARRIER);
+      |  ^~
+tests/../new/gl_surface.inc:507:20: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  507 |  if(!bits)return 1;glMemoryBarrier(BUFFER_UPDATE_BARRIER|SHADER_STORAGE_BARRIER);
+      |                    ^~~~~~~~~~~~~~~
+tests/../new/gl_surface.inc: In function 'rg_flush_tri':
+tests/../new/gl_surface.inc:535:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  535 |    if(overlap)rg_scope_barrier();for(unsigned j=0;j<n;j++)rg_scope_rect(rg.batch_jobs[j]);}}
+      |    ^~
+tests/../new/gl_surface.inc:535:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  535 |    if(overlap)rg_scope_barrier();for(unsigned j=0;j<n;j++)rg_scope_rect(rg.batch_jobs[j]);}}
+      |                                  ^~~
+tests/../new/gl_surface.inc: In function 'rg_flush':
+tests/../new/gl_surface.inc:567:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  567 |  if(!rg.px||!live()||ng.pair_fault)return 0;if(!rg_upload(rg.cpu_dirty)||!rg_flush_tri())return 0;rg_scope_close();if(!rg.n)return 1;
+      |  ^~
+tests/../new/gl_surface.inc:567:45: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  567 |  if(!rg.px||!live()||ng.pair_fault)return 0;if(!rg_upload(rg.cpu_dirty)||!rg_flush_tri())return 0;rg_scope_close();if(!rg.n)return 1;
+      |                                             ^~
+tests/../new/gl_surface.inc: In function 'glr_begin':
+tests/../new/gl_surface.inc:600:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  600 |  if(rg.px)return rg.px==px&&rg.rgb==rgb;if(!rg_requested||!glp_available()||!live()||!rg_resolve||!px)return 0;
+      |  ^~
+tests/../new/gl_surface.inc:600:41: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  600 |  if(rg.px)return rg.px==px&&rg.rgb==rgb;if(!rg_requested||!glp_available()||!live()||!rg_resolve||!px)return 0;
+      |                                         ^~
+tests/../new/gl_surface.inc: In function 'glr_pixel':
+tests/../new/gl_surface.inc:645:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  645 |  if(!rg.px||i>=1024u*512||ng.pair_fault)return 0;rg_scope_close();if(ng.pair_fault)return 0;if(rg.batch_n&&!rg_flush()){rg_failed();return 0;}uint32_t bit=1u<<(i&31);if(rg.n==8192||(rg.seen[i>>5]&bit)){if(!rg_flush()){rg_failed();return 0;}}rg.seen[i>>5]|=bit;uint32_t*q=rg.queue[rg.n++];q[0]=i;q[1]=p;q[2]=rgb;q[3]=(mask&2)|(semi?4:0)|((mode&3)<<3);rg.queued_bands|=1u<<(i>>14);return 1;
+      |  ^~
+tests/../new/gl_surface.inc:645:50: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  645 |  if(!rg.px||i>=1024u*512||ng.pair_fault)return 0;rg_scope_close();if(ng.pair_fault)return 0;if(rg.batch_n&&!rg_flush()){rg_failed();return 0;}uint32_t bit=1u<<(i&31);if(rg.n==8192||(rg.seen[i>>5]&bit)){if(!rg_flush()){rg_failed();return 0;}}rg.seen[i>>5]|=bit;uint32_t*q=rg.queue[rg.n++];q[0]=i;q[1]=p;q[2]=rgb;q[3]=(mask&2)|(semi?4:0)|((mode&3)<<3);rg.queued_bands|=1u<<(i>>14);return 1;
+      |                                                  ^~~~~~~~~~~~~~
+tests/../new/gl_surface.inc: In function 'glr_fill':
+tests/../new/gl_surface.inc:648:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  648 |  if(!rg.px)return 0;if(!w||!h)return 1;if(w>1024||h>512)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |  ^~
+tests/../new/gl_surface.inc:648:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  648 |  if(!rg.px)return 0;if(!w||!h)return 1;if(w>1024||h>512)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |                     ^~
+tests/../new/gl_surface.inc: In function 'rg_texture_dirty':
+tests/../new/gl_surface.inc:680:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  680 |   if(y0<(unsigned)p[12])y0=p[12];if(y1>(unsigned)p[12]+256)y1=p[12]+256;
+      |   ^~
+tests/../new/gl_surface.inc:680:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  680 |   if(y0<(unsigned)p[12])y0=p[12];if(y1>(unsigned)p[12]+256)y1=p[12]+256;
+      |                                  ^~
+tests/../new/gl_surface.inc: In function 'pb_mark':
+tests/../new/gl_surface.inc:954:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  954 |    if(x1>p[0]+p[2]-1)x1=p[0]+p[2]-1;if(y1>p[1]+p[3]-1)y1=p[1]+p[3]-1;}
+      |    ^~
+tests/../new/gl_surface.inc:954:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  954 |    if(x1>p[0]+p[2]-1)x1=p[0]+p[2]-1;if(y1>p[1]+p[3]-1)y1=p[1]+p[3]-1;}
+      |                                     ^~
+tests/../new/gl_surface.inc:957:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  957 |    if(tx>=tw||ty>=th)return 0;uint32_t*w=&m[ty*tw+tx];
+      |    ^~
+tests/../new/gl_surface.inc:957:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  957 |    if(tx>=tw||ty>=th)return 0;uint32_t*w=&m[ty*tw+tx];
+      |                               ^~~~~~~~
+tests/../new/gl_surface.inc:958:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  958 |    if(!*w)pb.list[2*pb.tiles++]=(int32_t)((s<<31)|(ty<<16)|tx);*w|=bit;
+      |    ^~
+tests/../new/gl_surface.inc:958:64: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  958 |    if(!*w)pb.list[2*pb.tiles++]=(int32_t)((s<<31)|(ty<<16)|tx);*w|=bit;
+      |                                                                ^
+tests/../new/gl_surface.inc: In function 'glr_depth_draw':
+tests/../new/gl_surface.inc:1019:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1019 |  if(!rg_depth_init())return 0;rg.depth_request=1;int ok=glr_draw(vram,job,bias,seam,rejected);rg.depth_request=0;
+      |  ^~
+tests/../new/gl_surface.inc:1019:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1019 |  if(!rg_depth_init())return 0;rg.depth_request=1;int ok=glr_draw(vram,job,bias,seam,rejected);rg.depth_request=0;
+      |                               ^~
+tests/../new/gl_surface.inc: In function 'glr_draw':
+tests/../new/gl_surface.inc:1023:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1023 |  if(!rg.px||ng.pair_fault)return 0;int depth=rg.depth_request;if(!depth)glr_depth_boundary();const int32_t*p=job->p;int wide=depth||seam||rejected||!high_eligible_limit(p,rg.w,rg.rgb,1);if(wide&&!high_eligible_grid(p,rg.w,rg.rgb,1,1))return 0;
+      |  ^~
+tests/../new/gl_surface.inc:1023:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1023 |  if(!rg.px||ng.pair_fault)return 0;int depth=rg.depth_request;if(!depth)glr_depth_boundary();const int32_t*p=job->p;int wide=depth||seam||rejected||!high_eligible_limit(p,rg.w,rg.rgb,1);if(wide&&!high_eligible_grid(p,rg.w,rg.rgb,1,1))return 0;
+      |                                    ^~~
+tests/../new/gl_surface.inc: In function 'glr_present':
+tests/../new/gl_surface.inc:1140:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1140 |  if(!rg.px||tw<=0||th<=0||dw<=0||dh<=0)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |  ^~
+tests/../new/gl_surface.inc:1140:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1140 |  if(!rg.px||tw<=0||th<=0||dw<=0||dh<=0)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |                                                 ^~
+tests/../new/gl_surface.inc: At top level:
+tests/../new/gl_surface.inc:769:13: warning: 'pb_replace_all' defined but not used [-Wunused-function]
+  769 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
+      |             ^~~~~~~~~~~~~~
+build/gcc/test_r164_packed_gather
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+legacy=1 full=0 pixels=4790 bytes=38320 reads=1 PASS
+legacy=0 full=0 pixels=4790 bytes=28860 reads=1 PASS
+legacy=1 full=1 pixels=524288 bytes=4194304 reads=1 PASS
+legacy=0 full=1 pixels=524288 bytes=3145728 reads=1 PASS
+R164 full-surface parity and invalid-value rejection PASS

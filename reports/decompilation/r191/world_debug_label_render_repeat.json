@@ -1,0 +1,26 @@
+{
+  "name": "world_debug_label_render",
+  "variant": "label_recheck",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 224,
+  "target": "world_debug_label_render",
+  "target_address": "0x8002e584",
+  "candidate_address": "0x8002e584",
+  "address_correct": true,
+  "expected_bytes": 224,
+  "candidate_bytes": 224,
+  "expected_sha256": "a48e47a2f723698ca76a9ce922f226e8075eb65681811da526c106604a5f0989",
+  "candidate_sha256": "a48e47a2f723698ca76a9ce922f226e8075eb65681811da526c106604a5f0989",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "1362bbe153b1db4927021d355cf478fbae36e29f9f4c5ae4fc907929cf459fcd",
+  "maspsx_small_data": 0
+}

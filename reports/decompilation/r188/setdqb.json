@@ -1,0 +1,26 @@
+{
+  "name": "setdqb",
+  "size": 12,
+  "status": "exact",
+  "target": "setdqb",
+  "target_address": "0x8006e850",
+  "candidate_address": "0x8006e850",
+  "address_correct": true,
+  "expected_bytes": 12,
+  "candidate_bytes": 12,
+  "expected_sha256": "82fe222ec657dc8d11063c998d2a78c33a8c451f20b4c3e8f96d693f9a091070",
+  "candidate_sha256": "82fe222ec657dc8d11063c998d2a78c33a8c451f20b4c3e8f96d693f9a091070",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "182e2b233c6194d4259b02106fa3565f5ab65a1907f98924a6ca096f7708cc91",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

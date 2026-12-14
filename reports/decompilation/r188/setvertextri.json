@@ -1,0 +1,26 @@
+{
+  "name": "setvertextri",
+  "size": 32,
+  "status": "exact",
+  "target": "setvertextri",
+  "target_address": "0x8006e77c",
+  "candidate_address": "0x8006e77c",
+  "address_correct": true,
+  "expected_bytes": 32,
+  "candidate_bytes": 32,
+  "expected_sha256": "3eccebd144d7b6f0d0646a1f467529f2fc7e48c9710d690f881bd866ac476944",
+  "candidate_sha256": "3eccebd144d7b6f0d0646a1f467529f2fc7e48c9710d690f881bd866ac476944",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "80b071cddffebb37742a482a7243a14df93d0b2d3e29ff6752f747026f423393",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

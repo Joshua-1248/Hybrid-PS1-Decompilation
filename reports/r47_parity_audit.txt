@@ -1,0 +1,12 @@
+gcc GL=0 selected: 10 exact R46/R47 final display and native VRAM hash comparisons PASS
+gcc GL=1 selected: 10 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=0 selected: 10 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=1 selected: 10 exact R46/R47 final display and native VRAM hash comparisons PASS
+gcc GL=0 _matrix: 64 exact R46/R47 final display and native VRAM hash comparisons PASS
+gcc GL=1 _matrix: 64 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=0 _matrix: 64 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=1 _matrix: 64 exact R46/R47 final display and native VRAM hash comparisons PASS
+gcc GL=0 _1440: 3 exact R46/R47 final display and native VRAM hash comparisons PASS
+gcc GL=1 _1440: 3 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=0 _1440: 3 exact R46/R47 final display and native VRAM hash comparisons PASS
+clang GL=1 _1440: 3 exact R46/R47 final display and native VRAM hash comparisons PASS

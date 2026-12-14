@@ -1,0 +1,210 @@
+{
+  "revision": "R199",
+  "baseline": "R198",
+  "baseline_sha256": "c98446d0f2880ec9fa0c10ab757c1bdbe48d631b8039e3f9fc24fa6b3121d7af",
+  "matching_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "new_exact_functions": 0,
+  "attempts": 101,
+  "counts": {
+    "nonmatching": 99,
+    "failed": 2
+  },
+  "drafts": [
+    {
+      "name": "auto_func_80019ac8",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_80019ac8/sym_gp_nv_o2/auto_func_80019ac8.c",
+      "expected_bytes": 1076,
+      "candidate_bytes": 1088,
+      "aligned_edit_word_count": 144,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Memory-card detection and initialization",
+      "target_address": "0x80019ac8"
+    },
+    {
+      "name": "auto_func_80024340",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_80024340/target0o2/auto_func_80024340.c",
+      "expected_bytes": 704,
+      "candidate_bytes": 716,
+      "aligned_edit_word_count": 40,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Timed sequence processing and dispatch",
+      "target_address": "0x80024340"
+    },
+    {
+      "name": "auto_func_80043978",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_80043978/sym_gp_nv_o1/auto_func_80043978.c",
+      "expected_bytes": 928,
+      "candidate_bytes": 896,
+      "aligned_edit_word_count": 90,
+      "status": "nonmatching",
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Password/cheat code handling",
+      "target_address": "0x80043978"
+    },
+    {
+      "name": "auto_func_80044acc",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_80044acc/gp_nv_o2/auto_func_80044acc.c",
+      "expected_bytes": 896,
+      "candidate_bytes": 832,
+      "aligned_edit_word_count": 233,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Beveled HUD panel drawing",
+      "target_address": "0x80044acc"
+    },
+    {
+      "name": "auto_func_800453ac",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_800453ac/sym_gp_nv_o2/auto_func_800453ac.c",
+      "expected_bytes": 940,
+      "candidate_bytes": 836,
+      "aligned_edit_word_count": 229,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "HUD textured bar drawing",
+      "target_address": "0x800453ac"
+    },
+    {
+      "name": "auto_func_8005a5e8",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_8005a5e8/sym_gp_nv_o1/auto_func_8005a5e8.c",
+      "expected_bytes": 700,
+      "candidate_bytes": 692,
+      "aligned_edit_word_count": 63,
+      "status": "nonmatching",
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Scrolling text presentation",
+      "target_address": "0x8005a5e8"
+    },
+    {
+      "name": "auto_func_8005be58",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_8005be58/sym_gp_nv_o1/auto_func_8005be58.c",
+      "expected_bytes": 888,
+      "candidate_bytes": 916,
+      "aligned_edit_word_count": 144,
+      "status": "nonmatching",
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Intermission/presentation flow",
+      "target_address": "0x8005be58"
+    },
+    {
+      "name": "auto_func_8006ae08",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_8006ae08/sym_gp_nv_o2/auto_func_8006ae08.c",
+      "expected_bytes": 704,
+      "candidate_bytes": 740,
+      "aligned_edit_word_count": 94,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Persistent game-state export",
+      "target_address": "0x8006ae08"
+    },
+    {
+      "name": "auto_func_8006b0c8",
+      "source": "tools/decompilation/target_candidates/r199/auto_func_8006b0c8/sym_gp_nv_o2/auto_func_8006b0c8.c",
+      "expected_bytes": 1160,
+      "candidate_bytes": 1052,
+      "aligned_edit_word_count": 147,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Persistent game-state import",
+      "target_address": "0x8006b0c8"
+    },
+    {
+      "name": "auto_static_8005c1d0",
+      "source": "tools/decompilation/target_candidates/r199/auto_static_8005c1d0/sym_gp_nv_o1/auto_static_8005c1d0.c",
+      "expected_bytes": 764,
+      "candidate_bytes": 764,
+      "aligned_edit_word_count": 60,
+      "status": "nonmatching",
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Timed menu selection",
+      "target_address": "0x8005c1d0"
+    },
+    {
+      "name": "xbuild_8001cbf0",
+      "source": "tools/decompilation/target_candidates/r199/xbuild_8001cbf0/sym_gp_nv_o2/xbuild_8001cbf0.c",
+      "expected_bytes": 684,
+      "candidate_bytes": 696,
+      "aligned_edit_word_count": 75,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "CD sector reads and retries",
+      "target_address": "0x8001cbf0"
+    },
+    {
+      "name": "xbuild_80027fd0",
+      "source": "tools/decompilation/target_candidates/r199/xbuild_80027fd0/sym_gp_nv_o1/xbuild_80027fd0.c",
+      "expected_bytes": 684,
+      "candidate_bytes": 672,
+      "aligned_edit_word_count": 108,
+      "status": "nonmatching",
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "description": "Display diagnostic loop",
+      "target_address": "0x80027fd0"
+    }
+  ],
+  "draft_retail_bytes": 10128,
+  "inventory_filter": "ASM ranges with no dedicated C candidate found by filename before R199; excluded mass M2C R187/R188 drafts. Not proof of absence of historical research.",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "behavioral_validation": false,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173"
+}

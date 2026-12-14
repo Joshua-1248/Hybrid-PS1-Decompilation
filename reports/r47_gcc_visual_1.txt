@@ -1,0 +1,13 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+visual gl=1 mask=00 FPS=262.573 ms=3.808 frame=de8c64d1376a93be native=05fa084d176cc6dd
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+visual gl=1 mask=01 FPS=39.099 ms=25.576 frame=75a79ae63f25582d native=05fa084d176cc6dd
+visual gl=1 mask=02 FPS=325.288 ms=3.074 frame=e0a31843671c253d native=05fa084d176cc6dd
+visual gl=1 mask=03 FPS=31.137 ms=32.116 frame=e5dafbd65e0e0f9b native=05fa084d176cc6dd
+visual gl=1 mask=04 FPS=256.673 ms=3.896 frame=44b9cd758aa93746 native=790e1db365548ae2
+visual gl=1 mask=05 FPS=34.578 ms=28.921 frame=730adcf4e7ef3c5b native=790e1db365548ae2
+visual gl=1 mask=09 FPS=30.952 ms=32.308 frame=e17d9639ca480ffe native=09f564e6b56df225
+visual gl=1 mask=17 FPS=51.298 ms=19.494 frame=6a0b57e7ad358f10 native=7c2280ba4a64b1ad
+visual gl=1 mask=33 FPS=47.332 ms=21.127 frame=8277b82464fe640c native=020c299329acdc29
+visual gl=1 mask=63 FPS=38.520 ms=25.960 frame=4d7c467133303494 native=b04d14974e73ce9c
+enhanced commits=1852 checks=29 failures=0 readback=723653140

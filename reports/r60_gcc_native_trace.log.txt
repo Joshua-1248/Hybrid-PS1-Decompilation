@@ -1,0 +1,19 @@
+Disc: ISO9660 synthesised from /tmp/hybrid-r60-lETnrJ/game (0 files, 1 directories, 177 data sectors, 0 audio tracks)
+CD cmd 09 params @393216
+Audio trace: CD flush frames=1024 step=393216
+Audio trace: KON voice=0 step=0 addr=01000 pitch=1000
+Audio trace: KON voice=0 step=0 addr=01000 pitch=1000
+Audio trace: KOFF voice=0 step=24576
+Audio trace: KON voice=0 step=24960 addr=01000 pitch=1000
+Audio trace: KON voice=0 step=0 addr=01000 pitch=1000
+Audio trace: ENDX one-shot voice=0 sample=2140
+Audio trace: KON voice=0 step=24576 addr=01000 pitch=1000
+Audio trace: native voice request bank=0 channel=1 arg2=0 caller=ffffffff step=0
+Audio trace: native voice request bank=0 channel=1 arg2=1 caller=ffffffff step=0
+Audio trace: native voice dispatch bank=0 channel=1 arg2=1 caller=80069e34 step=12
+Audio trace: native voice request bank=0 channel=1 arg2=0 caller=ffffffff step=0 (PC mute preference)
+CD Pause preserves 1024 elapsed audible frames before queue flush PASS
+DMA4 preserves elapsed voice samples before sound RAM overwrite PASS
+SPU aligned start/repeat, repeated release, retrigger envelope and output PASS
+SPU one-shot completion and ENDX retrigger PASS
+Original native request/cooldown, forced dispatch and PC mute distinguished PASS

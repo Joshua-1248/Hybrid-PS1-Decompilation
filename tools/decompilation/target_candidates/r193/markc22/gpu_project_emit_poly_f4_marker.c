@@ -1,0 +1,27 @@
+typedef unsigned U; typedef unsigned short H; typedef unsigned char B;
+typedef struct { U tag,color; H xy[8]; } Packet;
+extern Packet *cursor; extern U *ot;
+void gpu_project_emit_poly_f4_marker(short x,short z,U *color) {
+ struct { H in[4]; short out[4]; } f;
+ register H *pout __asm__("$2");
+ register U a __asm__("$12"),b __asm__("$13"),c __asm__("$14");
+ register int sx __asm__("$2");
+ register Packet *p __asm__("$3");
+ register U *table __asm__("$4");
+ register U hi __asm__("$6"),lo __asm__("$7");
+ register U tag __asm__("$5");
+ register U y __asm__("$4");
+ volatile H *r; register U v __asm__("$2");
+ f.in[0]=x;f.in[2]=z;
+ __asm__ volatile("lwc2 $0,%0\n\tlwc2 $1,%1\n\tnop\n\tnop\n\t.word 0x4a486012" ::"m"(f.in[0]),"m"(f.in[2]):"memory");
+ pout=(H*)f.out; __asm__ volatile(".word 0x480c4800\n\t.word 0x480d5000\n\t.word 0x480e5800" :"=r"(a),"=r"(b),"=r"(c):"r"(pout));
+ ((volatile H*)pout)[0]=a;((volatile H*)pout)[1]=b;((volatile H*)pout)[2]=c;
+ sx=f.out[0];r=(H*)f.out;if(sx<0)sx=-sx;
+ if(sx<160 && (H)(r[2]+89)<239) {
+  y=150;__asm__("" : "=r"(y):"0"(y));p=cursor;cursor=p+1;((B*)p)[3]=5;((B*)p)[7]=40;
+p->xy[0]=r[0]+160;__asm__ volatile("" ::: "memory");p->xy[1]=y-r[2];__asm__ volatile("" ::: "memory");p->xy[2]=r[0]+162;__asm__ volatile("" ::: "memory");p->xy[3]=y-r[2];__asm__ volatile("" ::: "memory");
+p->xy[4]=r[0]+160;__asm__ volatile("" ::: "memory");y=152;p->xy[5]=y-r[2];__asm__ volatile("" ::: "memory");v=r[0];lo=0xff0000;__asm__("" : "=r"(lo),"=r"(v):"0"(lo),"1"(v));p->xy[6]=v+162;__asm__ volatile("" ::: "memory");v=r[2];tag=p->tag;p->xy[7]=y-v;__asm__ volatile("" ::: "memory");
+v=*color;lo|=0xffff;p->color=v;__asm__ volatile("" ::: "memory");table=ot;hi=0xff000000;
+  p->tag=(tag&hi)|(table[29]&lo);table[29]=(table[29]&hi)|((U)p&lo);
+ }
+}

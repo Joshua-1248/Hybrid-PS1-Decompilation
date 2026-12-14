@@ -1,0 +1,16 @@
+# R138 — Continuous True 3D, billboard sizing and model clipping
+
+## Changes
+- The R137 yaw-only room grid and camera-space room clipping routes now operate over the entire permitted pitch range when True 3D and Window-Resolution 3D are active. Full Vertical Look only controls the extended pitch range. No +/-340 mode switch remains in these routes.
+- Extend authenticated original model packet clipping and culling recovery across the True 3D range; independent of the geometry-crack setting. Preserve genuine backfaces, stale-metadata rejection and original-mode behavior.
+- At the original ECD billboard writer 8002bae4, use live camera-relative endpoints and dimensions to generate a camera-facing quad with perspective size at center depth, respecting texture aspect, mirror, original UV and material. Authenticate linked packet metadata and support both regular and optimized writes; clip in the enhanced pipeline. This does not replace every sprite writer or HUD/weapon overlays.
+- When True 3D, Full Vertical Look and Vertical Aiming Ray are active, manual hitscan uses the original sine table to calculate a length-preserving 3D direction, including zero X/Z displacement at +/-1024 pitch. The endpoint hook applies at the authenticated original collision-call boundary; manual hitscan takes precedence over hitscan auto-aim in this mode.
+- Defaults unchanged: True 3D and Full Vertical Look Off; supported existing hardware acceleration On. Original pitch clamps and saved preferences preserved.
+
+## Verification
+Authenticated Japanese retail main executable SHA-256: 968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401. Incremental GCC and Clang builds retain generated retail AOT objects. Exact hook route checker verifies 32 addresses. See final compiler logs in `reports/R138_video/` for the current regression runs.
+
+Tests: `test_r138_full_view` exercises 36 actual ECD packet/DMA cases, 72 hitscan endpoint cases and 28 room-route threshold cases per compiler. `test_r138_model_clip` exercises 128 original model packet cases including 24 software/OpenGL full-frame and native VRAM comparisons per compiler. `test_r137_room_visibility` repeats previous room grid, visibility and per-texel depth tests. `test_r135_full_look` checks settings, inputs and pitch restoration. `test_r95_billboard` checks 1024 legacy ECD comparisons; `test_r58_vertical_ray` checks 304 legacy collision-call cases. Run GL tests with SDL_VIDEODRIVER=offscreen and LIBGL_ALWAYS_SOFTWARE=1; full-view and legacy ECD/ray tests take the local retail EXE as argument. No raw retail EXE or generated build tree bundled.
+
+## Limits
+The original collision routine's equal-horizontal-coordinate branch bypasses ordinary wall/plane tracing. Exact vertical hitscan endpoints are supported, but floor/ceiling impact and actor intersection at this boundary are not verified or solved. Projectile and melee paths still use the prior ray limits. Other ECD sprite writers and physical gameplay appearance require live testing. Enhanced depth parity is not asserted for CPU fallback. OpenGL tests use Mesa llvmpipe; physical GPU performance and gameplay at arbitrary angles are unmeasured. No new byte-matching C promotions. Private checkpoint; historical rights review remains open.

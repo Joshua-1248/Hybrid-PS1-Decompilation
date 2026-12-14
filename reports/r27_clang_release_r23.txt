@@ -1,0 +1,6 @@
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Geometry crack fix: one-pixel seam closed, untagged/semitransparent coverage unchanged PASS
+Classic/Modern independent binding, persistent renderer options and native action mask override PASS
+native target lock suppression and hostile-only damage, dormant/protected/zero-health/final-slot enemies PASS
+full noclip: native movement tail, repeated void travel, stationary void, signed-coordinate edge, unindexed sector reentry, sector lists and camera publication PASS

@@ -1,0 +1,5 @@
+gcc renderer=0: 64/64 R49 matrix hashes match
+gcc renderer=1: 64/64 R49 matrix hashes match
+clang renderer=0: 64/64 R49 matrix hashes match
+clang renderer=1: 64/64 R49 matrix hashes match
+Total: 256 matrix results, 46 independently timed comparisons. All matched both frame and VRAM hashes.

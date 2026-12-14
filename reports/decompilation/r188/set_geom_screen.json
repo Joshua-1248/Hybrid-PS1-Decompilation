@@ -1,0 +1,26 @@
+{
+  "name": "set_geom_screen",
+  "size": 12,
+  "status": "exact",
+  "target": "set_geom_screen",
+  "target_address": "0x8006e89c",
+  "candidate_address": "0x8006e89c",
+  "address_correct": true,
+  "expected_bytes": 12,
+  "candidate_bytes": 12,
+  "expected_sha256": "d8c79a8c2661cba5b0c79fdf925407b5a4945c383bb0c8c293287878a693cac2",
+  "candidate_sha256": "d8c79a8c2661cba5b0c79fdf925407b5a4945c383bb0c8c293287878a693cac2",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "17b046960e8d3ebf7c560b3e6cc019e9af366e8bf387414fa94a8e92d1e15163",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

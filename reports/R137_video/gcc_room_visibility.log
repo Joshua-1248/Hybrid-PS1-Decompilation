@@ -1,0 +1,104 @@
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+visibility sign=-1 region=0 current=0 active=1 usec=0 dest=80065dec expected=80065dec
+visibility sign=-1 region=1 current=0 active=1 usec=0 dest=80065fac expected=80065fac
+visibility sign=-1 region=2 current=0 active=1 usec=0 dest=80065fac expected=80065fac
+visibility sign=-1 region=1 current=1 active=1 usec=0 dest=80065dec expected=80065dec
+visibility sign=-1 region=1 current=0 active=0 usec=0 dest=80065c0c expected=80065c0c
+visibility sign=-1 region=0 current=0 active=1 usec=1 dest=80065dec expected=80065dec
+visibility sign=-1 region=1 current=0 active=1 usec=1 dest=80065fac expected=80065fac
+visibility sign=-1 region=2 current=0 active=1 usec=1 dest=80065fac expected=80065fac
+visibility sign=-1 region=1 current=1 active=1 usec=1 dest=80065dec expected=80065dec
+visibility sign=-1 region=1 current=0 active=0 usec=1 dest=80065c0c expected=80065c0c
+visibility sign=1 region=0 current=0 active=1 usec=0 dest=80065dec expected=80065dec
+visibility sign=1 region=1 current=0 active=1 usec=0 dest=80065fac expected=80065fac
+visibility sign=1 region=2 current=0 active=1 usec=0 dest=80065fac expected=80065fac
+visibility sign=1 region=1 current=1 active=1 usec=0 dest=80065dec expected=80065dec
+visibility sign=1 region=1 current=0 active=0 usec=0 dest=80065c0c expected=80065c0c
+visibility sign=1 region=0 current=0 active=1 usec=1 dest=80065dec expected=80065dec
+visibility sign=1 region=1 current=0 active=1 usec=1 dest=80065fac expected=80065fac
+visibility sign=1 region=2 current=0 active=1 usec=1 dest=80065fac expected=80065fac
+visibility sign=1 region=1 current=1 active=1 usec=1 dest=80065dec expected=80065dec
+visibility sign=1 region=1 current=0 active=0 usec=1 dest=80065c0c expected=80065c0c
+grid pitch=-1024 yaw=0 active=0 native=0 XZ retained=0 PASS
+grid pitch=-512 yaw=0 active=0 native=0 XZ retained=1 PASS
+grid pitch=-1024 yaw=0 active=0 native=1 XZ retained=0 PASS
+grid pitch=-512 yaw=0 active=0 native=1 XZ retained=1 PASS
+grid pitch=-1024 yaw=0 active=1 native=0 XZ retained=1 PASS
+grid pitch=-512 yaw=0 active=1 native=0 XZ retained=1 PASS
+grid pitch=-1024 yaw=0 active=1 native=1 XZ retained=1 PASS
+grid pitch=-512 yaw=0 active=1 native=1 XZ retained=1 PASS
+grid pitch=-1024 yaw=1 active=0 native=0 XZ retained=0 PASS
+grid pitch=-512 yaw=1 active=0 native=0 XZ retained=1 PASS
+grid pitch=-1024 yaw=1 active=0 native=1 XZ retained=0 PASS
+grid pitch=-512 yaw=1 active=0 native=1 XZ retained=1 PASS
+grid pitch=-1024 yaw=1 active=1 native=0 XZ retained=1 PASS
+grid pitch=-512 yaw=1 active=1 native=0 XZ retained=1 PASS
+grid pitch=-1024 yaw=1 active=1 native=1 XZ retained=1 PASS
+grid pitch=-512 yaw=1 active=1 native=1 XZ retained=1 PASS
+grid pitch=1024 yaw=0 active=0 native=0 XZ retained=0 PASS
+grid pitch=512 yaw=0 active=0 native=0 XZ retained=1 PASS
+grid pitch=1024 yaw=0 active=0 native=1 XZ retained=0 PASS
+grid pitch=512 yaw=0 active=0 native=1 XZ retained=1 PASS
+grid pitch=1024 yaw=0 active=1 native=0 XZ retained=1 PASS
+grid pitch=512 yaw=0 active=1 native=0 XZ retained=1 PASS
+grid pitch=1024 yaw=0 active=1 native=1 XZ retained=1 PASS
+grid pitch=512 yaw=0 active=1 native=1 XZ retained=1 PASS
+grid pitch=1024 yaw=1 active=0 native=0 XZ retained=0 PASS
+grid pitch=512 yaw=1 active=0 native=0 XZ retained=1 PASS
+grid pitch=1024 yaw=1 active=0 native=1 XZ retained=0 PASS
+grid pitch=512 yaw=1 active=0 native=1 XZ retained=1 PASS
+grid pitch=1024 yaw=1 active=1 native=0 XZ retained=1 PASS
+grid pitch=512 yaw=1 active=1 native=0 XZ retained=1 PASS
+grid pitch=1024 yaw=1 active=1 native=1 XZ retained=1 PASS
+grid pitch=512 yaw=1 active=1 native=1 XZ retained=1 PASS
+depth sign=-1 reverse=0 mode=0 env=0 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=0 mode=0 env=1 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=0 mode=1 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=0 mode=1 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=0 mode=2 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=0 mode=2 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=0 env=0 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=0 env=1 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=1 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=1 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=2 env=0 draws=8 color=7c7c00 expected=7c7c00
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=-1 reverse=1 mode=2 env=1 draws=8 color=7c7c00 expected=7c7c00
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=0 env=0 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=0 env=1 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=1 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=1 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=2 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=0 mode=2 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=0 env=0 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=0 env=1 draws=8 color=00f800 expected=00f800
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=1 env=0 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=1 env=1 draws=8 color=f80000 expected=f80000
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=2 env=0 draws=8 color=7c7c00 expected=7c7c00
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+depth sign=1 reverse=1 mode=2 env=1 draws=8 color=7c7c00 expected=7c7c00
+R137 visibility and per-texel room depth PASS

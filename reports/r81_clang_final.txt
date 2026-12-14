@@ -1,0 +1,7 @@
+384 flat/Gouraud oversized polygon cases PASS (horizontal/vertical, native/high, true color, fix-off, blended and unsafe provenance rejection)
+JP 0x8003207c black room emitter, tags erased micro=0 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=0 fix=1 native=26240 high=104960
+JP 0x8003207c black room emitter, tags erased micro=1 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=1 fix=1 native=26240 high=104960
+JP 8003abbc: 1024 differential cases PASS, false=688 true=336 NCLIP counts=205/106/337/376
+JP 8005defc: 1024 differential cases PASS, false=428 true=596 NCLIP counts=208/117/67/632

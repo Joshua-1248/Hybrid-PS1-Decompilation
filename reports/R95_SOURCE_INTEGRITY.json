@@ -1,0 +1,29 @@
+{
+  "baseline": "Hybrid_PC_R94_DECOMPILATION_SWEEP_SOURCE_R93_BINARIES.zip",
+  "unchanged": 2123,
+  "modified": [
+    "Makefile",
+    "README.md",
+    "decomp_drafts/README.md",
+    "tools/decomp_inventory.py"
+  ],
+  "added_before_integrity_report": [
+    "decomp_drafts/ecd_billboard_8002bae4.c",
+    "decomp_drafts/ecd_radial_8002bfc0.c",
+    "reports/R95_RELEASE_NOTES.md",
+    "reports/R95_decomp_inventory/rendering_address_window.csv",
+    "reports/R95_decomp_inventory/summary.json",
+    "reports/R95_decomp_inventory/unmatched_asm.csv",
+    "reports/r95_clang_billboard.log",
+    "reports/r95_clang_radial.log",
+    "reports/r95_gcc_billboard.log",
+    "reports/r95_gcc_radial.log",
+    "tests/test_r95_billboard.c",
+    "tests/test_r95_radial.c"
+  ],
+  "removed": [],
+  "binaries": {
+    "bin/hybrid_pc_gcc": "c95e89bbc4986a7868465475b4184ccec26dc458400c16f54eacd71a1983e671",
+    "bin/hybrid_pc_clang": "c9fd60b385224eed92d76b77318e0c97d8efba3fc5c05b49809be22833cfa647"
+  }
+}

@@ -1,0 +1,37 @@
+Existing unchanged: 2324
+Changed: 12
+Added before manifest: 17
+Removed: 0
+
+Changed files:
+Makefile
+README.md
+RELEASE_COMPLIANCE.md
+SOURCE_PROVENANCE.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_gpu_bridge.h
+new/gl_high_dma_pair.h
+new/raster_audit.h
+src/frontend.c
+src/main.c
+tests/test_r106_corrected_batch.c
+
+Added files:
+reports/R107_RELEASE_NOTES.md
+reports/R107_video/binary_sha256.txt
+reports/R107_video/clang_build.exit
+reports/R107_video/clang_build.log
+reports/R107_video/clang_mirror.exit
+reports/R107_video/clang_mirror.log
+reports/R107_video/clang_r106_regression.exit
+reports/R107_video/clang_r106_regression.log
+reports/R107_video/gcc_build.exit
+reports/R107_video/gcc_build.log
+reports/R107_video/gcc_mirror.exit
+reports/R107_video/gcc_mirror.log
+reports/R107_video/gcc_r106_regression.exit
+reports/R107_video/gcc_r106_regression.log
+reports/R107_video/gcc_rebuild.exit
+reports/R107_video/gcc_rebuild.log
+tests/test_r107_native_mirror.c

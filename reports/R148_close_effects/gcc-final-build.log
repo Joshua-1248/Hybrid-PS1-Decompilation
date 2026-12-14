@@ -1,0 +1,137 @@
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c new/gl_primitives.c -o build/gcc/gl_primitives.o
+In file included from new/gl_primitives.c:413:
+new/gl_surface.inc: In function 'rg_depth_init':
+new/gl_surface.inc:174:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  174 |  if(rg.depth_failed)return 0;if(rg.depth_program&&rg.depth_buffer)return 1;
+      |  ^~
+new/gl_surface.inc:174:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  174 |  if(rg.depth_failed)return 0;if(rg.depth_program&&rg.depth_buffer)return 1;
+      |                              ^~
+new/gl_surface.inc:183:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  183 |  if(ok)rg.depth_program=compile_program(s);free(s);if(!rg.depth_program)goto fail;
+      |  ^~
+new/gl_surface.inc:183:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  183 |  if(ok)rg.depth_program=compile_program(s);free(s);if(!rg.depth_program)goto fail;
+      |                                            ^~~~
+new/gl_surface.inc: In function 'ng_init':
+new/gl_surface.inc:197:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  197 |  if(ng.disabled)return 0;if(ng.program[0]&&ng.program[1])return 1;
+      |  ^~
+new/gl_surface.inc:197:26: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  197 |  if(ng.disabled)return 0;if(ng.program[0]&&ng.program[1])return 1;
+      |                          ^~
+new/gl_surface.inc: In function 'glr_native_run_finish':
+new/gl_surface.inc:256:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  256 |  if(!ng.dirty)return 0;if(ng.disabled||!live()||!rgb)return 0;
+      |  ^~
+new/gl_surface.inc:256:24: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  256 |  if(!ng.dirty)return 0;if(ng.disabled||!live()||!rgb)return 0;
+      |                        ^~
+new/gl_surface.inc: In function 'rg_upload':
+new/gl_surface.inc:318:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  318 |  if(!bits)return 1;glMemoryBarrier(BUFFER_UPDATE_BARRIER|SHADER_STORAGE_BARRIER);
+      |  ^~
+new/gl_surface.inc:318:20: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  318 |  if(!bits)return 1;glMemoryBarrier(BUFFER_UPDATE_BARRIER|SHADER_STORAGE_BARRIER);
+      |                    ^~~~~~~~~~~~~~~
+new/gl_surface.inc: In function 'rg_flush_tri':
+new/gl_surface.inc:332:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  332 |    if(overlap)rg_scope_barrier();for(unsigned j=0;j<n;j++)rg_scope_rect(rg.batch_jobs[j]);}}
+      |    ^~
+new/gl_surface.inc:332:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  332 |    if(overlap)rg_scope_barrier();for(unsigned j=0;j<n;j++)rg_scope_rect(rg.batch_jobs[j]);}}
+      |                                  ^~~
+new/gl_surface.inc: In function 'rg_flush':
+new/gl_surface.inc:364:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  364 |  if(!rg.px||!live())return 0;if(!rg_upload(rg.cpu_dirty)||!rg_flush_tri())return 0;rg_scope_close();if(!rg.n)return 1;
+      |  ^~
+new/gl_surface.inc:364:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  364 |  if(!rg.px||!live())return 0;if(!rg_upload(rg.cpu_dirty)||!rg_flush_tri())return 0;rg_scope_close();if(!rg.n)return 1;
+      |                              ^~
+new/gl_surface.inc: In function 'glr_begin':
+new/gl_surface.inc:383:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  383 |  if(rg.px)return rg.px==px&&rg.rgb==rgb;if(!rg_requested||!glp_available()||!live()||!rg_resolve||!px)return 0;
+      |  ^~
+new/gl_surface.inc:383:41: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  383 |  if(rg.px)return rg.px==px&&rg.rgb==rgb;if(!rg_requested||!glp_available()||!live()||!rg_resolve||!px)return 0;
+      |                                         ^~
+new/gl_surface.inc: In function 'glr_pixel':
+new/gl_surface.inc:422:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  422 |  if(!rg.px||i>=1024u*512)return 0;rg_scope_close();if(rg.batch_n&&!rg_flush()){rg_failed();return 0;}uint32_t bit=1u<<(i&31);if(rg.n==8192||(rg.seen[i>>5]&bit)){if(!rg_flush()){rg_failed();return 0;}}rg.seen[i>>5]|=bit;uint32_t*q=rg.queue[rg.n++];q[0]=i;q[1]=p;q[2]=rgb;q[3]=(mask&2)|(semi?4:0)|((mode&3)<<3);rg.queued_bands|=1u<<(i>>14);return 1;
+      |  ^~
+new/gl_surface.inc:422:35: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  422 |  if(!rg.px||i>=1024u*512)return 0;rg_scope_close();if(rg.batch_n&&!rg_flush()){rg_failed();return 0;}uint32_t bit=1u<<(i&31);if(rg.n==8192||(rg.seen[i>>5]&bit)){if(!rg_flush()){rg_failed();return 0;}}rg.seen[i>>5]|=bit;uint32_t*q=rg.queue[rg.n++];q[0]=i;q[1]=p;q[2]=rgb;q[3]=(mask&2)|(semi?4:0)|((mode&3)<<3);rg.queued_bands|=1u<<(i>>14);return 1;
+      |                                   ^~~~~~~~~~~~~~
+new/gl_surface.inc: In function 'glr_fill':
+new/gl_surface.inc:425:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  425 |  if(!rg.px)return 0;if(!w||!h)return 1;if(w>1024||h>512)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |  ^~
+new/gl_surface.inc:425:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  425 |  if(!rg.px)return 0;if(!w||!h)return 1;if(w>1024||h>512)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |                     ^~
+new/gl_surface.inc: In function 'rg_texture_dirty':
+new/gl_surface.inc:457:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  457 |   if(y0<(unsigned)p[12])y0=p[12];if(y1>(unsigned)p[12]+256)y1=p[12]+256;
+      |   ^~
+new/gl_surface.inc:457:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  457 |   if(y0<(unsigned)p[12])y0=p[12];if(y1>(unsigned)p[12]+256)y1=p[12]+256;
+      |                                  ^~
+new/gl_surface.inc: In function 'glr_depth_draw':
+new/gl_surface.inc:516:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  516 |  if(!rg_depth_init())return 0;rg.depth_request=1;int ok=glr_draw(vram,job,bias,seam,rejected);rg.depth_request=0;
+      |  ^~
+new/gl_surface.inc:516:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  516 |  if(!rg_depth_init())return 0;rg.depth_request=1;int ok=glr_draw(vram,job,bias,seam,rejected);rg.depth_request=0;
+      |                               ^~
+new/gl_surface.inc: In function 'glr_draw':
+new/gl_surface.inc:520:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  520 |  if(!rg.px)return 0;int depth=rg.depth_request;if(!depth)glr_depth_boundary();const int32_t*p=job->p;int wide=depth||seam||rejected||!high_eligible_limit(p,rg.w,rg.rgb,1);if(wide&&!high_eligible_grid(p,rg.w,rg.rgb,1,1))return 0;
+      |  ^~
+new/gl_surface.inc:520:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  520 |  if(!rg.px)return 0;int depth=rg.depth_request;if(!depth)glr_depth_boundary();const int32_t*p=job->p;int wide=depth||seam||rejected||!high_eligible_limit(p,rg.w,rg.rgb,1);if(wide&&!high_eligible_grid(p,rg.w,rg.rgb,1,1))return 0;
+      |                     ^~~
+new/gl_surface.inc: In function 'glr_present':
+new/gl_surface.inc:622:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  622 |  if(!rg.px||tw<=0||th<=0||dw<=0||dh<=0)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |  ^~
+new/gl_surface.inc:622:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  622 |  if(!rg.px||tw<=0||th<=0||dw<=0||dh<=0)return 0;if(!rg_flush()){rg_failed();return 0;}
+      |                                                 ^~
+gcc build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/music.o build/gcc/runtime.o build/gcc/native.o build/gcc/main.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -lm -o build/gcc/hybrid_pc
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r148_close_effects.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -lm -o build/gcc/test_r148_close_effects
+In file included from tests/test_r148_close_effects.c:3:
+tests/test_r106_corrected_batch.c:32:17: warning: 'options' defined but not used [-Wunused-function]
+   32 | static unsigned options(int style,int color){return (color?PC_TRUE_COLOR:0)|(style==0?PC_NO_WARP:style==1?PC_NO_AFFINE:PC_NO_WARP|PC_NO_AFFINE);}
+      |                 ^~~~~~~
+tests/test_r106_corrected_batch.c:31:13: warning: 'overlay_resolve' defined but not used [-Wunused-function]
+   31 | static void*overlay_resolve(const char*n){void*p=count_resolve(n);if(!strcmp(n,"glGetBufferSubData")){void(*f)(unsigned,ptrdiff_t,ptrdiff_t,void*)=overlay_fault_read;memcpy(&p,&f,sizeof p);}return p;}
+      |             ^~~~~~~~~~~~~~~
+tests/test_r106_corrected_batch.c:7:13: warning: 'tagged_run' defined but not used [-Wunused-function]
+    7 | static void tagged_run(int count,int style,int variation,int split){
+      |             ^~~~~~~~~~
+In file included from tests/test_r106_corrected_batch.c:3:
+tests/test_r56_dma_pair.c:33:13: warning: 'automatic_policy' defined but not used [-Wunused-function]
+   33 | static void automatic_policy(int enabled){for(unsigned i=0;i<5;i++){if(enabled)assert(!unsetenv(policy_env[i]));else assert(!setenv(policy_env[i],"0",1));}}
+      |             ^~~~~~~~~~~~~~~~
+tests/test_r56_dma_pair.c:31:56: warning: 'bench_vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                                        ^~~~~~~~
+tests/test_r56_dma_pair.c:31:42: warning: 'bench_hash' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                          ^~~~~~~~~~
+tests/test_r56_dma_pair.c:31:30: warning: 'vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                              ^~
+tests/test_r56_dma_pair.c:31:17: warning: 'ref' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                 ^~~
+tests/test_r56_dma_pair.c:18:13: warning: 'scene' defined but not used [-Wunused-function]
+   18 | static void scene(int f,int kind){
+      |             ^~~~~
+In file included from tests/test_r56_dma_pair.c:3:
+tests/test_r52_quad_schedule.c:33:13: warning: 'benchmark' defined but not used [-Wunused-function]
+   33 | static void benchmark(int pass,int color){double fps[3];uint64_t total_reads=0,b0=0,b1=0,d0,s0,d1,s1;glh_pair_stats(&b0,NULL,NULL);glh_pair_schedule_stats(&d0,&s0);
+      |             ^~~~~~~~~
+tests/test_r52_quad_schedule.c:19:13: warning: 'cases' defined but not used [-Wunused-function]
+   19 | static void cases(int pass,int color,int wide){
+      |             ^~~~~

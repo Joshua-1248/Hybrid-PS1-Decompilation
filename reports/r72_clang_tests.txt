@@ -1,0 +1,87 @@
+16 native damage-sound scheduling cases, 16 XA death request cases, 16 complete native damage calls; 8 native Triangle sequences with release and repeat; unrelated effects, both menu toggles, actual damage immunity after Triangle and Quickload persistence PASS
+R21 native debug dispatch and cancel; R19 options: independent pitch preferences, stick look clamps, analog movement and native dispatch, one-shot inventory grant, R16 regression, moon-jump held/released velocity, acceleration override and restoration, menu toggles PASS
+Map toggle, held edge, zoom bounds, hidden and classic scope; 8 native displacement cases; config and menu PASS
+=== test_r71_gaussian ===
+917504 interpolation vectors, all phases and sample positions, signed floor rounding PASS
+ADPCM boundary preserves ordered last three samples PASS
+Mid-voice Gaussian snapshot and sample replay PASS
+Key-on discards old interpolation history PASS
+R70 audio-section migration preserves gain, initializes missing history PASS
+=== test_r69_spu ===
+176 reserved ADPCM filter/shift combinations: no spurious prediction PASS
+524288 modulated and 524288 plain pitch vectors: signed product, wrap, clamp PASS
+Noise ENDX does not force release; normal one-shot still stops PASS
+CD matrix saturation, per-term rounding, capture before CDON PASS
+Over-range positive/negative voice sums saturate before master gain PASS
+=== test_r70_volume ===
+All 50 fixed gain/readback registers PASS
+Linear increase/decrease, negative phase, zero-waveform voice sweep PASS
+Fractional clock and all-ones rate hold PASS
+Exponential threshold and decrease PASS
+Mid-sweep snapshot preserves rate clock and current level PASS
+R69 audio section migration (885040 bytes) PASS
+Current main volume write affects actual mix PASS
+=== test_r60_audio_timing ===
+Disc: ISO9660 synthesised from /tmp/hybrid-r60-wf48fh/game (0 files, 1 directories, 177 data sectors, 0 audio tracks)
+CD Pause preserves 1024 elapsed audible frames before queue flush PASS
+DMA4 preserves elapsed voice samples before sound RAM overwrite PASS
+SPU aligned start/repeat, repeated release, retrigger envelope and output PASS
+SPU one-shot completion and ENDX retrigger PASS
+Original native request/cooldown, forced dispatch and PC mute distinguished PASS
+=== test_r61_audio ===
+IRQ enable, latch, CPU acknowledgement and rearm PASS
+Active ADPCM fetch second 8-byte IRQ address PASS
+Late enable on active block PASS
+Manual transfer wrap PASS
+DMA4 read and write IRQ PASS
+Host audio draining, bounded stall, fast-forward and threshold PASS
+=== test_r62_audio ===
+KON waits for pair boundary and sees current start address PASS
+KOFF/KON arbitration and release boundary PASS
+Halfword replacement, high voice bits, readback PASS
+CD capture contents, IRQ9, half status and wrap PASS
+Voice 1 and 3 post-envelope capture PASS
+Unconfigured capture RAM gating PASS
+Pending KON and capture cursor survive snapshot PASS
+Legacy audio snapshot does not replay old writes PASS
+=== test_r63_audio ===
+TSA latch independent of manual transfer cursor and wrap PASS
+TSA latch independent of DMA read/write cursor PASS
+Loop-start LSAX guest readback and loop target PASS
+End+Mute continues silent ADPCM progression and IRQ9 PASS
+Released voice continues silent ADPCM progression and IRQ9 PASS
+=== test_reverb ===
+Room preset CD send: dry energy 1535744, wet mix 6185040, tail samples 6095 PASS
+Circular RAM and write-disable PASS
+=== test_r67_cdda_timing ===
+Disabled SPU drains CD stream: no delayed stale sector after enable PASS
+CD input independent of voice enable/mute bits PASS
+Frame-boundary tail submission: no duplicate or lost generated samples PASS
+Voice disable stops active voices, preserves CD input PASS
+Snapshot preserves CD cursor and unsent partial buffer PASS
+Host pre-submit queue threshold 40ms instead of 150ms PASS
+=== test_r65_mdec ===
+R65 MDEC quant/scale, zero DC RGB24, DMA0/1, IRQ and snapshot bounds PASS
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+CDDA Play track 02 LBA 52341
+CDDA Play track 02 LBA 52353
+CDDA Play track 02 LBA 52341
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+CDDA redundant Play (no argument, zero, same next LBA) preserves stream deadline PASS
+All 588 CDDA samples survive redundant Play commands PASS
+CDDA new target and explicit track still restart PASS
+XA redundant ReadN/ReadS and same-next-LBA preserve stream and file boundary PASS
+Retail XA first sector: 283 nonzero output samples before next sector
+XA changed Setloc still restarts stream PASS

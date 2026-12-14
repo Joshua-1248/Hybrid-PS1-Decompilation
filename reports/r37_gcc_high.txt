@@ -1,0 +1,46 @@
+CPU enhanced GP0 sequence hashes 112 PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+GL enhanced GP0 sequence hashes 112 PASS
+enhanced gpu=124 checks=100 failures=0 bytes=94026528
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+mixed enhanced/CPU fallback: exact full frame and VRAM PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL enhanced triangle parity mismatch at 16,9; retaining CPU enhanced rasterizer.
+corrupted first enhanced result: CPU oracle preserved PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+malformed verified enhanced result: CPU fallback preserves full frame PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+1920x1440 native-grid and True Color plus tagged perspective/subpixel/seam CPU fallback: 5 exact frame hashes PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+enhanced compute override leaves native OpenGL available PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+active enhanced True Color quicksave/restore: exact full display and native VRAM; next frame replay PASS
+enhanced-to-native compute transition: identical VRAM to CPU PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+exact half-step interpolation ties, clipped gradient and winding reversal PASS
+CPU color=0 rep=0 frames=20 fps=72.660 ms=13.763 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=1 frames=20 fps=78.625 ms=12.719 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=2 frames=20 fps=77.580 ms=12.890 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 median 77.580 FPS 12.890 ms
+CPU color=1 rep=0 frames=20 fps=94.137 ms=10.623 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=1 frames=20 fps=89.954 ms=11.117 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=2 frames=20 fps=91.710 ms=10.904 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 median 91.710 FPS 10.904 ms
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+GL color=0 rep=0 frames=20 fps=54.391 ms=18.385 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=1 frames=20 fps=57.409 ms=17.419 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=2 frames=20 fps=57.214 ms=17.478 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 median 57.214 FPS 17.478 ms
+GL color=1 rep=0 frames=20 fps=49.435 ms=20.229 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=1 frames=20 fps=54.396 ms=18.384 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=2 frames=20 fps=55.264 ms=18.095 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 median 54.396 FPS 18.384 ms
+enhanced benchmark commits=1092 checks=12 failures=0 bytes=659273472

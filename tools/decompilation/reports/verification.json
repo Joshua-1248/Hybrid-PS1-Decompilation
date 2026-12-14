@@ -1,0 +1,135 @@
+{
+  "checks": [
+    "modified JP retail refused",
+    "layout gap refused",
+    "non-entry address refused",
+    "branch sign extension",
+    "JAL region target",
+    "return decode",
+    "GTE register move decode",
+    "layout inventory exact totals",
+    "hardware stack-switch family classified separately",
+    "direct call and delay slot evidence",
+    "five direct wrapper call sites",
+    "EU inventory all ranges",
+    "crossbuild expected counts",
+    "JP image refused as EU",
+    "every reported crossbuild hit independently slice-checked",
+    "eight-profile actual compiler sweep",
+    "six exact candidates reproduced from fresh workspaces",
+    "exact length bytes and correct linked address",
+    "relocatable object refused",
+    "missing symbol refused",
+    "truncated ELF refused",
+    "identical bytes at wrong address rejected",
+    "one-word mismatch rejected and reported",
+    "second historical C function modern compiler mismatch retained",
+    "ranked closest nonmatching output",
+    "multi-source search ranks exact ahead of altered implementation",
+    "output preservation refuses nonempty sweep dir",
+    "compiler error recorded",
+    "timeout recorded"
+  ],
+  "passed": 29,
+  "queue": {
+    "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+    "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+    "bytes": {
+      "data": 366863,
+      "align": 2394,
+      "asm": 229364,
+      "c": 229424,
+      "reserve": 1395
+    },
+    "intervals": {
+      "data": 1627,
+      "align": 961,
+      "asm": 256,
+      "c": 1126,
+      "reserve": 4
+    },
+    "matching_c_percent": 50.006538967889306,
+    "unmatched_ranges": 256,
+    "unmatched_bytes": 229364,
+    "staged_ranges": 26,
+    "staged_bytes": 34324,
+    "conventional_candidate_ranges": 62,
+    "asm_with_asm_shape_peer": 78,
+    "asm_with_c_shape_peer": 0,
+    "asm_with_c_exact_peer": 0,
+    "direct_cross_interval_transfers": 5081,
+    "possible_data_code_pointers": 1284,
+    "scope": "Historical labels only; shape/pointer leads are heuristic, no promotion."
+  },
+  "crossbuild": {
+    "jp_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+    "eu_sha256": "1ed9da06062c19fdc9decfc1915542b428ae865125c273219c323eaea381188d",
+    "ranges": 256,
+    "status_counts": {
+      "unique_shape": 97,
+      "no_full_range_match": 50,
+      "unique_exact": 97,
+      "multiple_shape": 12
+    },
+    "scope": "Aligned whole-range exact or masked-shape matches in full EU payload, including data. No EU function boundaries or semantics established. Shape masks ignore many immediates; inspect before reuse."
+  },
+  "positive": {
+    "target": "auto_leaf_8006c8b8",
+    "source_sha256": "b9e2b85ae11fc9c381cd9ba64f77f29184d8cba436d01e4210240130da23ee9d",
+    "config_sha256": "7ccee9a0d8e8a6a93dc4e17c12f1f72a5f322703a27427086d3231cf74164630",
+    "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+    "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+    "profiles": 8,
+    "status_counts": {
+      "different": 2,
+      "exact": 6
+    },
+    "distinct_compiled_byte_sequences": 3,
+    "exact_repeats": [
+      {
+        "name": "O1",
+        "passed": true
+      },
+      {
+        "name": "O2",
+        "passed": true
+      },
+      {
+        "name": "O3",
+        "passed": true
+      },
+      {
+        "name": "Os",
+        "passed": true
+      },
+      {
+        "name": "Oz",
+        "passed": true
+      },
+      {
+        "name": "O2_no_inline",
+        "passed": true
+      }
+    ],
+    "scope": "Candidate search only. No historical compiler authentication, no automatic promotion."
+  },
+  "negative": {
+    "target": "auto_leaf_80027db4",
+    "source_sha256": "fcf3635dff837dc4cb3c3db6aec10deb83a3c307af0c20dcf22ea50b6add69b2",
+    "config_sha256": "7ccee9a0d8e8a6a93dc4e17c12f1f72a5f322703a27427086d3231cf74164630",
+    "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+    "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+    "profiles": 8,
+    "status_counts": {
+      "different": 8
+    },
+    "distinct_compiled_byte_sequences": 3,
+    "exact_repeats": [],
+    "scope": "Candidate search only. No historical compiler authentication, no automatic promotion."
+  },
+  "variant_profiles": 2,
+  "variant_distinct_outputs": 2,
+  "compiler": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)",
+  "linker": "LLD 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0) (compatible with GNU linkers)",
+  "scope": "Tool integration tests only; no new historical matching-C promotions, no retail images included."
+}

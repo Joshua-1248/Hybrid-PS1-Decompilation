@@ -1,0 +1,51 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL enhanced triangle parity mismatch at 16,9; retaining CPU enhanced rasterizer.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL compact enhanced parity mismatch; retaining CPU enhanced rasterizer.
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+CPU enhanced GP0 sequence hashes 112 PASS
+GL enhanced GP0 sequence hashes 112 PASS
+enhanced gpu=122 checks=100 failures=0 bytes=64627048
+mixed enhanced/CPU fallback: exact full frame and VRAM PASS
+corrupted first enhanced result: CPU oracle preserved PASS
+malformed verified enhanced result: CPU fallback preserves full frame PASS
+corrupted first compact span result: whole-rectangle CPU oracle preserved PASS
+1920x1440 native-grid and True Color plus tagged perspective/subpixel/seam CPU fallback: 5 exact frame hashes PASS
+enhanced compute override leaves native OpenGL available PASS
+active enhanced True Color quicksave/restore: exact full display and native VRAM; next frame replay PASS
+enhanced-to-native compute transition: identical VRAM to CPU PASS
+exact half-step interpolation ties, clipped gradient and winding reversal PASS
+CPU color=0 rep=0 frames=20 fps=126.453 ms=7.908 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=1 frames=20 fps=113.240 ms=8.831 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=2 frames=20 fps=113.730 ms=8.793 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 median 113.730 FPS 8.793 ms
+CPU color=1 rep=0 frames=20 fps=97.752 ms=10.230 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=1 frames=20 fps=97.424 ms=10.264 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=2 frames=20 fps=94.958 ms=10.531 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 median 97.424 FPS 10.264 ms
+GL color=0 rep=0 frames=20 fps=82.428 ms=12.132 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=1 frames=20 fps=90.367 ms=11.066 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=2 frames=20 fps=90.173 ms=11.090 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 median 90.173 FPS 11.090 ms
+GL color=1 rep=0 frames=20 fps=73.805 ms=13.549 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=1 frames=20 fps=75.812 ms=13.190 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=2 frames=20 fps=76.424 ms=13.085 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 median 75.812 FPS 13.190 ms
+enhanced benchmark commits=1090 checks=12 failures=0 bytes=290760600
+compact benchmark draws=1090 checks=2 saved_bytes=367905456

@@ -1,0 +1,30 @@
+pass=0 color=0 median=71.037 FPS 14.077 ms reads=0 blocking_ms=0.000 (36 frames)
+pass=0 color=1 median=70.796 FPS 14.125 ms reads=0 blocking_ms=0.000 (36 frames)
+admission new_job_checks=0 prior_job_rescans_avoided=0
+pass=0 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=1 color=0 median=55.643 FPS 17.972 ms reads=216 blocking_ms=3.345 (36 frames)
+pass=1 color=1 median=52.759 FPS 18.954 ms reads=216 blocking_ms=7.932 (36 frames)
+admission new_job_checks=0 prior_job_rescans_avoided=0
+pass=1 exact cases=44 runs=0 triangles=0 checks=0 reads=0 failures=0
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=2 color=0 median=55.522 FPS 18.011 ms reads=36 blocking_ms=3.955 (36 frames)
+pass=2 color=1 median=51.135 FPS 19.556 ms reads=36 blocking_ms=4.957 (36 frames)
+admission new_job_checks=3438 prior_job_rescans_avoided=17244
+pass=2 exact cases=44 runs=300 triangles=3113 checks=21 reads=321 failures=0
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+malformed long-run readback: exact CPU replay PASS
+long-run True Color quicksave and next DMA replay PASS

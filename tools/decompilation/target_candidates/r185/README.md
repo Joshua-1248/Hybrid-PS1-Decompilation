@@ -1,0 +1,1 @@
+Unmatched diagnostic candidate; 256 compiled bytes vs 264 retail bytes. Fixed-register constraints and loop scheduling remain under investigation. No semantic or exact validation claimed; not included in the PC or original build.

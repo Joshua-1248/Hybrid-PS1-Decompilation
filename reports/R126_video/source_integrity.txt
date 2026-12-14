@@ -1,0 +1,73 @@
+Unchanged: 2940
+Updated: 13
+Added (including this report): 52
+Removed: 0
+
+Updated files:
+Makefile
+README.md
+RELEASE_COMPLIANCE.md
+SOURCE_PROVENANCE.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/native_geometry_blocks.c
+new/native_geometry_blocks.h
+new/native_room_wall_grid.inc
+src/gte.c
+src/main.c
+src/runtime.c
+tests/test_r108_retail_surface.c
+
+Added files:
+new/native_room_finish.inc
+reports/R126_RELEASE_NOTES.md
+reports/R126_video/binary_sha256.txt
+reports/R126_video/clang_build.log
+reports/R126_video/clang_gte_compare.log
+reports/R126_video/clang_retail_off.log
+reports/R126_video/clang_retail_on.log
+reports/R126_video/clang_retail_pair.log
+reports/R126_video/clang_room_final_build.log
+reports/R126_video/clang_test_gte.log
+reports/R126_video/clang_test_gte_cmds.log
+reports/R126_video/clang_test_r117_subdivision.log
+reports/R126_video/clang_test_r118_flat_subdivision.log
+reports/R126_video/clang_test_r121_full_model.log
+reports/R126_video/clang_test_r124_room_lighting_aot.log
+reports/R126_video/clang_test_r124_room_lighting_micro.log
+reports/R126_video/clang_test_r125_room_surfaces_aot.log
+reports/R126_video/clang_test_r125_room_surfaces_micro.log
+reports/R126_video/clang_test_r125_wall_grid_aot.log
+reports/R126_video/clang_test_r125_wall_grid_micro.log
+reports/R126_video/clang_test_r126_room_finish_aot.log
+reports/R126_video/clang_test_r126_room_finish_micro.log
+reports/R126_video/clang_test_r87_gte_mac.log
+reports/R126_video/clang_test_r88_gte_depth.log
+reports/R126_video/gcc_build.log
+reports/R126_video/gcc_gte_compare.log
+reports/R126_video/gcc_retail_off.log
+reports/R126_video/gcc_retail_on.log
+reports/R126_video/gcc_retail_pair.log
+reports/R126_video/gcc_room_final_build.log
+reports/R126_video/gcc_test_gte.log
+reports/R126_video/gcc_test_gte_cmds.log
+reports/R126_video/gcc_test_r117_subdivision.log
+reports/R126_video/gcc_test_r118_flat_subdivision.log
+reports/R126_video/gcc_test_r121_full_model.log
+reports/R126_video/gcc_test_r124_room_lighting_aot.log
+reports/R126_video/gcc_test_r124_room_lighting_micro.log
+reports/R126_video/gcc_test_r125_room_surfaces_aot.log
+reports/R126_video/gcc_test_r125_room_surfaces_micro.log
+reports/R126_video/gcc_test_r125_wall_grid_aot.log
+reports/R126_video/gcc_test_r125_wall_grid_micro.log
+reports/R126_video/gcc_test_r126_room_finish_aot.log
+reports/R126_video/gcc_test_r126_room_finish_micro.log
+reports/R126_video/gcc_test_r87_gte_mac.log
+reports/R126_video/gcc_test_r88_gte_depth.log
+reports/R126_video/remaining_room_traps.csv
+reports/R126_video/retail_verification.json
+reports/R126_video/room_coverage.csv
+tests/reference/gte_r125.c
+tests/test_r126_gte.c
+tests/test_r126_room_finish.c
+reports/R126_video/source_integrity.txt

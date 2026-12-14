@@ -1,0 +1,25 @@
+{
+  "target": "split_8003207c",
+  "target_address": "0x8003207c",
+  "candidate_address": "0x8003207c",
+  "address_correct": true,
+  "expected_bytes": 192,
+  "candidate_bytes": 192,
+  "expected_sha256": "2e82197fe8bb821cf57bfa2c78cdff56e8c5d6feb04eb370eee8dd4c948f5c97",
+  "candidate_sha256": "2e82197fe8bb821cf57bfa2c78cdff56e8c5d6feb04eb370eee8dd4c948f5c97",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "source_sha256": "806fce3aa9b05ad73a8d5d5e35e85cd87d0201b3bab5eeb28a579a85511640f3",
+  "compiler_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_version": "2.86",
+  "g": 0,
+  "classification": "C with explicit GTE hardware intrinsic"
+}

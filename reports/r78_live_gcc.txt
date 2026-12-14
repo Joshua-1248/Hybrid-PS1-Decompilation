@@ -1,0 +1,17 @@
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h78/playtest/bin/game (493 files, 29 directories, 52191 data sectors, 0 audio tracks)
+Hybrid Version 5.877, dated 97/10/20
+Asked for bad CD track 2
+Asked for bad CD track 3
+Asked for bad CD track 4
+Audio audit: native player voice requests=1 dispatches=1 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=1096 key_off=941 repeated_key_off=2 voice_end=406 DMA4=2
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=41 filtered=615 muted=0 ReadN=45 ReadS=0 Setfilter=1 Pause=28 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=192865 consumed=192865 overflow=0 flushed=0; host frames queued=1754982 latency_dropped=2031332 queue_error=0
+Frames presented: 5152 in 38.14 s (135.08 fps), guest vblanks 5152, audio samples 3786314

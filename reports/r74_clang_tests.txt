@@ -1,0 +1,25 @@
+===test_r74_distance
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+===test_menu_layout
+534 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+===test_gte_cmds
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+===test_options
+R21 native debug dispatch and cancel; R19 options: independent pitch preferences, stick look clamps, analog movement and native dispatch, one-shot inventory grant, R16 regression, moon-jump held/released velocity, acceleration override and restoration, menu toggles PASS
+===test_controls
+R20: analog defaults, axis inversion, capture/clear, independent POV bindings, diagonal hats, persistence and malformed input PASS
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+===test_r73_voice
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h66/Hybrid_PC_R65/bin/game (493 files, 29 directories, 52191 data sectors, 0 audio tracks)
+20 independent menu categories, master override, enhancement and persistence PASS
+240 native XA entries and 16 independent pain masks; unrelated callers preserved PASS
+Bank 0: 2240 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 1: 4496 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 2: 2832 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 3: 3072 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Enhancement Off preserves native program selection PASS

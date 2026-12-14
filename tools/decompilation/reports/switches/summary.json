@@ -1,0 +1,10 @@
+{
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+  "named_tables": 35,
+  "table_entries": 1119,
+  "code_pointer_entries": 1119,
+  "guarded_dispatch_leads": 5,
+  "unmatched_dispatch_leads": 5,
+  "scope": "Static bounded pattern + named table evidence, assumes immutable retail table and normal guard path; not a proof of runtime control flow."
+}

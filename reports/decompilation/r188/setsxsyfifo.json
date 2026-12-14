@@ -1,0 +1,26 @@
+{
+  "name": "setsxsyfifo",
+  "size": 20,
+  "status": "exact",
+  "target": "setsxsyfifo",
+  "target_address": "0x8006e7fc",
+  "candidate_address": "0x8006e7fc",
+  "address_correct": true,
+  "expected_bytes": 20,
+  "candidate_bytes": 20,
+  "expected_sha256": "d1fe526732bfbe89e5afe1854f4b849aec907632f3461a18034aef3597b2a456",
+  "candidate_sha256": "d1fe526732bfbe89e5afe1854f4b849aec907632f3461a18034aef3597b2a456",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "a885f11584ac7ce26e2b7d76d3c4331961ba25a1585d1ffe0aec385654a3973e",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

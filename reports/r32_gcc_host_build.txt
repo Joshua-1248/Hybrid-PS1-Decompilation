@@ -1,0 +1,4 @@
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_renderer.c src/controls.c src/pc_menu.c -o build/gcc/test_renderer
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_renderer_sdl.c -ldl -o build/gcc/test_renderer_sdl
+make: 'build/gcc/test_controls' is up to date.
+make: 'build/gcc/test_menu_layout' is up to date.

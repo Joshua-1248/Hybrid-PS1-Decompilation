@@ -1,0 +1,50 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL audit: native triangles=895 checks=16 failures=0 batches=87 readbacks=120 upload=61145088 readback_bytes=7429696; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL audit: native triangles=4868 checks=12 failures=0 batches=405 readbacks=430 upload=201588736 readback_bytes=30853264; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL primitive compute error; retaining CPU rasterizer.
+OpenGL audit: native triangles=164 checks=12 failures=1 batches=13 readbacks=39 upload=10747904 readback_bytes=1449804; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL gathered VRAM parity mismatch; retaining CPU rasterizer.
+OpenGL audit: native triangles=12 checks=12 failures=1 batches=0 readbacks=25 upload=2686976 readback_bytes=418040; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+1000 deterministic merged-readback plans: coverage, band containment, packed offsets and nonincreasing size PASS
+CPU DMA boundary cases 16 PASS
+CPU extended exact DMA comparisons: 6 PASS
+CPU DMA synthetic rep=0 frames=60 seconds=0.121974 fps=491.909 ms=2.033 hash=007552b6a995290f
+CPU DMA synthetic rep=1 frames=60 seconds=0.117621 fps=510.112 ms=1.960 hash=007552b6a995290f
+CPU DMA synthetic rep=2 frames=60 seconds=0.117589 fps=510.252 ms=1.960 hash=007552b6a995290f
+CPU DMA median 510.112 FPS 1.960 ms/frame
+GL DMA boundary cases 16 PASS
+GL extended exact DMA comparisons: 6 PASS
+Active GL quicksave/restore: VRAM and next DMA frame identical PASS
+GL DMA synthetic rep=0 frames=60 seconds=0.142777 fps=420.235 ms=2.380 hash=007552b6a995290f
+GL DMA synthetic rep=1 frames=60 seconds=0.120247 fps=498.974 ms=2.004 hash=007552b6a995290f
+GL DMA synthetic rep=2 frames=60 seconds=0.145307 fps=412.918 ms=2.422 hash=007552b6a995290f
+GL DMA median 420.235 FPS 2.380 ms/frame
+DMA benchmark gpu=4868 checks=12 batches=405 reads=430 upload=201588736 readback bytes=30853264
+Gathered batches=406 additional readback bytes saved=34185200 first-use checks=1
+GL DMA boundary cases 16 PASS
+Injected readback size=78076 bytes after 17 dispatches
+Injected GL readback failure: full VRAM, env and status replay PASS
+Corrupted first gather: CPU parity gate and full VRAM recovery PASS

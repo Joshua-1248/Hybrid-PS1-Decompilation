@@ -1,0 +1,41 @@
+R73 targeted tests (correct invocations; previous R71 size assertion updated to validate preserved prefix)
+===test_r73_voice
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+20 independent menu categories, master override, enhancement and persistence PASS
+240 native XA entries and 16 independent pain masks; unrelated callers preserved PASS
+Bank 0: 2240 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 1: 4496 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 2: 2832 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 3: 3072 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Enhancement Off preserves native program selection PASS
+exit=0
+===test_menu_layout
+530 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+exit=0
+===test_controls
+R20: analog defaults, axis inversion, capture/clear, independent POV bindings, diagonal hats, persistence and malformed input PASS
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+exit=0
+===R72
+16 native damage-sound scheduling cases, 16 XA death request cases, 16 complete native damage calls; 8 native Triangle sequences with release and repeat; unrelated effects, both menu toggles, actual damage immunity after Triangle and Quickload persistence PASS
+===Gaussian
+917504 interpolation vectors, all phases and sample positions, signed floor rounding PASS
+ADPCM boundary preserves ordered last three samples PASS
+Mid-voice Gaussian snapshot and sample replay PASS
+Key-on discards old interpolation history PASS
+R70 audio-section migration preserves gain, initializes missing history PASS
+R71/R72 audio-section migration preserves all Gaussian history PASS
+Regression exit status:
+0

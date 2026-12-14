@@ -1,0 +1,3714 @@
+{
+  "target": "split_80037f80",
+  "target_address": "0x80037f80",
+  "candidate_address": "0x80037f80",
+  "address_correct": true,
+  "expected_bytes": 1476,
+  "candidate_bytes": 1496,
+  "expected_sha256": "af4309fa933ae27d84a86febe4252bbf38e25654cdd7f2be3b73310fa7afe84e",
+  "candidate_sha256": "bd75550380054d25acc2ac64f19f4d229abd99bd63087b5aaea48d4c3c69bc86",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 371,
+  "aligned_edit_word_count": 283,
+  "mismatches": [
+    {
+      "offset": "0x00000000",
+      "retail": "3c02800f",
+      "candidate": "27bdffc0",
+      "retail_asm": "lui $v0, 0x800f",
+      "candidate_asm": "addiu $sp, $sp, -64",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000004",
+      "retail": "8442e318",
+      "candidate": "afbf0038",
+      "retail_asm": "lh $v0, -7400($v0)",
+      "candidate_asm": "sw $ra, 56($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000008",
+      "retail": "27bdffc8",
+      "candidate": "afb70034",
+      "retail_asm": "addiu $sp, $sp, -56",
+      "candidate_asm": "sw $s7, 52($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000000c",
+      "retail": "afb1001c",
+      "candidate": "afb60030",
+      "retail_asm": "sw $s1, 28($sp)",
+      "candidate_asm": "sw $s6, 48($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000010",
+      "retail": "00808821",
+      "candidate": "afb5002c",
+      "retail_asm": "addu $s1, $a0, $zero",
+      "candidate_asm": "sw $s5, 44($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000014",
+      "retail": "afb00018",
+      "candidate": "afb40028",
+      "retail_asm": "sw $s0, 24($sp)",
+      "candidate_asm": "sw $s4, 40($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000018",
+      "retail": "00c08021",
+      "candidate": "afb30024",
+      "retail_asm": "addu $s0, $a2, $zero",
+      "candidate_asm": "sw $s3, 36($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000020",
+      "retail": "02009021",
+      "candidate": "afb1001c",
+      "retail_asm": "addu $s2, $s0, $zero",
+      "candidate_asm": "sw $s1, 28($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000024",
+      "retail": "afb60030",
+      "candidate": "afb00018",
+      "retail_asm": "sw $s6, 48($sp)",
+      "candidate_asm": "sw $s0, 24($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000028",
+      "retail": "00a0b021",
+      "candidate": "00809821",
+      "retail_asm": "addu $s6, $a1, $zero",
+      "candidate_asm": "addu $s3, $a0, $zero",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000002c",
+      "retail": "afb5002c",
+      "candidate": "00a0b821",
+      "retail_asm": "sw $s5, 44($sp)",
+      "candidate_asm": "addu $s7, $a1, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000030",
+      "retail": "3c15800f",
+      "candidate": "3c02800f",
+      "retail_asm": "lui $s5, 0x800f",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000034",
+      "retail": "26b5e2d0",
+      "candidate": "8442e318",
+      "retail_asm": "addiu $s5, $s5, -7472",
+      "candidate_asm": "lh $v0, -7400($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000038",
+      "retail": "afbf0034",
+      "candidate": "00000000",
+      "retail_asm": "sw $ra, 52($sp)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000003c",
+      "retail": "afb40028",
+      "candidate": "1840015a",
+      "retail_asm": "sw $s4, 40($sp)",
+      "candidate_asm": "blez $v0, 0x80038528",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000040",
+      "retail": "18400155",
+      "candidate": "00c08821",
+      "retail_asm": "blez $v0, 0x80038518",
+      "candidate_asm": "addu $s1, $a2, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000044",
+      "retail": "afb30024",
+      "candidate": "3c03800f",
+      "retail_asm": "sw $s3, 36($sp)",
+      "candidate_asm": "lui $v1, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000048",
+      "retail": "3c03800f",
+      "candidate": "8463e2e4",
+      "retail_asm": "lui $v1, 0x800f",
+      "candidate_asm": "lh $v1, -7452($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000004c",
+      "retail": "8463e2e4",
+      "candidate": "86640014",
+      "retail_asm": "lh $v1, -7452($v1)",
+      "candidate_asm": "lh $a0, 20($s3)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000050",
+      "retail": "86240014",
+      "candidate": "3c02800f",
+      "retail_asm": "lh $a0, 20($s1)",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000054",
+      "retail": "3c02800f",
+      "candidate": "8442e2e6",
+      "retail_asm": "lui $v0, 0x800f",
+      "candidate_asm": "lh $v0, -7450($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000058",
+      "retail": "8442e2e6",
+      "candidate": "86650016",
+      "retail_asm": "lh $v0, -7450($v0)",
+      "candidate_asm": "lh $a1, 22($s3)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000005c",
+      "retail": "86250016",
+      "candidate": "00642023",
+      "retail_asm": "lh $a1, 22($s1)",
+      "candidate_asm": "subu $a0, $v1, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000060",
+      "retail": "00642023",
+      "candidate": "0c01117a",
+      "retail_asm": "subu $a0, $v1, $a0",
+      "candidate_asm": "jal 0x800445e8",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000064",
+      "retail": "0c01117a",
+      "candidate": "00452823",
+      "retail_asm": "jal 0x800445e8",
+      "candidate_asm": "subu $a1, $v0, $a1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000068",
+      "retail": "00452823",
+      "candidate": "0040a821",
+      "retail_asm": "subu $a1, $v0, $a1",
+      "candidate_asm": "addu $s5, $v0, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000006c",
+      "retail": "00409821",
+      "candidate": "2aa20401",
+      "retail_asm": "addu $s3, $v0, $zero",
+      "candidate_asm": "slti $v0, $s5, 1025",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000070",
+      "retail": "2a620401",
+      "candidate": "14400003",
+      "retail_asm": "slti $v0, $s3, 1025",
+      "candidate_asm": "bne $v0, $zero, 0x80038000",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000074",
+      "retail": "14400004",
+      "candidate": "2aa40831",
+      "retail_asm": "bne $v0, $zero, 0x80038008",
+      "candidate_asm": "slti $a0, $s5, 2097",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000078",
+      "retail": "2a620831",
+      "candidate": "00118c00",
+      "retail_asm": "slti $v0, $s3, 2097",
+      "candidate_asm": "sll $s1, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000007c",
+      "retail": "00101400",
+      "candidate": "00118c43",
+      "retail_asm": "sll $v0, $s0, 16",
+      "candidate_asm": "sra $s1, $s1, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000080",
+      "retail": "00029443",
+      "candidate": "14800003",
+      "retail_asm": "sra $s2, $v0, 17",
+      "candidate_asm": "bne $a0, $zero, 0x80038010",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000084",
+      "retail": "2a620831",
+      "candidate": "2aa30c01",
+      "retail_asm": "slti $v0, $s3, 2097",
+      "candidate_asm": "slti $v1, $s5, 3073",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000088",
+      "retail": "14400004",
+      "candidate": "00118c00",
+      "retail_asm": "bne $v0, $zero, 0x8003801c",
+      "candidate_asm": "sll $s1, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000008c",
+      "retail": "2a620c01",
+      "candidate": "00118c43",
+      "retail_asm": "slti $v0, $s3, 3073",
+      "candidate_asm": "sra $s1, $s1, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000090",
+      "retail": "00121400",
+      "candidate": "14600003",
+      "retail_asm": "sll $v0, $s2, 16",
+      "candidate_asm": "bne $v1, $zero, 0x80038020",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000094",
+      "retail": "00029443",
+      "candidate": "2aa21001",
+      "retail_asm": "sra $s2, $v0, 17",
+      "candidate_asm": "slti $v0, $s5, 4097",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000098",
+      "retail": "2a620c01",
+      "candidate": "00118c00",
+      "retail_asm": "slti $v0, $s3, 3073",
+      "candidate_asm": "sll $s1, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000009c",
+      "retail": "14400004",
+      "candidate": "00118c43",
+      "retail_asm": "bne $v0, $zero, 0x80038030",
+      "candidate_asm": "sra $s1, $s1, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000a0",
+      "retail": "2a621001",
+      "candidate": "14400003",
+      "retail_asm": "slti $v0, $s3, 4097",
+      "candidate_asm": "bne $v0, $zero, 0x80038030",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000a4",
+      "retail": "00121400",
+      "candidate": "00000000",
+      "retail_asm": "sll $v0, $s2, 16",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000a8",
+      "retail": "00029443",
+      "candidate": "00118c00",
+      "retail_asm": "sra $s2, $v0, 17",
+      "candidate_asm": "sll $s1, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000ac",
+      "retail": "2a621001",
+      "candidate": "00118c43",
+      "retail_asm": "slti $v0, $s3, 4097",
+      "candidate_asm": "sra $s1, $s1, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000b0",
+      "retail": "14400002",
+      "candidate": "9674001e",
+      "retail_asm": "bne $v0, $zero, 0x8003803c",
+      "candidate_asm": "lhu $s4, 30($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000b4",
+      "retail": "00121400",
+      "candidate": "3c03800f",
+      "retail_asm": "sll $v0, $s2, 16",
+      "candidate_asm": "lui $v1, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000b8",
+      "retail": "00029443",
+      "candidate": "8463e2e4",
+      "retail_asm": "sra $s2, $v0, 17",
+      "candidate_asm": "lh $v1, -7452($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000bc",
+      "retail": "3c03800f",
+      "candidate": "86640014",
+      "retail_asm": "lui $v1, 0x800f",
+      "candidate_asm": "lh $a0, 20($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000c0",
+      "retail": "8463e2e4",
+      "candidate": "3c02800f",
+      "retail_asm": "lh $v1, -7452($v1)",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000c4",
+      "retail": "86240014",
+      "candidate": "8442e2e6",
+      "retail_asm": "lh $a0, 20($s1)",
+      "candidate_asm": "lh $v0, -7450($v0)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000000c8",
+      "retail": "3c02800f",
+      "candidate": "86650016",
+      "retail_asm": "lui $v0, 0x800f",
+      "candidate_asm": "lh $a1, 22($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000cc",
+      "retail": "8442e2e6",
+      "candidate": "00642023",
+      "retail_asm": "lh $v0, -7450($v0)",
+      "candidate_asm": "subu $a0, $v1, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000d0",
+      "retail": "86250016",
+      "candidate": "0c02756d",
+      "retail_asm": "lh $a1, 22($s1)",
+      "candidate_asm": "jal 0x8009d5b4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000d4",
+      "retail": "00642023",
+      "candidate": "00452823",
+      "retail_asm": "subu $a0, $v1, $a0",
+      "candidate_asm": "subu $a1, $v0, $a1",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000000d8",
+      "retail": "0c02756d",
+      "candidate": "82630077",
+      "retail_asm": "jal 0x8009d5b4",
+      "candidate_asm": "lb $v1, 119($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000dc",
+      "retail": "00452823",
+      "candidate": "00021400",
+      "retail_asm": "subu $a1, $v0, $a1",
+      "candidate_asm": "sll $v0, $v0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000e0",
+      "retail": "92230077",
+      "candidate": "00021403",
+      "retail_asm": "lbu $v1, 119($s1)",
+      "candidate_asm": "sra $v0, $v0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000e4",
+      "retail": "9624001e",
+      "candidate": "00621821",
+      "retail_asm": "lhu $a0, 30($s1)",
+      "candidate_asm": "addu $v1, $v1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000e8",
+      "retail": "00031e00",
+      "candidate": "30620fff",
+      "retail_asm": "sll $v1, $v1, 24",
+      "candidate_asm": "andi $v0, $v1, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000ec",
+      "retail": "00031e03",
+      "candidate": "00541823",
+      "retail_asm": "sra $v1, $v1, 24",
+      "candidate_asm": "subu $v1, $v0, $s4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000f0",
+      "retail": "00621821",
+      "candidate": "30630fff",
+      "retail_asm": "addu $v1, $v1, $v0",
+      "candidate_asm": "andi $v1, $v1, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000f4",
+      "retail": "30630fff",
+      "candidate": "28620801",
+      "retail_asm": "andi $v1, $v1, 0xfff",
+      "candidate_asm": "slti $v0, $v1, 2049",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000f8",
+      "retail": "00641823",
+      "candidate": "14400004",
+      "retail_asm": "subu $v1, $v1, $a0",
+      "candidate_asm": "bne $v0, $zero, 0x8003808c",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000fc",
+      "retail": "30630fff",
+      "candidate": "00031400",
+      "retail_asm": "andi $v1, $v1, 0xfff",
+      "candidate_asm": "sll $v0, $v1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000100",
+      "retail": "28620801",
+      "candidate": "24021000",
+      "retail_asm": "slti $v0, $v1, 2049",
+      "candidate_asm": "addiu $v0, $zero, 4096",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000104",
+      "retail": "14400003",
+      "candidate": "00431823",
+      "retail_asm": "bne $v0, $zero, 0x80038094",
+      "candidate_asm": "subu $v1, $v0, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000108",
+      "retail": "0060a021",
+      "candidate": "00031400",
+      "retail_asm": "addu $s4, $v1, $zero",
+      "candidate_asm": "sll $v0, $v1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000010c",
+      "retail": "24021000",
+      "candidate": "00021443",
+      "retail_asm": "addiu $v0, $zero, 4096",
+      "candidate_asm": "sra $v0, $v0, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000110",
+      "retail": "0043a023",
+      "candidate": "00021080",
+      "retail_asm": "subu $s4, $v0, $v1",
+      "candidate_asm": "sll $v0, $v0, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000114",
+      "retail": "00141400",
+      "candidate": "3c018009",
+      "retail_asm": "sll $v0, $s4, 16",
+      "candidate_asm": "lui $at, 0x8009",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000118",
+      "retail": "00021443",
+      "candidate": "00410821",
+      "retail_asm": "sra $v0, $v0, 17",
+      "candidate_asm": "addu $at, $v0, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000011c",
+      "retail": "00021080",
+      "candidate": "8c22f91c",
+      "retail_asm": "sll $v0, $v0, 2",
+      "candidate_asm": "lw $v0, -1764($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000120",
+      "retail": "3c018009",
+      "candidate": "00000000",
+      "retail_asm": "lui $at, 0x8009",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000124",
+      "retail": "00220821",
+      "candidate": "02a20018",
+      "retail_asm": "addu $at, $at, $v0",
+      "candidate_asm": "mult $s5, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000128",
+      "retail": "8c22f91c",
+      "candidate": "00002012",
+      "retail_asm": "lw $v0, -1764($at)",
+      "candidate_asm": "mflo $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000012c",
+      "retail": "00000000",
+      "candidate": "00042403",
+      "retail_asm": "nop",
+      "candidate_asm": "sra $a0, $a0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000130",
+      "retail": "00530018",
+      "candidate": "04810002",
+      "retail_asm": "mult $v0, $s3",
+      "candidate_asm": "bgez $a0, 0x800380bc",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000134",
+      "retail": "3c03800f",
+      "candidate": "00000000",
+      "retail_asm": "lui $v1, 0x800f",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000138",
+      "retail": "8463e2ec",
+      "candidate": "00042023",
+      "retail_asm": "lh $v1, -7444($v1)",
+      "candidate_asm": "subu $a0, $zero, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000013c",
+      "retail": "00003812",
+      "candidate": "3c02800f",
+      "retail_asm": "mflo $a3",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000140",
+      "retail": "00071403",
+      "candidate": "8442e2ec",
+      "retail_asm": "sra $v0, $a3, 16",
+      "candidate_asm": "lh $v0, -7444($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000144",
+      "retail": "04410002",
+      "candidate": "00000000",
+      "retail_asm": "bgez $v0, 0x800380d0",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000148",
+      "retail": "00000000",
+      "candidate": "0044102a",
+      "retail_asm": "nop",
+      "candidate_asm": "slt $v0, $v0, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000014c",
+      "retail": "00021023",
+      "candidate": "14400116",
+      "retail_asm": "subu $v0, $zero, $v0",
+      "candidate_asm": "bne $v0, $zero, 0x80038528",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000150",
+      "retail": "0062182a",
+      "candidate": "00741821",
+      "retail_asm": "slt $v1, $v1, $v0",
+      "candidate_asm": "addu $v1, $v1, $s4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000154",
+      "retail": "14600110",
+      "candidate": "3c02800f",
+      "retail_asm": "bne $v1, $zero, 0x80038518",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000158",
+      "retail": "26620300",
+      "candidate": "9442e2ee",
+      "retail_asm": "addiu $v0, $s3, 768",
+      "candidate_asm": "lhu $v0, -7442($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000015c",
+      "retail": "3c100200",
+      "candidate": "00000000",
+      "retail_asm": "lui $s0, 0x0200",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000160",
+      "retail": "0202001a",
+      "candidate": "2442f800",
+      "retail_asm": "div $s0, $v0",
+      "candidate_asm": "addiu $v0, $v0, -2048",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000164",
+      "retail": "14400002",
+      "candidate": "00621823",
+      "retail_asm": "bne $v0, $zero, 0x800380f0",
+      "candidate_asm": "subu $v1, $v1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000168",
+      "retail": "00000000",
+      "candidate": "30760fff",
+      "retail_asm": "nop",
+      "candidate_asm": "andi $s6, $v1, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000016c",
+      "retail": "0007000d",
+      "candidate": "3c128015",
+      "retail_asm": "break 0x0007000d",
+      "candidate_asm": "lui $s2, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000170",
+      "retail": "2401ffff",
+      "candidate": "8e526de0",
+      "retail_asm": "addiu $at, $zero, -1",
+      "candidate_asm": "lw $s2, 28128($s2)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000174",
+      "retail": "14410004",
+      "candidate": "26a20300",
+      "retail_asm": "bne $v0, $at, 0x80038108",
+      "candidate_asm": "addiu $v0, $s5, 768",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000178",
+      "retail": "3c018000",
+      "candidate": "3c100200",
+      "retail_asm": "lui $at, 0x8000",
+      "candidate_asm": "lui $s0, 0x0200",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000017c",
+      "retail": "16010002",
+      "candidate": "0202001a",
+      "retail_asm": "bne $s0, $at, 0x80038108",
+      "candidate_asm": "div $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000180",
+      "retail": "00000000",
+      "candidate": "00008012",
+      "retail_asm": "nop",
+      "candidate_asm": "mflo $s0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000184",
+      "retail": "0006000d",
+      "candidate": "0c00cb75",
+      "retail_asm": "break 0x0006000d",
+      "candidate_asm": "jal 0x80032dd4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000188",
+      "retail": "00008012",
+      "candidate": "3284ffff",
+      "retail_asm": "mflo $s0",
+      "candidate_asm": "andi $a0, $s4, 0xffff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000018c",
+      "retail": "3c02800f",
+      "candidate": "30423fff",
+      "retail_asm": "lui $v0, 0x800f",
+      "candidate_asm": "andi $v0, $v0, 0x3fff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000190",
+      "retail": "9442e2ee",
+      "candidate": "00521021",
+      "retail_asm": "lhu $v0, -7442($v0)",
+      "candidate_asm": "addu $v0, $v0, $s2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000194",
+      "retail": "02841821",
+      "candidate": "0202802a",
+      "retail_asm": "addu $v1, $s4, $a0",
+      "candidate_asm": "slt $s0, $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000198",
+      "retail": "2442f800",
+      "candidate": "16000028",
+      "retail_asm": "addiu $v0, $v0, -2048",
+      "candidate_asm": "bne $s0, $zero, 0x800381bc",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000019c",
+      "retail": "00621823",
+      "candidate": "00000000",
+      "retail_asm": "subu $v1, $v1, $v0",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001a0",
+      "retail": "0c00cb75",
+      "candidate": "3c10800f",
+      "retail_asm": "jal 0x80032dd4",
+      "candidate_asm": "lui $s0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001a4",
+      "retail": "30740fff",
+      "candidate": "8610e320",
+      "retail_asm": "andi $s4, $v1, 0xfff",
+      "candidate_asm": "lh $s0, -7392($s0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001a8",
+      "retail": "3c038015",
+      "candidate": "00000000",
+      "retail_asm": "lui $v1, 0x8015",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001ac",
+      "retail": "8c636de0",
+      "candidate": "001081c0",
+      "retail_asm": "lw $v1, 28128($v1)",
+      "candidate_asm": "sll $s0, $s0, 7",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001b0",
+      "retail": "30423fff",
+      "candidate": "0c00cb75",
+      "retail_asm": "andi $v0, $v0, 0x3fff",
+      "candidate_asm": "jal 0x80032dd4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001b4",
+      "retail": "00431021",
+      "candidate": "02128021",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "addu $s0, $s0, $s2",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000001b8",
+      "retail": "0202802a",
+      "candidate": "30420fff",
+      "retail_asm": "slt $s0, $s0, $v0",
+      "candidate_asm": "andi $v0, $v0, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001bc",
+      "retail": "16000024",
+      "candidate": "0050102a",
+      "retail_asm": "bne $s0, $zero, 0x800381d0",
+      "candidate_asm": "slt $v0, $v0, $s0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001c0",
+      "retail": "00000000",
+      "candidate": "1440001e",
+      "retail_asm": "nop",
+      "candidate_asm": "bne $v0, $zero, 0x800381bc",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001c4",
+      "retail": "3c10800f",
+      "candidate": "00000000",
+      "retail_asm": "lui $s0, 0x800f",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001c8",
+      "retail": "8610e320",
+      "candidate": "3c02800a",
+      "retail_asm": "lh $s0, -7392($s0)",
+      "candidate_asm": "lui $v0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001cc",
+      "retail": "00000000",
+      "candidate": "8442e764",
+      "retail_asm": "nop",
+      "candidate_asm": "lh $v0, -6300($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001d0",
+      "retail": "001081c0",
+      "candidate": "00000000",
+      "retail_asm": "sll $s0, $s0, 7",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001d4",
+      "retail": "0c00cb75",
+      "candidate": "1440000b",
+      "retail_asm": "jal 0x80032dd4",
+      "candidate_asm": "bne $v0, $zero, 0x80038184",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001d8",
+      "retail": "02038021",
+      "candidate": "000211c0",
+      "retail_asm": "addu $s0, $s0, $v1",
+      "candidate_asm": "sll $v0, $v0, 7",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001dc",
+      "retail": "30420fff",
+      "candidate": "0c00cb75",
+      "retail_asm": "andi $v0, $v0, 0xfff",
+      "candidate_asm": "jal 0x80032dd4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001e0",
+      "retail": "0050102a",
+      "candidate": "00000000",
+      "retail_asm": "slt $v0, $v0, $s0",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001e4",
+      "retail": "1440001a",
+      "candidate": "30420fff",
+      "retail_asm": "bne $v0, $zero, 0x800381d0",
+      "candidate_asm": "andi $v0, $v0, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001e8",
+      "retail": "00000000",
+      "candidate": "284201f4",
+      "retail_asm": "nop",
+      "candidate_asm": "slti $v0, $v0, 500",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001ec",
+      "retail": "3c02800a",
+      "candidate": "14400013",
+      "retail_asm": "lui $v0, 0x800a",
+      "candidate_asm": "bne $v0, $zero, 0x800381bc",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001f0",
+      "retail": "8442e764",
+      "candidate": "00000000",
+      "retail_asm": "lh $v0, -6300($v0)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001f4",
+      "retail": "00000000",
+      "candidate": "3c02800a",
+      "retail_asm": "nop",
+      "candidate_asm": "lui $v0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000001f8",
+      "retail": "14400007",
+      "candidate": "8442e764",
+      "retail_asm": "bne $v0, $zero, 0x80038198",
+      "candidate_asm": "lh $v0, -6300($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000200",
+      "retail": "0c00cb75",
+      "candidate": "000211c0",
+      "retail_asm": "jal 0x80032dd4",
+      "candidate_asm": "sll $v0, $v0, 7",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000204",
+      "retail": "00000000",
+      "candidate": "241001f4",
+      "retail_asm": "nop",
+      "candidate_asm": "addiu $s0, $zero, 500",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000208",
+      "retail": "30420fff",
+      "candidate": "02028023",
+      "retail_asm": "andi $v0, $v0, 0xfff",
+      "candidate_asm": "subu $s0, $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000020c",
+      "retail": "284201f4",
+      "candidate": "3c02800f",
+      "retail_asm": "slti $v0, $v0, 500",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000210",
+      "retail": "1440000f",
+      "candidate": "8442e318",
+      "retail_asm": "bne $v0, $zero, 0x800381d0",
+      "candidate_asm": "lh $v0, -7400($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000218",
+      "retail": "241001f4",
+      "candidate": "02028023",
+      "retail_asm": "addiu $s0, $zero, 500",
+      "candidate_asm": "subu $s0, $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000021c",
+      "retail": "86a30048",
+      "candidate": "3c02800f",
+      "retail_asm": "lh $v1, 72($s5)",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000220",
+      "retail": "3c02800a",
+      "candidate": "8442e31a",
+      "retail_asm": "lui $v0, 0x800a",
+      "candidate_asm": "lh $v0, -7398($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000224",
+      "retail": "8442e764",
+      "candidate": "0c00cb75",
+      "retail_asm": "lh $v0, -6300($v0)",
+      "candidate_asm": "jal 0x80032dd4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000228",
+      "retail": "02038023",
+      "candidate": "02028023",
+      "retail_asm": "subu $s0, $s0, $v1",
+      "candidate_asm": "subu $s0, $s0, $v0",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000022c",
+      "retail": "000211c0",
+      "candidate": "304207ff",
+      "retail_asm": "sll $v0, $v0, 7",
+      "candidate_asm": "andi $v0, $v0, 0x7ff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000230",
+      "retail": "86a3004a",
+      "candidate": "0050102a",
+      "retail_asm": "lh $v1, 74($s5)",
+      "candidate_asm": "slt $v0, $v0, $s0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000234",
+      "retail": "02028023",
+      "candidate": "1040000c",
+      "retail_asm": "subu $s0, $s0, $v0",
+      "candidate_asm": "beq $v0, $zero, 0x800381e8",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000238",
+      "retail": "0c00cb75",
+      "candidate": "00000000",
+      "retail_asm": "jal 0x80032dd4",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000023c",
+      "retail": "02038023",
+      "candidate": "8e620004",
+      "retail_asm": "subu $s0, $s0, $v1",
+      "candidate_asm": "lw $v0, 4($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000240",
+      "retail": "304207ff",
+      "candidate": "00000000",
+      "retail_asm": "andi $v0, $v0, 0x7ff",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000244",
+      "retail": "0050102a",
+      "candidate": "30421000",
+      "retail_asm": "slt $v0, $v0, $s0",
+      "candidate_asm": "andi $v0, $v0, 0x1000",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000248",
+      "retail": "1040000c",
+      "candidate": "104000d7",
+      "retail_asm": "beq $v0, $zero, 0x800381fc",
+      "candidate_asm": "beq $v0, $zero, 0x80038528",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000024c",
+      "retail": "00000000",
+      "candidate": "24050009",
+      "retail_asm": "nop",
+      "candidate_asm": "addiu $a1, $zero, 9",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000250",
+      "retail": "8e220004",
+      "candidate": "3c04800a",
+      "retail_asm": "lw $v0, 4($s1)",
+      "candidate_asm": "lui $a0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000254",
+      "retail": "00000000",
+      "candidate": "8484e8ce",
+      "retail_asm": "nop",
+      "candidate_asm": "lh $a0, -5938($a0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000258",
+      "retail": "30421000",
+      "candidate": "0c01a781",
+      "retail_asm": "andi $v0, $v0, 0x1000",
+      "candidate_asm": "jal 0x80069e04",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000025c",
+      "retail": "104000ce",
+      "candidate": "00003021",
+      "retail_asm": "beq $v0, $zero, 0x80038518",
+      "candidate_asm": "addu $a2, $zero, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000260",
+      "retail": "24050009",
+      "candidate": "0800e14a",
+      "retail_asm": "addiu $a1, $zero, 9",
+      "candidate_asm": "j 0x80038528",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000264",
+      "retail": "3c04800a",
+      "candidate": "00000000",
+      "retail_asm": "lui $a0, 0x800a",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000268",
+      "retail": "8484e8ce",
+      "candidate": "3c02800f",
+      "retail_asm": "lh $a0, -5938($a0)",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000026c",
+      "retail": "0c01a781",
+      "candidate": "8442e2e2",
+      "retail_asm": "jal 0x80069e04",
+      "candidate_asm": "lh $v0, -7454($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000270",
+      "retail": "00003021",
+      "candidate": "00000000",
+      "retail_asm": "addu $a2, $zero, $zero",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000274",
+      "retail": "0800e146",
+      "candidate": "00021840",
+      "retail_asm": "j 0x80038518",
+      "candidate_asm": "sll $v1, $v0, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000278",
+      "retail": "00000000",
+      "candidate": "00621821",
+      "retail_asm": "nop",
+      "candidate_asm": "addu $v1, $v1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000027c",
+      "retail": "86a30012",
+      "candidate": "00031880",
+      "retail_asm": "lh $v1, 18($s5)",
+      "candidate_asm": "sll $v1, $v1, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000280",
+      "retail": "3c048015",
+      "candidate": "00621821",
+      "retail_asm": "lui $a0, 0x8015",
+      "candidate_asm": "addu $v1, $v1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000284",
+      "retail": "248475a0",
+      "candidate": "000318c0",
+      "retail_asm": "addiu $a0, $a0, 30112",
+      "candidate_asm": "sll $v1, $v1, 3",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000288",
+      "retail": "00031040",
+      "candidate": "3c018015",
+      "retail_asm": "sll $v0, $v1, 1",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000028c",
+      "retail": "00431021",
+      "candidate": "00610821",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000290",
+      "retail": "00021080",
+      "candidate": "903075d8",
+      "retail_asm": "sll $v0, $v0, 2",
+      "candidate_asm": "lbu $s0, 30168($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000294",
+      "retail": "00431021",
+      "candidate": "3c018015",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000298",
+      "retail": "000210c0",
+      "candidate": "00610821",
+      "retail_asm": "sll $v0, $v0, 3",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000029c",
+      "retail": "00441821",
+      "candidate": "802275cf",
+      "retail_asm": "addu $v1, $v0, $a0",
+      "candidate_asm": "lb $v0, 30159($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002a0",
+      "retail": "8062002f",
+      "candidate": "00000000",
+      "retail_asm": "lb $v0, 47($v1)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002a4",
+      "retail": "90700038",
+      "candidate": "10400009",
+      "retail_asm": "lbu $s0, 56($v1)",
+      "candidate_asm": "beq $v0, $zero, 0x8003824c",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002a8",
+      "retail": "10400007",
+      "candidate": "320200ff",
+      "retail_asm": "beq $v0, $zero, 0x80038248",
+      "candidate_asm": "andi $v0, $s0, 0xff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002ac",
+      "retail": "00000000",
+      "candidate": "3c018015",
+      "retail_asm": "nop",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002b0",
+      "retail": "9063002e",
+      "candidate": "00610821",
+      "retail_asm": "lbu $v1, 46($v1)",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002b4",
+      "retail": "00000000",
+      "candidate": "902375ce",
+      "retail_asm": "nop",
+      "candidate_asm": "lbu $v1, 30158($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002b8",
+      "retail": "0203102a",
+      "candidate": "00000000",
+      "retail_asm": "slt $v0, $s0, $v1",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002bc",
+      "retail": "10400002",
+      "candidate": "0043102b",
+      "retail_asm": "beq $v0, $zero, 0x80038248",
+      "candidate_asm": "sltu $v0, $v0, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002c0",
+      "retail": "00000000",
+      "candidate": "10400002",
+      "retail_asm": "nop",
+      "candidate_asm": "beq $v0, $zero, 0x8003824c",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002c4",
+      "retail": "00608021",
+      "candidate": "00000000",
+      "retail_asm": "addu $s0, $v1, $zero",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002c8",
+      "retail": "12200014",
+      "candidate": "00608021",
+      "retail_asm": "beq $s1, $zero, 0x8003829c",
+      "candidate_asm": "addu $s0, $v1, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002cc",
+      "retail": "00000000",
+      "candidate": "12600015",
+      "retail_asm": "nop",
+      "candidate_asm": "beq $s3, $zero, 0x800382a4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002d0",
+      "retail": "86230014",
+      "candidate": "00000000",
+      "retail_asm": "lh $v1, 20($s1)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002d4",
+      "retail": "86a40014",
+      "candidate": "86630014",
+      "retail_asm": "lh $a0, 20($s5)",
+      "candidate_asm": "lh $v1, 20($s3)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000002d8",
+      "retail": "86220016",
+      "candidate": "3c04800f",
+      "retail_asm": "lh $v0, 22($s1)",
+      "candidate_asm": "lui $a0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002dc",
+      "retail": "86a50016",
+      "candidate": "8484e2e4",
+      "retail_asm": "lh $a1, 22($s5)",
+      "candidate_asm": "lh $a0, -7452($a0)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000002e0",
+      "retail": "00642023",
+      "candidate": "86620016",
+      "retail_asm": "subu $a0, $v1, $a0",
+      "candidate_asm": "lh $v0, 22($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002e4",
+      "retail": "0c01117a",
+      "candidate": "3c05800f",
+      "retail_asm": "jal 0x800445e8",
+      "candidate_asm": "lui $a1, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002e8",
+      "retail": "00452823",
+      "candidate": "84a5e2e6",
+      "retail_asm": "subu $a1, $v0, $a1",
+      "candidate_asm": "lh $a1, -7450($a1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002ec",
+      "retail": "00401821",
+      "candidate": "00642023",
+      "retail_asm": "addu $v1, $v0, $zero",
+      "candidate_asm": "subu $a0, $v1, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002f0",
+      "retail": "28620801",
+      "candidate": "0c01117a",
+      "retail_asm": "slti $v0, $v1, 2049",
+      "candidate_asm": "jal 0x800445e8",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002f4",
+      "retail": "14400002",
+      "candidate": "00452823",
+      "retail_asm": "bne $v0, $zero, 0x80038280",
+      "candidate_asm": "subu $a1, $v0, $a1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002f8",
+      "retail": "28620bb9",
+      "candidate": "00401821",
+      "retail_asm": "slti $v0, $v1, 3001",
+      "candidate_asm": "addu $v1, $v0, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000002fc",
+      "retail": "00108043",
+      "candidate": "28620801",
+      "retail_asm": "sra $s0, $s0, 1",
+      "candidate_asm": "slti $v0, $v1, 2049",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000300",
+      "retail": "14400003",
+      "candidate": "14400002",
+      "retail_asm": "bne $v0, $zero, 0x80038290",
+      "candidate_asm": "bne $v0, $zero, 0x8003828c",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000304",
+      "retail": "2a020fa1",
+      "candidate": "28620bb9",
+      "retail_asm": "slti $v0, $s0, 4001",
+      "candidate_asm": "slti $v0, $v1, 3001",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000308",
+      "retail": "00108043",
+      "candidate": "00108042",
+      "retail_asm": "sra $s0, $s0, 1",
+      "candidate_asm": "srl $s0, $s0, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000030c",
+      "retail": "2a020fa1",
+      "candidate": "14400002",
+      "retail_asm": "slti $v0, $s0, 4001",
+      "candidate_asm": "bne $v0, $zero, 0x80038298",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000310",
+      "retail": "14400002",
+      "candidate": "24040001",
+      "retail_asm": "bne $v0, $zero, 0x8003829c",
+      "candidate_asm": "addiu $a0, $zero, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000314",
+      "retail": "00000000",
+      "candidate": "00108042",
+      "retail_asm": "nop",
+      "candidate_asm": "srl $s0, $s0, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000318",
+      "retail": "00108043",
+      "candidate": "14800002",
+      "retail_asm": "sra $s0, $s0, 1",
+      "candidate_asm": "bne $a0, $zero, 0x800382a4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000031c",
+      "retail": "3c02800a",
+      "candidate": "00000000",
+      "retail_asm": "lui $v0, 0x800a",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000320",
+      "retail": "8442e764",
+      "candidate": "00108042",
+      "retail_asm": "lh $v0, -6300($v0)",
+      "candidate_asm": "srl $s0, $s0, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000324",
+      "retail": "00000000",
+      "candidate": "321000ff",
+      "retail_asm": "nop",
+      "candidate_asm": "andi $s0, $s0, 0xff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000328",
+      "retail": "00021080",
+      "candidate": "3c02800a",
+      "retail_asm": "sll $v0, $v0, 2",
+      "candidate_asm": "lui $v0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000032c",
+      "retail": "0c00cb75",
+      "candidate": "8442e764",
+      "retail_asm": "jal 0x80032dd4",
+      "candidate_asm": "lh $v0, -6300($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000330",
+      "retail": "02028021",
+      "candidate": "00000000",
+      "retail_asm": "addu $s0, $s0, $v0",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000334",
+      "retail": "3042003f",
+      "candidate": "00021080",
+      "retail_asm": "andi $v0, $v0, 0x3f",
+      "candidate_asm": "sll $v0, $v0, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000338",
+      "retail": "0202102a",
+      "candidate": "0c00cb75",
+      "retail_asm": "slt $v0, $s0, $v0",
+      "candidate_asm": "jal 0x80032dd4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000033c",
+      "retail": "14400096",
+      "candidate": "02028021",
+      "retail_asm": "bne $v0, $zero, 0x80038518",
+      "candidate_asm": "addu $s0, $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000340",
+      "retail": "00000000",
+      "candidate": "3042003f",
+      "retail_asm": "nop",
+      "candidate_asm": "andi $v0, $v0, 0x3f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000344",
+      "retail": "86230012",
+      "candidate": "0202802a",
+      "retail_asm": "lh $v1, 18($s1)",
+      "candidate_asm": "slt $s0, $s0, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000348",
+      "retail": "3c048015",
+      "candidate": "16000097",
+      "retail_asm": "lui $a0, 0x8015",
+      "candidate_asm": "bne $s0, $zero, 0x80038528",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000034c",
+      "retail": "248475a0",
+      "candidate": "00000000",
+      "retail_asm": "addiu $a0, $a0, 30112",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000350",
+      "retail": "00031040",
+      "candidate": "86620012",
+      "retail_asm": "sll $v0, $v1, 1",
+      "candidate_asm": "lh $v0, 18($s3)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000354",
+      "retail": "00431021",
+      "candidate": "00000000",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000358",
+      "retail": "00021080",
+      "candidate": "00021840",
+      "retail_asm": "sll $v0, $v0, 2",
+      "candidate_asm": "sll $v1, $v0, 1",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000035c",
+      "retail": "00431021",
+      "candidate": "00621821",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "addu $v1, $v1, $v0",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000360",
+      "retail": "000210c0",
+      "candidate": "00031880",
+      "retail_asm": "sll $v0, $v0, 3",
+      "candidate_asm": "sll $v1, $v1, 2",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000364",
+      "retail": "00441821",
+      "candidate": "00621821",
+      "retail_asm": "addu $v1, $v0, $a0",
+      "candidate_asm": "addu $v1, $v1, $v0",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000368",
+      "retail": "8062002f",
+      "candidate": "000318c0",
+      "retail_asm": "lb $v0, 47($v1)",
+      "candidate_asm": "sll $v1, $v1, 3",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000036c",
+      "retail": "90700038",
+      "candidate": "3c018015",
+      "retail_asm": "lbu $s0, 56($v1)",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000370",
+      "retail": "10400007",
+      "candidate": "00610821",
+      "retail_asm": "beq $v0, $zero, 0x80038310",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000374",
+      "retail": "00000000",
+      "candidate": "902475d8",
+      "retail_asm": "nop",
+      "candidate_asm": "lbu $a0, 30168($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000378",
+      "retail": "9063002e",
+      "candidate": "3c018015",
+      "retail_asm": "lbu $v1, 46($v1)",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000037c",
+      "retail": "00000000",
+      "candidate": "00610821",
+      "retail_asm": "nop",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000380",
+      "retail": "0203102a",
+      "candidate": "802275cf",
+      "retail_asm": "slt $v0, $s0, $v1",
+      "candidate_asm": "lb $v0, 30159($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000384",
+      "retail": "10400002",
+      "candidate": "00000000",
+      "retail_asm": "beq $v0, $zero, 0x80038310",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000388",
+      "retail": "00000000",
+      "candidate": "10400009",
+      "retail_asm": "nop",
+      "candidate_asm": "beq $v0, $zero, 0x80038330",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000038c",
+      "retail": "00608021",
+      "candidate": "308200ff",
+      "retail_asm": "addu $s0, $v1, $zero",
+      "candidate_asm": "andi $v0, $a0, 0xff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000390",
+      "retail": "3c028015",
+      "candidate": "3c018015",
+      "retail_asm": "lui $v0, 0x8015",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000394",
+      "retail": "8c426d9c",
+      "candidate": "00610821",
+      "retail_asm": "lw $v0, 28060($v0)",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000398",
+      "retail": "00000000",
+      "candidate": "902375ce",
+      "retail_asm": "nop",
+      "candidate_asm": "lbu $v1, 30158($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000039c",
+      "retail": "10400003",
+      "candidate": "00000000",
+      "retail_asm": "beq $v0, $zero, 0x8003832c",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003a0",
+      "retail": "2a020014",
+      "candidate": "0043102b",
+      "retail_asm": "slti $v0, $s0, 20",
+      "candidate_asm": "sltu $v0, $v0, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003a4",
+      "retail": "2610000a",
+      "candidate": "10400003",
+      "retail_asm": "addiu $s0, $s0, 10",
+      "candidate_asm": "beq $v0, $zero, 0x80038334",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003a8",
+      "retail": "2a020014",
+      "candidate": "308400ff",
+      "retail_asm": "slti $v0, $s0, 20",
+      "candidate_asm": "andi $a0, $a0, 0xff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003ac",
+      "retail": "14400007",
+      "candidate": "00602021",
+      "retail_asm": "bne $v0, $zero, 0x8003834c",
+      "candidate_asm": "addu $a0, $v1, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003b0",
+      "retail": "24040c00",
+      "candidate": "308400ff",
+      "retail_asm": "addiu $a0, $zero, 3072",
+      "candidate_asm": "andi $a0, $a0, 0xff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003b4",
+      "retail": "24050400",
+      "candidate": "3c028015",
+      "retail_asm": "addiu $a1, $zero, 1024",
+      "candidate_asm": "lui $v0, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003b8",
+      "retail": "00143400",
+      "candidate": "8c426d9c",
+      "retail_asm": "sll $a2, $s4, 16",
+      "candidate_asm": "lw $v0, 28060($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003bc",
+      "retail": "0c01111b",
+      "candidate": "00000000",
+      "retail_asm": "jal 0x8004446c",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003c0",
+      "retail": "2cc60001",
+      "candidate": "10400003",
+      "retail_asm": "sltiu $a2, $a2, 1",
+      "candidate_asm": "beq $v0, $zero, 0x80038350",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003c4",
+      "retail": "10400006",
+      "candidate": "2c830014",
+      "retail_asm": "beq $v0, $zero, 0x80038360",
+      "candidate_asm": "sltiu $v1, $a0, 20",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003c8",
+      "retail": "2a620200",
+      "candidate": "2483000a",
+      "retail_asm": "slti $v0, $s3, 512",
+      "candidate_asm": "addiu $v1, $a0, 10",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003cc",
+      "retail": "3c03800a",
+      "candidate": "28630014",
+      "retail_asm": "lui $v1, 0x800a",
+      "candidate_asm": "slti $v1, $v1, 20",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003d0",
+      "retail": "9463e764",
+      "candidate": "14600007",
+      "retail_asm": "lhu $v1, -6300($v1)",
+      "candidate_asm": "bne $v1, $zero, 0x80038370",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003d4",
+      "retail": "26420002",
+      "candidate": "2ab00200",
+      "retail_asm": "addiu $v0, $s2, 2",
+      "candidate_asm": "slti $s0, $s5, 512",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003d8",
+      "retail": "00629021",
+      "candidate": "24040c00",
+      "retail_asm": "addu $s2, $v1, $v0",
+      "candidate_asm": "addiu $a0, $zero, 3072",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003dc",
+      "retail": "2a620200",
+      "candidate": "24050400",
+      "retail_asm": "slti $v0, $s3, 512",
+      "candidate_asm": "addiu $a1, $zero, 1024",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003e0",
+      "retail": "10400003",
+      "candidate": "0c01111b",
+      "retail_asm": "beq $v0, $zero, 0x80038370",
+      "candidate_asm": "jal 0x8004446c",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003e4",
+      "retail": "00121400",
+      "candidate": "2ec60001",
+      "retail_asm": "sll $v0, $s2, 16",
+      "candidate_asm": "sltiu $a2, $s6, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003e8",
+      "retail": "00021443",
+      "candidate": "10400007",
+      "retail_asm": "sra $v0, $v0, 17",
+      "candidate_asm": "beq $v0, $zero, 0x80038388",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003ec",
+      "retail": "02429021",
+      "candidate": "00000000",
+      "retail_asm": "addu $s2, $s2, $v0",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003f0",
+      "retail": "00141400",
+      "candidate": "3c02800a",
+      "retail_asm": "sll $v0, $s4, 16",
+      "candidate_asm": "lui $v0, 0x800a",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003f4",
+      "retail": "00021c03",
+      "candidate": "9442e764",
+      "retail_asm": "sra $v1, $v0, 16",
+      "candidate_asm": "lhu $v0, -6300($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003f8",
+      "retail": "28620200",
+      "candidate": "00000000",
+      "retail_asm": "slti $v0, $v1, 512",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000003fc",
+      "retail": "10400005",
+      "candidate": "24420002",
+      "retail_asm": "beq $v0, $zero, 0x80038394",
+      "candidate_asm": "addiu $v0, $v0, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000400",
+      "retail": "24020028",
+      "candidate": "02228821",
+      "retail_asm": "addiu $v0, $zero, 40",
+      "candidate_asm": "addu $s1, $s1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000404",
+      "retail": "3c018015",
+      "candidate": "2ab00200",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "slti $s0, $s5, 512",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000408",
+      "retail": "ac226eb4",
+      "candidate": "12000003",
+      "retail_asm": "sw $v0, 28340($at)",
+      "candidate_asm": "beq $s0, $zero, 0x80038398",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000040c",
+      "retail": "3c018015",
+      "candidate": "00111400",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "sll $v0, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000410",
+      "retail": "ac226eac",
+      "candidate": "00021443",
+      "retail_asm": "sw $v0, 28332($at)",
+      "candidate_asm": "sra $v0, $v0, 17",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000414",
+      "retail": "28620556",
+      "candidate": "02228821",
+      "retail_asm": "slti $v0, $v1, 1366",
+      "candidate_asm": "addu $s1, $s1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000418",
+      "retail": "10400005",
+      "candidate": "2ac20200",
+      "retail_asm": "beq $v0, $zero, 0x800383b0",
+      "candidate_asm": "slti $v0, $s6, 512",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000041c",
+      "retail": "24020028",
+      "candidate": "10400005",
+      "retail_asm": "addiu $v0, $zero, 40",
+      "candidate_asm": "beq $v0, $zero, 0x800383b4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000420",
+      "retail": "3c018015",
+      "candidate": "24020028",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "addiu $v0, $zero, 40",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000424",
+      "retail": "ac226eb4",
+      "candidate": "3c018015",
+      "retail_asm": "sw $v0, 28340($at)",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000428",
+      "retail": "0800e0fb",
+      "candidate": "ac226eb4",
+      "retail_asm": "j 0x800383ec",
+      "candidate_asm": "sw $v0, 28340($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000042c",
+      "retail": "02202821",
+      "candidate": "3c018015",
+      "retail_asm": "addu $a1, $s1, $zero",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000430",
+      "retail": "28620aac",
+      "candidate": "ac226eac",
+      "retail_asm": "slti $v0, $v1, 2732",
+      "candidate_asm": "sw $v0, 28332($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000434",
+      "retail": "10400005",
+      "candidate": "2ac20556",
+      "retail_asm": "beq $v0, $zero, 0x800383cc",
+      "candidate_asm": "slti $v0, $s6, 1366",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000438",
+      "retail": "24020028",
+      "candidate": "10400005",
+      "retail_asm": "addiu $v0, $zero, 40",
+      "candidate_asm": "beq $v0, $zero, 0x800383d0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000043c",
+      "retail": "3c018015",
+      "candidate": "24020028",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "addiu $v0, $zero, 40",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000440",
+      "retail": "ac226eb0",
+      "candidate": "3c018015",
+      "retail_asm": "sw $v0, 28336($at)",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000444",
+      "retail": "0800e0fb",
+      "candidate": "ac226eb4",
+      "retail_asm": "j 0x800383ec",
+      "candidate_asm": "sw $v0, 28340($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000448",
+      "retail": "02202821",
+      "candidate": "0800e104",
+      "retail_asm": "addu $a1, $s1, $zero",
+      "candidate_asm": "j 0x80038410",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000044c",
+      "retail": "28620e00",
+      "candidate": "02602821",
+      "retail_asm": "slti $v0, $v1, 3584",
+      "candidate_asm": "addu $a1, $s3, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000450",
+      "retail": "14400003",
+      "candidate": "2ac20aac",
+      "retail_asm": "bne $v0, $zero, 0x800383e0",
+      "candidate_asm": "slti $v0, $s6, 2732",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000454",
+      "retail": "24020028",
+      "candidate": "10400005",
+      "retail_asm": "addiu $v0, $zero, 40",
+      "candidate_asm": "beq $v0, $zero, 0x800383ec",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000458",
+      "retail": "3c018015",
+      "candidate": "24020028",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "addiu $v0, $zero, 40",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000045c",
+      "retail": "ac226eb4",
+      "candidate": "3c018015",
+      "retail_asm": "sw $v0, 28340($at)",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000460",
+      "retail": "3c018015",
+      "candidate": "ac226eb0",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "sw $v0, 28336($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000464",
+      "retail": "ac226eac",
+      "candidate": "0800e104",
+      "retail_asm": "sw $v0, 28332($at)",
+      "candidate_asm": "j 0x80038410",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000468",
+      "retail": "02202821",
+      "candidate": "02602821",
+      "retail_asm": "addu $a1, $s1, $zero",
+      "candidate_asm": "addu $a1, $s3, $zero",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x0000046c",
+      "retail": "8ca30024",
+      "candidate": "2ac20e00",
+      "retail_asm": "lw $v1, 36($a1)",
+      "candidate_asm": "slti $v0, $s6, 3584",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000470",
+      "retail": "00000000",
+      "candidate": "14400004",
+      "retail_asm": "nop",
+      "candidate_asm": "bne $v0, $zero, 0x80038404",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000474",
+      "retail": "10600006",
+      "candidate": "24020028",
+      "retail_asm": "beq $v1, $zero, 0x80038410",
+      "candidate_asm": "addiu $v0, $zero, 40",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000478",
+      "retail": "00000000",
+      "candidate": "3c018015",
+      "retail_asm": "nop",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000047c",
+      "retail": "8c620004",
+      "candidate": "ac226eb4",
+      "retail_asm": "lw $v0, 4($v1)",
+      "candidate_asm": "sw $v0, 28340($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000480",
+      "retail": "00000000",
+      "candidate": "24020028",
+      "retail_asm": "nop",
+      "candidate_asm": "addiu $v0, $zero, 40",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000484",
+      "retail": "10400002",
+      "candidate": "3c018015",
+      "retail_asm": "beq $v0, $zero, 0x80038410",
+      "candidate_asm": "lui $at, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000488",
+      "retail": "00000000",
+      "candidate": "ac226eac",
+      "retail_asm": "nop",
+      "candidate_asm": "sw $v0, 28332($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000048c",
+      "retail": "00602821",
+      "candidate": "02602821",
+      "retail_asm": "addu $a1, $v1, $zero",
+      "candidate_asm": "addu $a1, $s3, $zero",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000490",
+      "retail": "86a30014",
+      "candidate": "8ca30024",
+      "retail_asm": "lh $v1, 20($s5)",
+      "candidate_asm": "lw $v1, 36($a1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000494",
+      "retail": "84a40014",
+      "candidate": "00000000",
+      "retail_asm": "lh $a0, 20($a1)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000498",
+      "retail": "86a20016",
+      "candidate": "10600006",
+      "retail_asm": "lh $v0, 22($s5)",
+      "candidate_asm": "beq $v1, $zero, 0x80038434",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000049c",
+      "retail": "84a50016",
+      "candidate": "00000000",
+      "retail_asm": "lh $a1, 22($a1)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004a0",
+      "retail": "00642023",
+      "candidate": "8c620004",
+      "retail_asm": "subu $a0, $v1, $a0",
+      "candidate_asm": "lw $v0, 4($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004a4",
+      "retail": "0c02756d",
+      "candidate": "00000000",
+      "retail_asm": "jal 0x8009d5b4",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004a8",
+      "retail": "00452823",
+      "candidate": "10400002",
+      "retail_asm": "subu $a1, $v0, $a1",
+      "candidate_asm": "beq $v0, $zero, 0x80038434",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004ac",
+      "retail": "00162c00",
+      "candidate": "00000000",
+      "retail_asm": "sll $a1, $s6, 16",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004b0",
+      "retail": "00052c03",
+      "candidate": "00602821",
+      "retail_asm": "sra $a1, $a1, 16",
+      "candidate_asm": "addu $a1, $v1, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004b4",
+      "retail": "00051840",
+      "candidate": "3c03800f",
+      "retail_asm": "sll $v1, $a1, 1",
+      "candidate_asm": "lui $v1, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004b8",
+      "retail": "00651821",
+      "candidate": "8463e2e4",
+      "retail_asm": "addu $v1, $v1, $a1",
+      "candidate_asm": "lh $v1, -7452($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004bc",
+      "retail": "00031880",
+      "candidate": "84a40014",
+      "retail_asm": "sll $v1, $v1, 2",
+      "candidate_asm": "lh $a0, 20($a1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004c0",
+      "retail": "00651823",
+      "candidate": "3c02800f",
+      "retail_asm": "subu $v1, $v1, $a1",
+      "candidate_asm": "lui $v0, 0x800f",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004c4",
+      "retail": "00031880",
+      "candidate": "8442e2e6",
+      "retail_asm": "sll $v1, $v1, 2",
+      "candidate_asm": "lh $v0, -7450($v0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004c8",
+      "retail": "3c018009",
+      "candidate": "84a50016",
+      "retail_asm": "lui $at, 0x8009",
+      "candidate_asm": "lh $a1, 22($a1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004cc",
+      "retail": "00230821",
+      "candidate": "00642023",
+      "retail_asm": "addu $at, $at, $v1",
+      "candidate_asm": "subu $a0, $v1, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004d0",
+      "retail": "842696a2",
+      "candidate": "0c02756d",
+      "retail_asm": "lh $a2, -26974($at)",
+      "candidate_asm": "jal 0x8009d5b4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004d4",
+      "retail": "3c038015",
+      "candidate": "00452823",
+      "retail_asm": "lui $v1, 0x8015",
+      "candidate_asm": "subu $a1, $v0, $a1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004d8",
+      "retail": "8c636e94",
+      "candidate": "00172c00",
+      "retail_asm": "lw $v1, 28308($v1)",
+      "candidate_asm": "sll $a1, $s7, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004dc",
+      "retail": "00000000",
+      "candidate": "00052c03",
+      "retail_asm": "nop",
+      "candidate_asm": "sra $a1, $a1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004e0",
+      "retail": "00c3001a",
+      "candidate": "00051840",
+      "retail_asm": "div $a2, $v1",
+      "candidate_asm": "sll $v1, $a1, 1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004e4",
+      "retail": "14600002",
+      "candidate": "00651821",
+      "retail_asm": "bne $v1, $zero, 0x80038470",
+      "candidate_asm": "addu $v1, $v1, $a1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004e8",
+      "retail": "00000000",
+      "candidate": "00031880",
+      "retail_asm": "nop",
+      "candidate_asm": "sll $v1, $v1, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004ec",
+      "retail": "0007000d",
+      "candidate": "00651823",
+      "retail_asm": "break 0x0007000d",
+      "candidate_asm": "subu $v1, $v1, $a1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004f0",
+      "retail": "2401ffff",
+      "candidate": "00031880",
+      "retail_asm": "addiu $at, $zero, -1",
+      "candidate_asm": "sll $v1, $v1, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004f4",
+      "retail": "14610004",
+      "candidate": "3c018009",
+      "retail_asm": "bne $v1, $at, 0x80038488",
+      "candidate_asm": "lui $at, 0x8009",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004f8",
+      "retail": "3c018000",
+      "candidate": "00610821",
+      "retail_asm": "lui $at, 0x8000",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000004fc",
+      "retail": "14c10002",
+      "candidate": "842796a2",
+      "retail_asm": "bne $a2, $at, 0x80038488",
+      "candidate_asm": "lh $a3, -26974($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000500",
+      "retail": "00000000",
+      "candidate": "3c038015",
+      "retail_asm": "nop",
+      "candidate_asm": "lui $v1, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000504",
+      "retail": "0006000d",
+      "candidate": "8c636e94",
+      "retail_asm": "break 0x0006000d",
+      "candidate_asm": "lw $v1, 28308($v1)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000508",
+      "retail": "00003012",
+      "candidate": "00000000",
+      "retail_asm": "mflo $a2",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000050c",
+      "retail": "00021400",
+      "candidate": "00e3001a",
+      "retail_asm": "sll $v0, $v0, 16",
+      "candidate_asm": "div $a3, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000510",
+      "retail": "00021403",
+      "candidate": "00003812",
+      "retail_asm": "sra $v0, $v0, 16",
+      "candidate_asm": "mflo $a3",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000514",
+      "retail": "00021880",
+      "candidate": "3c068015",
+      "retail_asm": "sll $v1, $v0, 2",
+      "candidate_asm": "lui $a2, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000518",
+      "retail": "3c018009",
+      "candidate": "34c66ee0",
+      "retail_asm": "lui $at, 0x8009",
+      "candidate_asm": "ori $a2, $a2, 0x6ee0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000051c",
+      "retail": "00230821",
+      "candidate": "00021400",
+      "retail_asm": "addu $at, $at, $v1",
+      "candidate_asm": "sll $v0, $v0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000520",
+      "retail": "8c23f91c",
+      "candidate": "00021403",
+      "retail_asm": "lw $v1, -1764($at)",
+      "candidate_asm": "sra $v0, $v0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000524",
+      "retail": "00000000",
+      "candidate": "00021880",
+      "retail_asm": "nop",
+      "candidate_asm": "sll $v1, $v0, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000528",
+      "retail": "00660018",
+      "candidate": "3c018009",
+      "retail_asm": "mult $v1, $a2",
+      "candidate_asm": "lui $at, 0x8009",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000052c",
+      "retail": "3c038015",
+      "candidate": "00610821",
+      "retail_asm": "lui $v1, 0x8015",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000530",
+      "retail": "8c636ee0",
+      "candidate": "8c23f91c",
+      "retail_asm": "lw $v1, 28384($v1)",
+      "candidate_asm": "lw $v1, -1764($at)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x00000534",
+      "retail": "00003812",
+      "candidate": "00000000",
+      "retail_asm": "mflo $a3",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000538",
+      "retail": "00072403",
+      "candidate": "00e30018",
+      "retail_asm": "sra $a0, $a3, 16",
+      "candidate_asm": "mult $a3, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000053c",
+      "retail": "00641821",
+      "candidate": "00001812",
+      "retail_asm": "addu $v1, $v1, $a0",
+      "candidate_asm": "mflo $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000540",
+      "retail": "3c018015",
+      "candidate": "00031c03",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "sra $v1, $v1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000544",
+      "retail": "ac236ee0",
+      "candidate": "8cc40000",
+      "retail_asm": "sw $v1, 28384($at)",
+      "candidate_asm": "lw $a0, 0($a2)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000548",
+      "retail": "24030400",
+      "candidate": "00000000",
+      "retail_asm": "addiu $v1, $zero, 1024",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000054c",
+      "retail": "00621823",
+      "candidate": "00641821",
+      "retail_asm": "subu $v1, $v1, $v0",
+      "candidate_asm": "addu $v1, $v1, $a0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000550",
+      "retail": "30630fff",
+      "candidate": "acc30000",
+      "retail_asm": "andi $v1, $v1, 0xfff",
+      "candidate_asm": "sw $v1, 0($a2)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000554",
+      "retail": "00031880",
+      "candidate": "24030400",
+      "retail_asm": "sll $v1, $v1, 2",
+      "candidate_asm": "addiu $v1, $zero, 1024",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000558",
+      "retail": "3c018009",
+      "candidate": "00621823",
+      "retail_asm": "lui $at, 0x8009",
+      "candidate_asm": "subu $v1, $v1, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000055c",
+      "retail": "00230821",
+      "candidate": "30630fff",
+      "retail_asm": "addu $at, $at, $v1",
+      "candidate_asm": "andi $v1, $v1, 0xfff",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000560",
+      "retail": "8c22f91c",
+      "candidate": "00031880",
+      "retail_asm": "lw $v0, -1764($at)",
+      "candidate_asm": "sll $v1, $v1, 2",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000564",
+      "retail": "00000000",
+      "candidate": "3c018009",
+      "retail_asm": "nop",
+      "candidate_asm": "lui $at, 0x8009",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000568",
+      "retail": "00460018",
+      "candidate": "00610821",
+      "retail_asm": "mult $v0, $a2",
+      "candidate_asm": "addu $at, $v1, $at",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000056c",
+      "retail": "00122400",
+      "candidate": "8c22f91c",
+      "retail_asm": "sll $a0, $s2, 16",
+      "candidate_asm": "lw $v0, -1764($at)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000570",
+      "retail": "00042403",
+      "candidate": "00000000",
+      "retail_asm": "sra $a0, $a0, 16",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000574",
+      "retail": "3c028015",
+      "candidate": "00e20018",
+      "retail_asm": "lui $v0, 0x8015",
+      "candidate_asm": "mult $a3, $v0",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000578",
+      "retail": "8c426ee4",
+      "candidate": "00003812",
+      "retail_asm": "lw $v0, 28388($v0)",
+      "candidate_asm": "mflo $a3",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000057c",
+      "retail": "00003812",
+      "candidate": "3c048015",
+      "retail_asm": "mflo $a3",
+      "candidate_asm": "lui $a0, 0x8015",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000580",
+      "retail": "00071c03",
+      "candidate": "34846ee4",
+      "retail_asm": "sra $v1, $a3, 16",
+      "candidate_asm": "ori $a0, $a0, 0x6ee4",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000584",
+      "retail": "00431021",
+      "candidate": "00071403",
+      "retail_asm": "addu $v0, $v0, $v1",
+      "candidate_asm": "sra $v0, $a3, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000588",
+      "retail": "3c018015",
+      "candidate": "8c830000",
+      "retail_asm": "lui $at, 0x8015",
+      "candidate_asm": "lw $v1, 0($a0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000058c",
+      "retail": "ac226ee4",
+      "candidate": "00000000",
+      "retail_asm": "sw $v0, 28388($at)",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000590",
+      "retail": "0c00dde7",
+      "candidate": "00431021",
+      "retail_asm": "jal 0x8003779c",
+      "candidate_asm": "addu $v0, $v0, $v1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000594",
+      "retail": "00003021",
+      "candidate": "ac820000",
+      "retail_asm": "addu $a2, $zero, $zero",
+      "candidate_asm": "sw $v0, 0($a0)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x00000598",
+      "retail": "8fbf0034",
+      "candidate": "00112400",
+      "retail_asm": "lw $ra, 52($sp)",
+      "candidate_asm": "sll $a0, $s1, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x0000059c",
+      "retail": "8fb60030",
+      "candidate": "00042403",
+      "retail_asm": "lw $s6, 48($sp)",
+      "candidate_asm": "sra $a0, $a0, 16",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005a0",
+      "retail": "8fb5002c",
+      "candidate": "0c00dde7",
+      "retail_asm": "lw $s5, 44($sp)",
+      "candidate_asm": "jal 0x8003779c",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005a4",
+      "retail": "8fb40028",
+      "candidate": "00003021",
+      "retail_asm": "lw $s4, 40($sp)",
+      "candidate_asm": "addu $a2, $zero, $zero",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005a8",
+      "retail": "8fb30024",
+      "candidate": "8fbf0038",
+      "retail_asm": "lw $s3, 36($sp)",
+      "candidate_asm": "lw $ra, 56($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000005ac",
+      "retail": "8fb20020",
+      "candidate": "8fb70034",
+      "retail_asm": "lw $s2, 32($sp)",
+      "candidate_asm": "lw $s7, 52($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000005b0",
+      "retail": "8fb1001c",
+      "candidate": "8fb60030",
+      "retail_asm": "lw $s1, 28($sp)",
+      "candidate_asm": "lw $s6, 48($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000005b4",
+      "retail": "8fb00018",
+      "candidate": "8fb5002c",
+      "retail_asm": "lw $s0, 24($sp)",
+      "candidate_asm": "lw $s5, 44($sp)",
+      "same_mnemonic": true
+    },
+    {
+      "offset": "0x000005b8",
+      "retail": "27bd0038",
+      "candidate": "8fb40028",
+      "retail_asm": "addiu $sp, $sp, 56",
+      "candidate_asm": "lw $s4, 40($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005bc",
+      "retail": "03e00008",
+      "candidate": "8fb30024",
+      "retail_asm": "jr $ra",
+      "candidate_asm": "lw $s3, 36($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005c0",
+      "retail": "00000000",
+      "candidate": "8fb20020",
+      "retail_asm": "nop",
+      "candidate_asm": "lw $s2, 32($sp)",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000005c4",
+      "retail": null,
+      "candidate": "8fb1001c",
+      "retail_asm": null,
+      "candidate_asm": "lw $s1, 28($sp)"
+    },
+    {
+      "offset": "0x000005c8",
+      "retail": null,
+      "candidate": "8fb00018",
+      "retail_asm": null,
+      "candidate_asm": "lw $s0, 24($sp)"
+    },
+    {
+      "offset": "0x000005cc",
+      "retail": null,
+      "candidate": "27bd0040",
+      "retail_asm": null,
+      "candidate_asm": "addiu $sp, $sp, 64"
+    },
+    {
+      "offset": "0x000005d0",
+      "retail": null,
+      "candidate": "03e00008",
+      "retail_asm": null,
+      "candidate_asm": "jr $ra"
+    },
+    {
+      "offset": "0x000005d4",
+      "retail": null,
+      "candidate": "00000000",
+      "retail_asm": null,
+      "candidate_asm": "nop"
+    }
+  ],
+  "alignment": [
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        0,
+        0
+      ],
+      "candidate_word_range": [
+        0,
+        12
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        2,
+        18
+      ],
+      "candidate_word_range": [
+        14,
+        17
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        20,
+        21
+      ],
+      "candidate_word_range": [
+        19,
+        20
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        23,
+        24
+      ],
+      "candidate_word_range": [
+        22,
+        23
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        27,
+        47
+      ],
+      "candidate_word_range": [
+        26,
+        45
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        49,
+        50
+      ],
+      "candidate_word_range": [
+        47,
+        48
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        52,
+        53
+      ],
+      "candidate_word_range": [
+        50,
+        51
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        56,
+        60
+      ],
+      "candidate_word_range": [
+        54,
+        57
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        61,
+        63
+      ],
+      "candidate_word_range": [
+        58,
+        60
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        65,
+        67
+      ],
+      "candidate_word_range": [
+        62,
+        64
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        68,
+        70
+      ],
+      "candidate_word_range": [
+        65,
+        67
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        73,
+        74
+      ],
+      "candidate_word_range": [
+        70,
+        71
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        76,
+        82
+      ],
+      "candidate_word_range": [
+        73,
+        77
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        83,
+        87
+      ],
+      "candidate_word_range": [
+        78,
+        94
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        89,
+        98
+      ],
+      "candidate_word_range": [
+        96,
+        96
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        99,
+        104
+      ],
+      "candidate_word_range": [
+        97,
+        97
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        105,
+        108
+      ],
+      "candidate_word_range": [
+        98,
+        99
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        109,
+        110
+      ],
+      "candidate_word_range": [
+        100,
+        101
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        111,
+        112
+      ],
+      "candidate_word_range": [
+        102,
+        103
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        118,
+        119
+      ],
+      "candidate_word_range": [
+        109,
+        110
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        121,
+        122
+      ],
+      "candidate_word_range": [
+        112,
+        113
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        126,
+        128
+      ],
+      "candidate_word_range": [
+        117,
+        119
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        132,
+        133
+      ],
+      "candidate_word_range": [
+        123,
+        124
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        134,
+        136
+      ],
+      "candidate_word_range": [
+        125,
+        125
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        138,
+        139
+      ],
+      "candidate_word_range": [
+        127,
+        128
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        140,
+        141
+      ],
+      "candidate_word_range": [
+        129,
+        130
+      ]
+    },
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        142,
+        142
+      ],
+      "candidate_word_range": [
+        131,
+        137
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        143,
+        144
+      ],
+      "candidate_word_range": [
+        138,
+        139
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        148,
+        149
+      ],
+      "candidate_word_range": [
+        143,
+        144
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        151,
+        152
+      ],
+      "candidate_word_range": [
+        146,
+        147
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        157,
+        158
+      ],
+      "candidate_word_range": [
+        152,
+        153
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        159,
+        171
+      ],
+      "candidate_word_range": [
+        154,
+        156
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        172,
+        173
+      ],
+      "candidate_word_range": [
+        157,
+        168
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        174,
+        175
+      ],
+      "candidate_word_range": [
+        169,
+        176
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        178,
+        179
+      ],
+      "candidate_word_range": [
+        179,
+        180
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        180,
+        184
+      ],
+      "candidate_word_range": [
+        181,
+        187
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        191,
+        196
+      ],
+      "candidate_word_range": [
+        194,
+        195
+      ]
+    },
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        197,
+        197
+      ],
+      "candidate_word_range": [
+        196,
+        199
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        198,
+        199
+      ],
+      "candidate_word_range": [
+        200,
+        202
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        206,
+        208
+      ],
+      "candidate_word_range": [
+        209,
+        211
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        209,
+        221
+      ],
+      "candidate_word_range": [
+        212,
+        213
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        222,
+        223
+      ],
+      "candidate_word_range": [
+        214,
+        225
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        224,
+        226
+      ],
+      "candidate_word_range": [
+        226,
+        231
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        227,
+        228
+      ],
+      "candidate_word_range": [
+        232,
+        237
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        232,
+        236
+      ],
+      "candidate_word_range": [
+        241,
+        246
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        238,
+        239
+      ],
+      "candidate_word_range": [
+        248,
+        248
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        240,
+        250
+      ],
+      "candidate_word_range": [
+        249,
+        260
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        251,
+        255
+      ],
+      "candidate_word_range": [
+        261,
+        263
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        261,
+        262
+      ],
+      "candidate_word_range": [
+        269,
+        270
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        266,
+        269
+      ],
+      "candidate_word_range": [
+        274,
+        277
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        273,
+        277
+      ],
+      "candidate_word_range": [
+        281,
+        285
+      ]
+    },
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        280,
+        280
+      ],
+      "candidate_word_range": [
+        288,
+        289
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        282,
+        283
+      ],
+      "candidate_word_range": [
+        291,
+        292
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        292,
+        293
+      ],
+      "candidate_word_range": [
+        301,
+        303
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        294,
+        295
+      ],
+      "candidate_word_range": [
+        304,
+        306
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        299,
+        300
+      ],
+      "candidate_word_range": [
+        310,
+        311
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        307,
+        309
+      ],
+      "candidate_word_range": [
+        318,
+        320
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        312,
+        323
+      ],
+      "candidate_word_range": [
+        323,
+        327
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        327,
+        328
+      ],
+      "candidate_word_range": [
+        331,
+        332
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        330,
+        335
+      ],
+      "candidate_word_range": [
+        334,
+        339
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        336,
+        338
+      ],
+      "candidate_word_range": [
+        340,
+        341
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        343,
+        344
+      ],
+      "candidate_word_range": [
+        346,
+        347
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        346,
+        348
+      ],
+      "candidate_word_range": [
+        349,
+        359
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        349,
+        356
+      ],
+      "candidate_word_range": [
+        360,
+        360
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        358,
+        359
+      ],
+      "candidate_word_range": [
+        362,
+        364
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        366,
+        367
+      ],
+      "candidate_word_range": [
+        371,
+        372
+      ]
+    }
+  ],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "name": "split_80037f80",
+  "variant": "reviewed_o1",
+  "flags": [
+    "-O1",
+    "-G0"
+  ],
+  "maspsx_small_data": 0
+}

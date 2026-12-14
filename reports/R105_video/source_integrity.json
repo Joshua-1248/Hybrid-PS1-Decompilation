@@ -1,0 +1,41 @@
+{
+  "unchanged": 2281,
+  "changed": [
+    "Makefile",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "bin/hybrid_pc_clang",
+    "bin/hybrid_pc_gcc",
+    "new/gl_dma_batch.h",
+    "new/gl_primitives.c",
+    "new/gl_primitives.h",
+    "src/frontend.c",
+    "src/gpu.c",
+    "src/main.c",
+    "tests/test_r36_dma.c"
+  ],
+  "added": [
+    "CREDITS.md",
+    "RELEASE_COMPLIANCE.md",
+    "SOURCE_PROVENANCE.md",
+    "new/gl_resident_plan.h",
+    "new/raster_audit.h",
+    "reports/R105_RELEASE_NOTES.md",
+    "reports/R105_video/binary_sha256.txt",
+    "reports/R105_video/r105_clang_extra.log",
+    "reports/R105_video/r105_clang_extra_build.log",
+    "reports/R105_video/r105_clang_finalbuild.log",
+    "reports/R105_video/r105_clang_model.log",
+    "reports/R105_video/r105_clang_r36.log",
+    "reports/R105_video/r105_clang_resident.log",
+    "reports/R105_video/r105_gcc_extra.log",
+    "reports/R105_video/r105_gcc_extra_build.log",
+    "reports/R105_video/r105_gcc_finalbuild.log",
+    "reports/R105_video/r105_gcc_model.log",
+    "reports/R105_video/r105_gcc_r36.log",
+    "reports/R105_video/r105_gcc_resident.log",
+    "tests/test_r105_resident_dma.c"
+  ],
+  "removed": [],
+  "notes": "Excludes private build tree and this self-referential manifest."
+}

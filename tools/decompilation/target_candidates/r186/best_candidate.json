@@ -1,0 +1,34 @@
+{
+  "search": "quad2",
+  "trial": {
+    "id": "trial_0008",
+    "choices": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "6979fddd51614a7e32435e88c398b81f02828729ffc1cd0155049dc56fd9aefd",
+    "status": "compiled",
+    "score": [
+      false,
+      26,
+      8,
+      62
+    ],
+    "candidate_bytes": 256,
+    "expected_bytes": 264,
+    "candidate_sha256": "29a5b438d157828b0322252e11664ce6176461e19cbc551627365dbde5789130",
+    "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+    "exact_bytes_at_address": false,
+    "aligned_edit_word_count": 26,
+    "positional_word_distance": 62,
+    "seconds": 2.609
+  },
+  "status": "unmatched; not semantically validated"
+}

@@ -1,0 +1,16 @@
+R36 ZIP: 738 existing entries byte-identical; 9 changed:
+Makefile
+README.md
+THIRD_PARTY_NOTICES.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_primitives.c
+new/gl_primitives.h
+reports/binary_sha256.txt
+src/gpu.c
+build/generated: 60 files unchanged
+new/generated: 6 files unchanged
+reference: 22 files unchanged
+tools: 3 files unchanged
+New shader and bridge code original host implementation; previous notices retained verbatim below R37 addendum.
+No retail executable, assets, generated AOT, build objects or save files bundled.

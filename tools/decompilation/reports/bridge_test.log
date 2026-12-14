@@ -1,0 +1,43 @@
+PASS historical compiler SHA authenticated
+PASS wrong compiler refused
+PASS preflight evidence records attempts
++ ['/opt/pyvenv/bin/python', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/third_party/maspsx/maspsx.py', '--force-stdin', '--aspsx-version=2.86', '-G0']
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-mno-abicalls', '-fno-pic', '-c', '/tmp/tmpxictmjl2/control.processed.s', '-o', '/tmp/tmpxictmjl2/control.o']
++ ['ld.lld', '-m', 'elf32ltsmip', '--entry=auto_leaf_8006c8b8', '--no-undefined', '-T', '/tmp/tmpxictmjl2/control.ld', '/tmp/tmpxictmjl2/control.o', '-o', '/tmp/tmpxictmjl2/control.pending.elf']
+PASS real MASPSX + assembler + link, control has exact retail bytes
++ ['/opt/pyvenv/bin/python', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/third_party/maspsx/maspsx.py', '--force-stdin', '--aspsx-version=2.86', '-G0']
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-mno-abicalls', '-fno-pic', '-c', '/tmp/tmpxictmjl2/control2.processed.s', '-o', '/tmp/tmpxictmjl2/control2.o']
++ ['ld.lld', '-m', 'elf32ltsmip', '--entry=auto_leaf_8006c8b8', '--no-undefined', '-T', '/tmp/tmpxictmjl2/control2.ld', '/tmp/tmpxictmjl2/control2.o', '-o', '/tmp/tmpxictmjl2/control2.pending.elf']
+PASS independent assembly replay reproduces bytes
++ ['/opt/pyvenv/bin/python', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/third_party/maspsx/maspsx.py', '--force-stdin', '--aspsx-version=2.86', '-G0']
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-mno-abicalls', '-fno-pic', '-c', '/tmp/tmpxictmjl2/wrong.processed.s', '-o', '/tmp/tmpxictmjl2/wrong.o']
++ ['ld.lld', '-m', 'elf32ltsmip', '--entry=auto_leaf_8006c8b8', '--no-undefined', '-T', '/tmp/tmpxictmjl2/wrong.ld', '/tmp/tmpxictmjl2/wrong.o', '-o', '/tmp/tmpxictmjl2/wrong.pending.elf']
+PASS same instruction bytes at wrong address rejected
+PASS existing output refused
+PASS invalid target symbol refused
+PASS unaligned address refused
+PASS target alias override refused
++ ['/opt/pyvenv/bin/python', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/third_party/maspsx/maspsx.py', '--force-stdin', '--aspsx-version=2.86', '-G0']
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-mno-abicalls', '-fno-pic', '-c', '/tmp/tmpxictmjl2/call.processed.s', '-o', '/tmp/tmpxictmjl2/call.o']
++ ['ld.lld', '-m', 'elf32ltsmip', '--entry=test_call', '--no-undefined', '-T', '/tmp/tmpxictmjl2/call.ld', '/tmp/tmpxictmjl2/call.o', '-o', '/tmp/tmpxictmjl2/call.pending.elf']
+PASS explicit external relocation resolved to supplied retail address
++ ['/opt/pyvenv/bin/python', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/third_party/maspsx/maspsx.py', '--force-stdin', '--aspsx-version=2.86', '-G0']
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-mno-abicalls', '-fno-pic', '-c', '/tmp/tmpxictmjl2/missing.processed.s', '-o', '/tmp/tmpxictmjl2/missing.o']
++ ['ld.lld', '-m', 'elf32ltsmip', '--entry=test_call', '--no-undefined', '-T', '/tmp/tmpxictmjl2/missing.ld', '/tmp/tmpxictmjl2/missing.o', '-o', '/tmp/tmpxictmjl2/missing.pending.elf']
+PASS unresolved external relocation refused
+PASS failed link emits no final ELF
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/auto_func_800448cc.c', '-o', '/tmp/tmpxictmjl2/auto_func_800448cc.i']
+PASS freestanding preprocessing auto_func_800448cc.c
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/auto_leaf_80027db4.c', '-o', '/tmp/tmpxictmjl2/auto_leaf_80027db4.i']
+PASS freestanding preprocessing auto_leaf_80027db4.c
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/auto_leaf_80057144.c', '-o', '/tmp/tmpxictmjl2/auto_leaf_80057144.i']
+PASS freestanding preprocessing auto_leaf_80057144.c
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/auto_leaf_80059084.c', '-o', '/tmp/tmpxictmjl2/auto_leaf_80059084.i']
+PASS freestanding preprocessing auto_leaf_80059084.c
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/auto_leaf_8006c8b8.c', '-o', '/tmp/tmpxictmjl2/auto_leaf_8006c8b8.i']
+PASS freestanding preprocessing auto_leaf_8006c8b8.c
++ ['clang', '--target=mipsel-none-elf', '-march=mips1', '-mabi=32', '-ffreestanding', '-std=gnu89', '-E', '-P', '/mnt/data/Hybrid_R179_Historical_Compiler_Bridge/candidates/stream_read_u8.c', '-o', '/tmp/tmpxictmjl2/stream_read_u8.i']
+PASS freestanding preprocessing stream_read_u8.c
+PASS blocked historical compile produces no fallback ELF
+ld.lld: error: undefined symbol: extcallee
+>>> referenced by /tmp/tmpxictmjl2/missing.o:(test_call)

@@ -1,0 +1,27 @@
+{
+  "target": "gpu_emit_clipped_poly_ft4",
+  "target_address": "0x8002fd7c",
+  "candidate_address": "0x8002fd7c",
+  "address_correct": true,
+  "expected_bytes": 608,
+  "candidate_bytes": 608,
+  "expected_sha256": "a101f94d1e0efc8636bbaef54d6f7a746d585309164dd96f5918c9d7a7e27a8b",
+  "candidate_sha256": "a101f94d1e0efc8636bbaef54d6f7a746d585309164dd96f5918c9d7a7e27a8b",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "name": "gpu_emit_clipped_poly_ft4",
+  "variant": "repeat",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 0,
+  "source_sha256": "4291c9625b7b5ae81869083dae14903cc01e5282e751dbd18b9869066aa21c10",
+  "source": "reference/matching_c/gpu_emit_clipped_poly_ft4.c",
+  "status": "exact",
+  "independent_recompilation_exact": true
+}

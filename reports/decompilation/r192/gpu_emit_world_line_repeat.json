@@ -1,0 +1,26 @@
+{
+  "name": "gpu_emit_world_line",
+  "variant": "line_recheck",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 408,
+  "target": "gpu_emit_world_line",
+  "target_address": "0x8002e664",
+  "candidate_address": "0x8002e664",
+  "address_correct": true,
+  "expected_bytes": 408,
+  "candidate_bytes": 408,
+  "expected_sha256": "344cd030048933fabfc935a713fbf9231bc9ec22a1466f750af5256cf08227ee",
+  "candidate_sha256": "344cd030048933fabfc935a713fbf9231bc9ec22a1466f750af5256cf08227ee",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "d319175f5d3ca696f0f6bb9457e8368af17c9a2258a87e80e902a9ab03d2527b",
+  "maspsx_small_data": 0
+}

@@ -1,0 +1,60 @@
+==== test_r79_cracks
+56 oversized horizontal/vertical 3E cases: only authenticated projected opaque coverage restored, clipping, STP, zero and stale/untagged rejection PASS
+Mixed opaque/STP/transparent texture: only opaque region recovered on native and enhanced surfaces PASS
+==== test_r78_cracks
+24 original-shaped 3E room/model cases: two-pixel cracks closed in native, window-resolution and true color
+STP blended and transparent textures retain byte-identical coverage, including true color and enhanced resolution
+Unrelated writers, rewritten and expired DMA headers do not qualify
+4-bit and 8-bit CLUT resolved opaque/STP/zero texels PASS
+Gouraud STP interpolation and coverage unchanged with/without perspective and precision options
+GPU mask-protected seam pixels retained in both surfaces
+Tagged semi-enabled polygons also close one-pixel opaque seams
+Native room emitter micro=0 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=0 fix=1 native holes=0 enhanced holes=0
+Native room emitter micro=1 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=1 fix=1 native holes=0 enhanced holes=0
+==== test_r23
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Geometry crack fix: one-pixel seam closed, untagged/semitransparent coverage unchanged PASS
+Classic/Modern independent binding, persistent renderer options and native action mask override PASS
+native target lock suppression and hostile-only damage, dormant/protected/zero-health/final-slot enemies PASS
+full noclip: native movement tail, repeated void travel, stationary void, signed-coordinate edge, unindexed sector reentry, sector lists and camera publication PASS
+==== test_raster
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+==== test_gpu
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop
+==== test_r55_quad_options
+pass=0 color=0 960x720 38.477 FPS 25.990 ms reads=0
+pass=0 color=0 1920x1440 12.837 FPS 77.903 ms reads=0
+pass=0 color=1 960x720 34.685 FPS 28.831 ms reads=0
+pass=0 color=1 1920x1440 15.690 FPS 63.734 ms reads=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=0 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+tagged and partially tagged crack-corrected quads: unbatched exact parity PASS
+pass=0 pairs=0 checks=0 reads=0 failures=0
+pass=1 color=0 960x720 32.065 FPS 31.187 ms reads=192
+pass=1 color=0 1920x1440 11.923 FPS 83.869 ms reads=192
+pass=1 color=1 960x720 32.578 FPS 30.696 ms reads=192
+pass=1 color=1 1920x1440 11.087 FPS 90.195 ms reads=192
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+tagged and partially tagged crack-corrected quads: unbatched exact parity PASS
+pass=1 pairs=0 checks=0 reads=0 failures=0
+pass=2 color=0 960x720 33.210 FPS 30.112 ms reads=96
+pass=2 color=0 1920x1440 10.741 FPS 93.098 ms reads=96
+pass=2 color=1 960x720 34.056 FPS 29.364 ms reads=96
+pass=2 color=1 1920x1440 10.974 FPS 91.125 ms reads=96
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=1 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+tagged and partially tagged crack-corrected quads: unbatched exact parity PASS
+pass=2 pairs=460 checks=4 reads=464 failures=0
+pass=3 color=0 960x720 33.433 FPS 29.910 ms reads=96
+pass=3 color=0 1920x1440 10.691 FPS 93.540 ms reads=96
+pass=3 color=1 960x720 27.912 FPS 35.827 ms reads=96
+pass=3 color=1 1920x1440 12.621 FPS 79.231 ms reads=96
+tagged and partially tagged crack-corrected quads: unbatched exact parity PASS
+pass=3 pairs=460 checks=4 reads=464 failures=0

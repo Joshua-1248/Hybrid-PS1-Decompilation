@@ -1,0 +1,24 @@
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_003.c -o build/clang/block_003.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_004.c -o build/clang/block_004.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_005.c -o build/clang/block_005.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_006.c -o build/clang/block_006.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_007.c -o build/clang/block_007.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_008.c -o build/clang/block_008.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_009.c -o build/clang/block_009.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_010.c -o build/clang/block_010.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_011.c -o build/clang/block_011.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_012.c -o build/clang/block_012.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_013.c -o build/clang/block_013.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_014.c -o build/clang/block_014.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_015.c -o build/clang/block_015.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_016.c -o build/clang/block_016.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_017.c -o build/clang/block_017.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_018.c -o build/clang/block_018.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_019.c -o build/clang/block_019.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_020.c -o build/clang/block_020.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_021.c -o build/clang/block_021.o
+clang -Isrc -Ireference -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_022.c -o build/clang/block_022.o
+make: *** [Makefile:22: build/clang/block_019.o] Terminated
+make: *** [Makefile:22: build/clang/block_020.o] Terminated
+make: *** [Makefile:22: build/clang/block_022.o] Terminated
+make: *** [Makefile:22: build/clang/block_021.o] Terminated

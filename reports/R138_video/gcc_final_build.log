@@ -1,0 +1,209 @@
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O1 -w -c build/generated/block_011.c -o build/gcc/block_011.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/runtime.c -o build/gcc/runtime.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/native.c -o build/gcc/native.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -pthread -c src/gpu.c -o build/gcc/gpu.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/gte.c -o build/gcc/gte.o
+In file included from src/native.c:3:
+new/native_geometry_blocks.c: In function 'model_setup':
+new/native_geometry_blocks.c:347:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  347 |   if(!guest(m,24,4))return 0;uint32_t frame=(uint32_t)(int32_t)(int16_t)r[15],view=(uint32_t)(int32_t)(int16_t)r[22];
+      |   ^~
+new/native_geometry_blocks.c:347:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  347 |   if(!guest(m,24,4))return 0;uint32_t frame=(uint32_t)(int32_t)(int16_t)r[15],view=(uint32_t)(int32_t)(int16_t)r[22];
+      |                              ^~~~~~~~
+new/native_geometry_blocks.c:361:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  361 |   if(k==15)r[23]=7;h->at=k==14?0x8002a62c:0x8002a644;wr(h,sp+24,r[23],4);if(k==14){r[23]=0xe74;h->at=0x8002a634;gte_write(h,8,0,r[23]);}r[4]=255;next=0x8002a64c;break;
+      |   ^~
+new/native_geometry_blocks.c:361:20: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  361 |   if(k==15)r[23]=7;h->at=k==14?0x8002a62c:0x8002a644;wr(h,sp+24,r[23],4);if(k==14){r[23]=0xe74;h->at=0x8002a634;gte_write(h,8,0,r[23]);}r[4]=255;next=0x8002a64c;break;
+      |                    ^
+new/native_geometry_blocks.c:363:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  363 |   if(!guest(r[19],1,1)||!guest(m,20,4))return 0;p=rd(h,m+16,4);if(!guest(p,4,4))return 0;
+      |   ^~
+new/native_geometry_blocks.c:363:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  363 |   if(!guest(r[19],1,1)||!guest(m,20,4))return 0;p=rd(h,m+16,4);if(!guest(p,4,4))return 0;
+      |                                                 ^
+new/native_geometry_blocks.c:367:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  367 |   if(!guest(sp,68,4))return 0;r[30]=rd(h,sp+64,4);for(unsigned i=16;i<=23;i++)r[i]=rd(h,sp+32+4*(i-16),4);r[29]=sp+72;next=r[31];break;
+      |   ^~
+new/native_geometry_blocks.c:367:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  367 |   if(!guest(sp,68,4))return 0;r[30]=rd(h,sp+64,4);for(unsigned i=16;i<=23;i++)r[i]=rd(h,sp+32+4*(i-16),4);r[29]=sp+72;next=r[31];break;
+      |                               ^
+In file included from src/runtime.c:14:
+new/vertical_attacks.h: In function 'pc_attack_full_delta':
+new/vertical_attacks.h:22:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |  ^~
+new/vertical_attacks.h:22:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |                           ^~
+In file included from src/runtime.c:16:
+new/player_modifiers.h: In function 'pc_modern_map':
+new/player_modifiers.h:33:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |   ^~
+new/player_modifiers.h:33:22: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |                      ^~
+In file included from src/gpu.c:319:
+new/raster_span.h: In function 'raster_span':
+new/raster_span.h:15:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   15 |  if(a>b)return 0;*first=a;*last=b;return 1;
+      |  ^~
+new/raster_span.h:15:18: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   15 |  if(a>b)return 0;*first=a;*last=b;return 1;
+      |                  ^
+src/gpu.c: In function 'nr_try':
+src/gpu.c:381:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  381 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |  ^~
+src/gpu.c:381:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  381 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |                                ^~
+src/gpu.c: In function 'nr_try_blit':
+src/gpu.c:397:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  397 |  if(minx<clip_x0(h))minx=clip_x0(h);if(miny<clip_y0(h))miny=clip_y0(h);if(maxx>clip_x1(h))maxx=clip_x1(h);if(maxy>clip_y1(h))maxy=clip_y1(h);if(minx>maxx||miny>maxy)return 1;
+      |  ^~
+src/gpu.c:397:37: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  397 |  if(minx<clip_x0(h))minx=clip_x0(h);if(miny<clip_y0(h))miny=clip_y0(h);if(maxx>clip_x1(h))maxx=clip_x1(h);if(maxy>clip_y1(h))maxy=clip_y1(h);if(minx>maxx||miny>maxy)return 1;
+      |                                     ^~
+src/gpu.c:400:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  400 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |  ^~
+src/gpu.c:400:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  400 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |                                ^~
+src/gpu.c: In function 'nr_try_copy':
+src/gpu.c:440:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  440 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |  ^~
+src/gpu.c:440:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  440 |  if(nr.n>=nr.limit)nr_flush(h);if(!nr.enabled)return 0;
+      |                                ^~
+src/gpu.c: In function 'nr_high_flush':
+src/gpu.c:657:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  657 |  if(!pair_high.pending||nr.replay)return 1;pair_high.pending=0;
+      |  ^~
+src/gpu.c:657:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  657 |  if(!pair_high.pending||nr.replay)return 1;pair_high.pending=0;
+      |                                            ^~~~~~~~~
+src/gpu.c: In function 'high_triangle':
+src/gpu.c:673:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  673 |  if(glh_result==2)glh_verify(&glh,high.px,high.rgb,high.w);return 0;
+      |  ^~
+src/gpu.c:673:60: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  673 |  if(glh_result==2)glh_verify(&glh,high.px,high.rgb,high.w);return 0;
+      |                                                            ^~~~~~
+src/gpu.c: In function 'triangle':
+src/gpu.c:773:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  773 |  if(nr.n&&nr_source(m,nr.x0,nr.y0,nr.x1,nr.y1))nr_flush(h);nr.high_ok=0;
+      |  ^~
+src/gpu.c:773:60: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  773 |  if(nr.n&&nr_source(m,nr.x0,nr.y0,nr.x1,nr.y1))nr_flush(h);nr.high_ok=0;
+      |                                                            ^~
+src/gpu.c: In function 'gpu_write_port':
+src/gpu.c:1388:13: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1388 |             if(nr.n&&nr.owner!=h)nr_flush(nr.owner);if((v&0x01000000u)&&(!enable||!persist))nr_flush(h);
+      |             ^~
+src/gpu.c:1388:53: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1388 |             if(nr.n&&nr.owner!=h)nr_flush(nr.owner);if((v&0x01000000u)&&(!enable||!persist))nr_flush(h);
+      |                                                     ^~
+src/gpu.c:1393:13: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1393 |             if(((v&0x01000000u)&&!nr.persist)||h->stopped)nr_flush(h);nr.enabled=0;
+      |             ^~
+src/gpu.c:1393:71: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1393 |             if(((v&0x01000000u)&&!nr.persist)||h->stopped)nr_flush(h);nr.enabled=0;
+      |                                                                       ^~
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -w -c new/generated/micro_0.c -o build/gcc/micro_0.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -w -c new/generated/micro_1.c -o build/gcc/micro_1.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -w -c new/generated/micro_2.c -o build/gcc/micro_2.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -w -c new/generated/micro_3.c -o build/gcc/micro_3.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O3 -w -c new/generated/micro_dispatch.c -o build/gcc/micro_dispatch.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/cdrom.c -o build/gcc/cdrom.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/frontend.c -o build/gcc/frontend.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/controls.c -o build/gcc/controls.o
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -c src/pc_menu.c -o build/gcc/pc_menu.o
+gcc build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/music.o build/gcc/runtime.o build/gcc/native.o build/gcc/main.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/hybrid_pc
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r138_full_view.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r138_full_view
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r138_model_clip.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r138_model_clip
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r137_room_visibility.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r137_room_visibility
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r135_full_look.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r135_full_look
+In file included from tests/test_r138_full_view.c:3:
+new/vertical_attacks.h: In function 'pc_attack_full_delta':
+new/vertical_attacks.h:22:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |  ^~
+new/vertical_attacks.h:22:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |                           ^~
+In file included from tests/test_r87_model_near.c:4,
+                 from tests/test_r138_model_clip.c:4:
+tests/test_r78_cracks.c: In function 'retail_quad':
+tests/test_r78_cracks.c:28:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |  ^~
+In file included from tests/test_r78_cracks.c:5:
+tests/test_r78_cracks.c:28:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |                                                              ^~~~~~
+tests/test_r87_model_near.c: At top level:
+tests/test_r87_model_near.c:21:13: warning: 'project_near' defined but not used [-Wunused-function]
+   21 | static void project_near(int micro,int pattern){
+      |             ^~~~~~~~~~~~
+In file included from tests/test_r137_room_visibility.c:4:
+tests/test_r136_full_room.c:29:13: warning: 'room_scene' defined but not used [-Wunused-function]
+   29 | static void room_scene(int sign,int shape,int usec){
+      |             ^~~~~~~~~~
+In file included from tests/test_r136_full_room.c:4:
+tests/test_r106_corrected_batch.c:32:17: warning: 'options' defined but not used [-Wunused-function]
+   32 | static unsigned options(int style,int color){return (color?PC_TRUE_COLOR:0)|(style==0?PC_NO_WARP:style==1?PC_NO_AFFINE:PC_NO_WARP|PC_NO_AFFINE);}
+      |                 ^~~~~~~
+tests/test_r106_corrected_batch.c:31:13: warning: 'overlay_resolve' defined but not used [-Wunused-function]
+   31 | static void*overlay_resolve(const char*n){void*p=count_resolve(n);if(!strcmp(n,"glGetBufferSubData")){void(*f)(unsigned,ptrdiff_t,ptrdiff_t,void*)=overlay_fault_read;memcpy(&p,&f,sizeof p);}return p;}
+      |             ^~~~~~~~~~~~~~~
+tests/test_r106_corrected_batch.c:7:13: warning: 'tagged_run' defined but not used [-Wunused-function]
+    7 | static void tagged_run(int count,int style,int variation,int split){
+      |             ^~~~~~~~~~
+In file included from tests/test_r106_corrected_batch.c:3:
+tests/test_r56_dma_pair.c:33:13: warning: 'automatic_policy' defined but not used [-Wunused-function]
+   33 | static void automatic_policy(int enabled){for(unsigned i=0;i<5;i++){if(enabled)assert(!unsetenv(policy_env[i]));else assert(!setenv(policy_env[i],"0",1));}}
+      |             ^~~~~~~~~~~~~~~~
+tests/test_r56_dma_pair.c:31:56: warning: 'bench_vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                                        ^~~~~~~~
+tests/test_r56_dma_pair.c:31:42: warning: 'bench_hash' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                          ^~~~~~~~~~
+tests/test_r56_dma_pair.c:31:30: warning: 'vr' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                              ^~
+tests/test_r56_dma_pair.c:31:17: warning: 'ref' defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                 ^~~
+tests/test_r56_dma_pair.c:18:13: warning: 'scene' defined but not used [-Wunused-function]
+   18 | static void scene(int f,int kind){
+      |             ^~~~~
+In file included from tests/test_r56_dma_pair.c:3:
+tests/test_r52_quad_schedule.c:33:13: warning: 'benchmark' defined but not used [-Wunused-function]
+   33 | static void benchmark(int pass,int color){double fps[3];uint64_t total_reads=0,b0=0,b1=0,d0,s0,d1,s1;glh_pair_stats(&b0,NULL,NULL);glh_pair_schedule_stats(&d0,&s0);
+      |             ^~~~~~~~~
+tests/test_r52_quad_schedule.c:19:13: warning: 'cases' defined but not used [-Wunused-function]
+   19 | static void cases(int pass,int color,int wide){
+      |             ^~~~~
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r95_billboard.c decomp_drafts/ecd_billboard_8002bae4.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r95_billboard
+tests/test_r95_billboard.c: In function 'main':
+tests/test_r95_billboard.c:26:3: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   26 |   for(unsigned i=16;i<=23;i++)a->r[i]=rng();a->r[30]=rng();uint32_t offset=(uint32_t)(int32_t)(int16_t)((k&64)?-17:24);a->r[4]=idx;a->r[5]=offset;a->r[6]=e;a->r[7]=mode;a->r[29]=sp;a->r[31]=RETURN_PC;a->pc=0x8002bae4;a->limit=100000;
+      |   ^~~
+tests/test_r95_billboard.c:26:45: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   26 |   for(unsigned i=16;i<=23;i++)a->r[i]=rng();a->r[30]=rng();uint32_t offset=(uint32_t)(int32_t)(int16_t)((k&64)?-17:24);a->r[4]=idx;a->r[5]=offset;a->r[6]=e;a->r[7]=mode;a->r[29]=sp;a->r[31]=RETURN_PC;a->pc=0x8002bae4;a->limit=100000;
+      |                                             ^
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r58_vertical_ray.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r58_vertical_ray
+In file included from tests/test_r58_vertical_ray.c:4:
+new/vertical_attacks.h: In function 'pc_attack_full_delta':
+new/vertical_attacks.h:22:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |  ^~
+new/vertical_attacks.h:22:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   22 |  if(pitch>1024)pitch=1024;if(pitch< -1024)pitch=-1024;
+      |                           ^~

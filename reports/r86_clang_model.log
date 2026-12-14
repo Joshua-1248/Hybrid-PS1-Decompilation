@@ -1,0 +1,11 @@
+original model projection + F4 writer micro=0 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=0 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=0 fix=1 saturated=0 tags=4 pixels=14935/59738
+original model projection + F4 writer micro=0 fix=1 saturated=1 tags=4 pixels=26240/104960
+original model projection + F4 writer micro=1 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=1 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=1 fix=1 saturated=0 tags=4 pixels=14935/59738
+original model projection + F4 writer micro=1 fix=1 saturated=1 tags=4 pixels=26240/104960
+32 original F3/F4/G3/G4/FT3/FT4/GT3/GT4 face emissions preserve packet coordinates and correct tags
+252 exact-site model copy checks: raw-word identity, freshness, option, source/destination, IRQ and unrelated writer rejection PASS
+new model clears stale tail tags PASS

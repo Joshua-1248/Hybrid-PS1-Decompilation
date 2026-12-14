@@ -1,0 +1,35 @@
+Unchanged: 1663
+Modified: 10
+Added (including this audit): 19
+Removed: 0
+Modified paths:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/audio_queue.h
+src/audio.c
+src/audio.h
+src/frontend.c
+src/main.c
+tests/test_r61_audio.c
+Added paths:
+reports/R67_BINARY_SHA256.txt
+reports/R67_RELEASE_NOTES.md
+reports/R67_clang-direct-timeline.log
+reports/R67_clang-final-link.log
+reports/R67_clang-final-sdl.log
+reports/R67_clang-final-unit.log
+reports/R67_clang-fmv.log
+reports/R67_clang-full-timeline.log
+reports/R67_gcc-direct-timeline.log
+reports/R67_gcc-final-link.log
+reports/R67_gcc-final-unit.log
+reports/R67_gcc-fmv.log
+reports/R67_gcc-full-timeline.log
+reports/R67_gcc-sdl.log
+reports/R67_tests.log
+tests/make_r67_marker_tracks.py
+tests/test_r67_cdda_timing.c
+tests/test_r67_retail_timeline.c
+reports/R67_SOURCE_INTEGRITY.txt

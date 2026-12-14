@@ -1,0 +1,26 @@
+{
+  "name": "room_render_gte_setup",
+  "variant": "room_recheck",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 292,
+  "target": "room_render_gte_setup",
+  "target_address": "0x8002f7f4",
+  "candidate_address": "0x8002f7f4",
+  "address_correct": true,
+  "expected_bytes": 292,
+  "candidate_bytes": 292,
+  "expected_sha256": "4cea240a0532ece0a42c8f2b8f1d14088fba783ab561b4979f2bfff2c7443882",
+  "candidate_sha256": "4cea240a0532ece0a42c8f2b8f1d14088fba783ab561b4979f2bfff2c7443882",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "c23d89b2c67c04dacab4d7247141426679f7a43a8f1898e410a0be4ae4ca7df8",
+  "maspsx_small_data": 0
+}

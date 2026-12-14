@@ -1,0 +1,22 @@
+auto_leaf_8006e220 = 0x8006e220;
+clearotagr = 0x800701d8;
+data_800f8dc0 = 0x800f8dc0;
+data_800f8e1c = 0x800f8e1c;
+data_800f8e38 = 0x800f8e38;
+data_800f8e3e = 0x800f8e3e;
+data_800f8e40 = 0x800f8e40;
+data_800f8e42 = 0x800f8e42;
+data_800f8ec0 = 0x800f8ec0;
+data_800f8f1c = 0x800f8f1c;
+data_800f8f40 = 0x800f8f40;
+data_800f8f42 = 0x800f8f42;
+drawotag = 0x800702d0;
+drawsync = 0x8006fcd0;
+putdispenv = 0x8007059c;
+putdrawenv = 0x80070344;
+resetgraph = 0x8006f810;
+setdefdispenv = 0x8006f0e0;
+setdefdrawenv = 0x8006f028;
+setdispmask = 0x8006fc34;
+vsync = 0x8006d51c;
+SECTIONS { .text 0x80027fd0 : SUBALIGN(4) { *(.text.xbuild_80027fd0) *(.text .text.*) } }

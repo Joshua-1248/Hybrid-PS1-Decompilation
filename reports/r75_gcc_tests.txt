@@ -1,0 +1,36 @@
+=== gcc test_r75_fog ===
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS
+=== gcc test_r74_distance ===
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+=== gcc test_gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+=== gcc test_menu_layout ===
+534 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+=== R72 ===
+16 native damage-sound scheduling cases, 16 XA death request cases, 16 complete native damage calls; 8 native Triangle sequences with release and repeat; unrelated effects, both menu toggles, actual damage immunity after Triangle and Quickload persistence PASS
+=== R73 ===
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h66/Hybrid_PC_R65/bin/game (493 files, 29 directories, 52191 data sectors, 0 audio tracks)
+20 independent menu categories, master override, enhancement and persistence PASS
+240 native XA entries and 16 independent pain masks; unrelated callers preserved PASS
+Bank 0: 2240 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 1: 4496 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 2: 2832 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 3: 3072 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Enhancement Off preserves native program selection PASS
+=== executable ===
+Hybrid PC R75
+Usage: build/gcc/hybrid_pc                      play in a window when a display is available, otherwise boot headless
+       build/gcc/hybrid_pc play [scale] [aot]   windowed real-time play (SDL2), scale 1-8 (default 3)
+       build/gcc/hybrid_pc boot [budget] [aot] [--frame FILE.ppm] [--vram FILE.ppm]   headless boot for a step budget
+       build/gcc/hybrid_pc call ADDRESS A0 A1 A2 A3 [aot]
+       build/gcc/hybrid_pc P69.EXE play|boot|call ...
+       build/gcc/hybrid_pc music-check
+Default executable: bin/game/STARTUP/P69.EXE (or game/STARTUP/P69.EXE); Red Book audio: music/ (or bin/music/).
+Keys: arrows=D-pad Z=Cross X=Circle A=Square S=Triangle Q=L1 W=R1 1=L2 2=R2 Enter=Start Backspace=Select Tab=fast Esc=quit

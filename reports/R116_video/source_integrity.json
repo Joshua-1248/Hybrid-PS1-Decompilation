@@ -1,0 +1,40 @@
+{
+  "unchanged": 2647,
+  "changed": [
+    "Makefile",
+    "README.md",
+    "SOURCE_PROVENANCE.md",
+    "bin/hybrid_pc_clang",
+    "bin/hybrid_pc_gcc",
+    "src/frontend.c",
+    "src/main.c",
+    "src/native.c",
+    "tests/test_r108_retail_surface.c"
+  ],
+  "added": [
+    "new/native_geometry_blocks.c",
+    "new/native_geometry_blocks.h",
+    "reports/R116_RELEASE_NOTES.md",
+    "reports/R116_video/binary_sha256.txt",
+    "reports/R116_video/build_replay_summary.log",
+    "reports/R116_video/clang_0_off.log",
+    "reports/R116_video/clang_0_on.log",
+    "reports/R116_video/clang_1_off.log",
+    "reports/R116_video/clang_1_on.log",
+    "reports/R116_video/clang_blocks.log",
+    "reports/R116_video/clang_full_model.log",
+    "reports/R116_video/clang_micro_blocks.log",
+    "reports/R116_video/clang_paired_on.log",
+    "reports/R116_video/gcc_0_off.log",
+    "reports/R116_video/gcc_0_on.log",
+    "reports/R116_video/gcc_1_off.log",
+    "reports/R116_video/gcc_1_on.log",
+    "reports/R116_video/gcc_blocks.log",
+    "reports/R116_video/gcc_full_model.log",
+    "reports/R116_video/gcc_micro_blocks.log",
+    "reports/R116_video/gcc_paired_on.log",
+    "tests/test_r116_full_model.c",
+    "tests/test_r116_native_geometry.c"
+  ],
+  "removed": []
+}

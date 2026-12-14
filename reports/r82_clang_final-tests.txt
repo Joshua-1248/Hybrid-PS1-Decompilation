@@ -1,0 +1,59 @@
+=== r82_cracks ===
+retail saturated quad micro=0 fix=0 tex=0 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=0 tex=1 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=0 tex=2 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=0 fix=1 tex=0 drawn=26240/104960 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=0 fix=1 tex=1 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=0 fix=1 tex=2 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=0 tex=0 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=0 tex=1 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=0 tex=2 drawn=0/0 tags: 0/0/0.0000 0/0/0.0000 0/0/0.0000 0/0/0.0000
+retail saturated quad micro=1 fix=1 tex=0 drawn=26240/104960 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=1 tex=1 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+retail saturated quad micro=1 fix=1 tex=2 drawn=0/0 tags: -1200/20/-2.0000 1200/20/-2.0000 -1200/100/-2.0000 1200/100/-2.0000
+=== r82_decomp ===
+JP screen-clipped FT4: 475 accepted, 549 rejected, 1024 RAM/GTE/tag comparisons PASS
+=== r78_cracks ===
+24 original-shaped 3E room/model cases: two-pixel cracks closed in native, window-resolution and true color
+STP blended and transparent textures retain byte-identical coverage, including true color and enhanced resolution
+Unrelated writers, rewritten and expired DMA headers do not qualify
+4-bit and 8-bit CLUT resolved opaque/STP/zero texels PASS
+Gouraud STP interpolation and coverage unchanged with/without perspective and precision options
+GPU mask-protected seam pixels retained in both surfaces
+Tagged semi-enabled polygons also close one-pixel opaque seams
+Native room emitter micro=0 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=0 fix=1 native holes=0 enhanced holes=0
+Native room emitter micro=1 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=1 fix=1 native holes=0 enhanced holes=0
+=== r79_cracks ===
+56 oversized horizontal/vertical 3E cases: authenticated projected or canonical integer opaque coverage restored, clipping, STP, zero and stale/unrelated rejection PASS
+Mixed opaque/STP/transparent texture: only opaque region recovered on native and enhanced surfaces PASS
+Retail 0x80032610 oversized room quad: micro=0 fix=0 native nonblack=0 high nonblack=0
+Retail 0x80032610 oversized room quad: micro=0 fix=1 native nonblack=26240 high nonblack=104960
+Retail 0x80032610 oversized room quad: micro=1 fix=0 native nonblack=0 high nonblack=0
+Retail 0x80032610 oversized room quad: micro=1 fix=1 native nonblack=26240 high nonblack=104960
+=== r80_cracks ===
+288 canonical/partial, saturated, noncanonical, stale, unrelated and transparent oversized cases PASS
+JP original room emitter, SXY tags erased, micro=0 fix=0: native=0 high=0
+JP original room emitter, SXY tags erased, micro=0 fix=1: native=26240 high=104960
+JP original room emitter, SXY tags erased, micro=1 fix=0: native=0 high=0
+JP original room emitter, SXY tags erased, micro=1 fix=1: native=26240 high=104960
+=== r81_cracks ===
+384 flat/Gouraud oversized polygon cases PASS (horizontal/vertical, native/high, true color, fix-off, blended and unsafe provenance rejection)
+JP 0x8003207c black room emitter, tags erased micro=0 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=0 fix=1 native=26240 high=104960
+JP 0x8003207c black room emitter, tags erased micro=1 fix=0 native=0 high=0
+JP 0x8003207c black room emitter, tags erased micro=1 fix=1 native=26240 high=104960
+=== gpu ===
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop
+=== gte ===
+GTE checks passed: register width/sign rules, FLAG, FIFOs, color conversion, leading sign bits, 4096 NCLIP arithmetic cases, real AOT InitGeom, scratchpad aliases and bounds
+=== r74_distance ===
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+=== r75_fog ===
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS

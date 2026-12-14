@@ -1,0 +1,5 @@
+Skip Intro: default, navigation, toggling, binding reset, persistence, legacy and invalid config PASS
+R20: analog defaults, axis inversion, capture/clear, independent POV bindings, diagonal hats, persistence and malformed input PASS
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+554 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+32 title masks, menu navigation and settings persistence PASS

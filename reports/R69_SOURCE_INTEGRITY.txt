@@ -1,0 +1,30 @@
+Unchanged 1704
+Changed 6
+Added 16 (including this inventory)
+Removed 0
+
+Changed:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+src/audio.c
+src/main.c
+
+Added:
+reports/R69_BINARY_SHA256.txt
+reports/R69_RELEASE_NOTES.md
+reports/R69_clang-build.log
+reports/R69_clang-fmv.log
+reports/R69_clang-help.log
+reports/R69_clang-regress.log
+reports/R69_clang-retail.log
+reports/R69_clang-unit.log
+reports/R69_gcc-build.log
+reports/R69_gcc-fmv.log
+reports/R69_gcc-help.log
+reports/R69_gcc-regress.log
+reports/R69_gcc-retail.log
+reports/R69_gcc-unit.log
+tests/test_r69_spu.c
+reports/R69_SOURCE_INTEGRITY.txt

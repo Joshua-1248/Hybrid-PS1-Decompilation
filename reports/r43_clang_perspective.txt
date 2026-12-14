@@ -1,0 +1,91 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=354 checks=360 failures=0 readback_bytes=752177040
+OpenGL enhanced blend/mask audit: committed=320 oracle_checks=328 destination_upload_bytes=540958808
+OpenGL enhanced exact upload cache: destination_saved=62952448 plan_saved=705168 destination_hits=0 plan_hits=118
+OpenGL perspective audit: committed=354 oracle_checks=366 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=354 oracle_checks=6 readback_bytes_saved=249950988
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=0 checks=0 failures=0 readback_bytes=1474560
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=1
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=0 checks=0 failures=0 readback_bytes=3317760
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=1
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=0 checks=0 failures=1 readback_bytes=848592
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=1 checks=1 failures=0 readback_bytes=861824
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=5148 destination_hits=0 plan_hits=1
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=1 oracle_checks=1 readback_bytes_saved=228032
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=0 checks=1 failures=0 readback_bytes=848592
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=0 checks=3 failures=0 readback_bytes=7745664
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=2 destination_upload_bytes=2986308
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=5 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=2 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=814 checks=12 failures=0 readback_bytes=587011776
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=4099536 destination_hits=0 plan_hits=686
+OpenGL perspective audit: committed=814 oracle_checks=14 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL compact enhanced audit: committed=814 oracle_checks=2 readback_bytes_saved=575099316
+CPU 240 tagged perspective GP0 sequences PASS
+GL 240 tagged perspective GP0 sequences PASS
+perspective commits=354 checks=366 ambiguous=0 failures=0
+color=0 explicit UV tie: exact CPU fallback PASS
+color=1 explicit UV tie: exact CPU fallback PASS
+perspective malformed result preserves CPU frame and VRAM PASS
+perspective override preserves affine OpenGL PASS
+partial vertex tags retain affine output PASS
+extreme bounded reciprocal-depth full display/VRAM parity PASS
+perspective quicksave/restore and next tagged DMA replay PASS
+perspective CPU color=0 rep=0 FPS=76.646 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 rep=1 FPS=77.529 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 rep=2 FPS=83.676 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective CPU color=0 median 77.529 FPS 12.898 ms
+perspective CPU color=1 rep=0 FPS=65.712 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 rep=1 FPS=65.932 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 rep=2 FPS=68.649 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective CPU color=1 median 65.932 FPS 15.167 ms
+perspective GL color=0 rep=0 FPS=49.958 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 rep=1 FPS=53.985 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 rep=2 FPS=54.613 hash=ec919ecf7dab9449 native=082744009f2bcd1d
+perspective GL color=0 median 53.985 FPS 18.524 ms
+perspective GL color=1 rep=0 FPS=43.651 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 rep=1 FPS=44.707 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 rep=2 FPS=41.405 hash=a82280cbdc1666ba native=082744009f2bcd1d
+perspective GL color=1 median 43.651 FPS 22.909 ms
+perspective benchmark commits=814 checks=14 ambiguous=0 failures=0

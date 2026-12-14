@@ -1,0 +1,14 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+CPU quad parity: 560 full-VRAM comparisons
+CPU synthetic rep=0 frames=30 seconds=0.065644 fps=457.007 ms=2.188 hash=b693dd67a77fd826
+CPU synthetic rep=1 frames=30 seconds=0.083907 fps=357.539 ms=2.797 hash=b693dd67a77fd826
+CPU synthetic rep=2 frames=30 seconds=0.067410 fps=445.040 ms=2.247 hash=b693dd67a77fd826
+CPU median 445.040 FPS 2.247 ms/frame
+GL quad parity: 560 full-VRAM comparisons
+parity gpu=870 checks=110 failures=0
+GL synthetic rep=0 frames=30 seconds=0.151950 fps=197.433 ms=5.065 hash=b693dd67a77fd826
+GL synthetic rep=1 frames=30 seconds=0.130268 fps=230.294 ms=4.342 hash=b693dd67a77fd826
+GL synthetic rep=2 frames=30 seconds=0.166017 fps=180.704 ms=5.534 hash=b693dd67a77fd826
+GL median 197.433 FPS 5.065 ms/frame
+benchmark gpu=2724 checks=12 upload=113115136 readback bytes=71803584

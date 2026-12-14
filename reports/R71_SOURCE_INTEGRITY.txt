@@ -1,0 +1,36 @@
+R70 -> R71 SHA256 comparison
+Unchanged: 1736
+Modified: 9
+Added: 19 (including this report)
+Removed: 0
+Modified files:
+Makefile
+README.md
+THIRD_PARTY_NOTICES.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/qs_audio.h
+src/audio.c
+src/main.c
+tests/test_r69_spu.c
+Added files:
+new/spu_gaussian.h
+reports/R71_RELEASE_NOTES.md
+reports/r71_clang_build.txt
+reports/r71_clang_cd.txt
+reports/r71_clang_fmv.txt
+reports/r71_clang_help.txt
+reports/r71_clang_legacy.txt
+reports/r71_clang_retail.txt
+reports/r71_clang_tests.txt
+reports/r71_gcc_build.txt
+reports/r71_gcc_cd.txt
+reports/r71_gcc_fmv.txt
+reports/r71_gcc_help.txt
+reports/r71_gcc_legacy.txt
+reports/r71_gcc_retail.txt
+reports/r71_gcc_tests.txt
+tests/test_r71_gaussian.c
+tests/test_r71_legacy_save.c
+reports/R71_SOURCE_INTEGRITY.txt
+Original reference and AOT generators byte-identical.

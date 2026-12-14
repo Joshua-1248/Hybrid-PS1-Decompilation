@@ -1,0 +1,55 @@
+{
+  "tests": [
+    "return delay slot executed",
+    "unknown register rejected",
+    "load rejected",
+    "store rejected",
+    "callee-saved write rejected",
+    "signed trapping add rejected",
+    "branch rejected",
+    "undefined return rejected",
+    "v1 output rejected",
+    "zero register immutable",
+    "compiled arithmetic and edge cases",
+    "argument offset propagation",
+    "load delay preserves old origin for one instruction",
+    "branch delay slot retained and join provenance cleared",
+    "global high/low signed address",
+    "all unmatched ranges visited",
+    "retail memory evidence count",
+    "constant control reproduces retail",
+    "retail unique aligned caller count",
+    "retail paired call count",
+    "all paired call targets independently decoded",
+    "multi-caller unmatched leads count",
+    "all source caller votes agree with independent anchor when classified",
+    "EU authentication rejection",
+    "conflicting address votes never silently resolved"
+  ],
+  "passed": 25,
+  "compiled_C_cases": 7168,
+  "host_compilers": [
+    "gcc",
+    "clang"
+  ],
+  "retail_compiler_controls": [
+    {
+      "name": "auto_leaf_8004cdb8",
+      "profiles": 8,
+      "status_counts": {
+        "different": 2,
+        "exact": 6
+      },
+      "repeated_exact": 6
+    },
+    {
+      "name": "getclut",
+      "profiles": 8,
+      "status_counts": {
+        "different": 8
+      },
+      "repeated_exact": 0
+    }
+  ],
+  "scope": "Tools-only; no matching C promotions."
+}

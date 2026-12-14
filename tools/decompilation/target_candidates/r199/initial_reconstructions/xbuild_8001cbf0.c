@@ -1,0 +1,33 @@
+#include "common.h"
+extern int auto_func_80081c98(),auto_func_80081cb8(),auto_func_80081d08(),auto_func_800820d0(),auto_func_80082134(),libapi_printf(),xbuild_8001be24(),xbuild_8001beb8();
+/* CD sector read with 12 bytes of saved prefix and hardware status retries. */
+int xbuild_8001cbf0(u8 *loc,u8 *dst,int size){
+    int remaining=(size+2047)/2048,tail=size-(remaining*2048-2051),tries,status,n;u32 prefix[3],start;
+    prefix[0]=W(dst-12);prefix[1]=W(dst-8);prefix[2]=W(dst-4);
+    if(remaining<=0)return 0;
+    tries=16;
+retry_count:
+    --tries;
+retry:
+    if(!auto_func_80081d08(6,loc,0x8009fa34)){
+        if(tries<=0)return -2;if(B(0x8009fa34)&16)return -5;
+        libapi_printf(0x80010fec,B(0x8009fa34));start=W(0x800ed114);
+        while(W(0x800ed114)-start<61U){if(auto_func_80081c98(1,0x8009fa34))break;}
+        goto retry_wait;
+    }
+    do{status=auto_func_80081c98(1,0x8009fa34);}while(!status);
+    if(status==5){if(tries<=0)return -2;goto retry_wait;}
+next_sector:
+    do{status=auto_func_80081cb8(1,0x8009fa34);if(B(0x8009fa34)&16)return -5;}while(!status);
+    if(status==5)goto retry_error;
+    n=(remaining==1)?tail:2048;
+    if(!auto_func_800820d0(dst-12,(n+12)>>2)||auto_func_80082134(0))goto retry_error;
+    if((dst[-10]!=loc[2]||dst[-11]!=loc[1]||dst[-12]!=loc[0])&&tries>0)goto retry_count;
+    W(dst-12)=prefix[0];W(dst-8)=prefix[1];W(dst-4)=prefix[2];--remaining;
+    if(remaining>0){dst+=2048;prefix[0]=W(dst-12);prefix[1]=W(dst-8);prefix[2]=W(dst-4);xbuild_8001be24(loc);goto next_sector;}
+    return 0;
+retry_error:
+    --tries;if(tries<=0)return -2;goto retry;
+retry_wait:
+    xbuild_8001beb8(160);--tries;goto retry;
+}

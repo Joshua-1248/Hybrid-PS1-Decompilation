@@ -1,0 +1,43 @@
+R88 compared to the supplied R87 archive
+
+Unchanged: 1993
+Modified: 13
+Added (excluding this report): 20
+Removed: 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/geometry_cracks.h
+new/geometry_model_tags.h
+new/geometry_near_clip.h
+new/geometry_provenance.h
+new/micro_ops.h
+src/gte.c
+src/main.c
+src/runtime.c
+
+Added:
+new/vertex_cache.h
+reports/R88_RELEASE_NOTES.md
+reports/r88_campaign_checkpoint.log
+reports/r88_clang_build.log
+reports/r88_clang_depth.log
+reports/r88_clang_r87-cull.log
+reports/r88_clang_replay-cold-tags.log
+reports/r88_clang_replay.log
+reports/r88_clang_test.log
+reports/r88_gcc_build.log
+reports/r88_gcc_depth.log
+reports/r88_gcc_r87-cull.log
+reports/r88_gcc_replay-cold-tags.log
+reports/r88_gcc_replay.log
+reports/r88_gcc_test.log
+reports/r88_r87_cache_baseline.log
+reports/r88_r87_depth_baseline.log
+tests/test_r88_campaign_replay.c
+tests/test_r88_gte_depth.c
+tests/test_r88_vertex_cache.c

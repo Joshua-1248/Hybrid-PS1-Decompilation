@@ -1,0 +1,43 @@
+{
+  "revision": "R196",
+  "previous_inventory": {
+    "c_ranges": 1145,
+    "asm_ranges": 237,
+    "c_bytes": 234332,
+    "asm_bytes": 224456,
+    "code_bytes": 458788,
+    "percent": 51.07631411458016
+  },
+  "inventory": {
+    "c_ranges": 1146,
+    "asm_ranges": 236,
+    "c_bytes": 234740,
+    "asm_bytes": 224048,
+    "code_bytes": 458788,
+    "percent": 51.165244077874746
+  },
+  "new_functions": [
+    [
+      "xbuild_8005fb0c",
+      408
+    ]
+  ],
+  "completed_search_trials": 25,
+  "status_counts": {
+    "nonmatching": 21,
+    "exact": 4
+  },
+  "independent_recompilations": 1,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "search_limit": "bounded refinement search; completed trials only",
+  "remaining_candidates": [
+    {
+      "name": "SendPAD",
+      "remaining_aligned_instruction_edits": 2,
+      "scope": "unchanged from R195"
+    }
+  ]
+}

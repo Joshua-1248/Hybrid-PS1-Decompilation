@@ -1,0 +1,45 @@
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL audit: native triangles=1988 checks=3 failures=0 batches=143 readbacks=148 upload=19109600 readback_bytes=12876552; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL resident DMA audit: runs=0 triangles=0 final_readback_bytes=0 limit=16
+OpenGL VRAM partial upload: saved_bytes=354592 enabled=1
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL enhanced row schedule audit: draws=0 groups_avoided=0 rectangular_groups=0
+OpenGL enhanced texture dependencies: omitted_bands=0 narrowed_draws=0
+OpenGL paired schedule audit: draws=0 groups_avoided=0
+OpenGL enhanced quad audit: batches=0 oracle_checks=0 readbacks=0
+OpenGL enhanced DMA pair audit: batches=0 oracle_attempts=0 (included in enhanced quad totals)
+OpenGL enhanced DMA run: batches=0 triangles=0 oracle_checks=0 readbacks=0 max=16
+OpenGL enhanced admission audit: new_job_checks=0 prior_job_rescans_avoided=0
+OpenGL readback timing: calls=148 blocking_ms=2.895 (includes queued GPU work)
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL primitive compute error; retaining CPU rasterizer.
+OpenGL audit: native triangles=1905 checks=3 failures=1 batches=23 readbacks=29 upload=20052256 readback_bytes=3943528; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL resident DMA audit: runs=23 triangles=1904 final_readback_bytes=3636716 limit=128
+OpenGL VRAM partial upload: saved_bytes=329440 enabled=1
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL enhanced replay audit: hits=0 avoided_readback_bytes=0 stores=0 misses=0
+OpenGL enhanced row schedule audit: draws=0 groups_avoided=0 rectangular_groups=0
+OpenGL enhanced texture dependencies: omitted_bands=0 narrowed_draws=0
+OpenGL paired schedule audit: draws=0 groups_avoided=0
+OpenGL enhanced quad audit: batches=0 oracle_checks=0 readbacks=0
+OpenGL enhanced DMA pair audit: batches=0 oracle_attempts=0 (included in enhanced quad totals)
+OpenGL enhanced DMA run: batches=0 triangles=0 oracle_checks=0 readbacks=0 max=16
+OpenGL enhanced admission audit: new_job_checks=0 prior_job_rescans_avoided=0
+OpenGL readback timing: calls=29 blocking_ms=0.443 (includes queued GPU work)
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+512 resident stripe plans PASS
+limit=16 800 triangles reads=56 bytes=4729696 elapsed_ms=65.225 resident_runs=0 resident_triangles=0
+limit=16 nine DMA boundary fixtures PASS
+limit=128 800 triangles reads=8 bytes=1021952 elapsed_ms=52.639 resident_runs=10 resident_triangles=1000
+limit=128 nine DMA boundary fixtures PASS
+injected readback error after 101 dispatches: CPU replay exact PASS

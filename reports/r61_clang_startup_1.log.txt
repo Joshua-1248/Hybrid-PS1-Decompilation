@@ -1,0 +1,14 @@
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=88064 latency_dropped=0 queue_error=0
+Frames presented: 120 in 2.07 s (57.97 fps), guest vblanks 120, audio samples 88187
+Host phase audit: frames=120 guest_frames=120 guest_ms=670.399 extraction_ms=1.605 presentation_ms=399.503 pacing_ms=927.519 (totals; guest includes GPU readbacks)

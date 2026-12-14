@@ -1,0 +1,9 @@
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS
+512 JP 0x8003207c semantic draft comparisons PASS: complete guest RAM, GTE data/control, projection and ordering-table provenance, observed v0
+1024 JP NCLIP semantic cases PASS: 408 positive, 616 nonpositive; RAM, GTE, stack and return

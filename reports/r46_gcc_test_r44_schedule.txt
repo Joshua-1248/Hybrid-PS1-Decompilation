@@ -1,0 +1,17 @@
+schedule plan: 1000 randomized layouts, 106865019 active lanes PASS
+moving mode=0 color=0 median 77.802 FPS 12.853 ms (72 frame comparisons)
+moving mode=0 color=1 median 66.914 FPS 14.944 ms (72 frame comparisons)
+mode=0 scheduled=0 groups_saved=0 rectangular_groups=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+moving mode=1 color=0 median 51.567 FPS 19.392 ms (72 frame comparisons)
+moving mode=1 color=1 median 42.505 FPS 23.526 ms (72 frame comparisons)
+mode=1 scheduled=0 groups_saved=0 rectangular_groups=1442622 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+moving mode=2 color=0 median 54.325 FPS 18.408 ms (72 frame comparisons)
+moving mode=2 color=1 median 52.555 FPS 19.028 ms (72 frame comparisons)
+mode=2 scheduled=1281 groups_saved=387395 rectangular_groups=1442622 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+first scheduled readback corruption: exact CPU fallback PASS

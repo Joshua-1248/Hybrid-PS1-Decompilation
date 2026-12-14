@@ -1,0 +1,31 @@
+R20: analog defaults, axis inversion, capture/clear, independent POV bindings, diagonal hats, persistence and malformed input PASS
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+R21 native debug dispatch and cancel; R19 options: independent pitch preferences, stick look clamps, analog movement and native dispatch, one-shot inventory grant, R16 regression, moon-jump held/released velocity, acceleration override and restoration, menu toggles PASS
+374 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Classic/Modern independent binding, persistent renderer options and native action mask override PASS
+native target lock suppression and hostile-only native damage PASS
+full noclip: native sector lookup, void fallback and valid sector transition PASS
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+clock=100% CPU-work=33863881 device=33863881 VBlank=120 SPU samples=88187 PC=8006d68c stop=
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /mnt/data/Hybrid_PC_R10/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+clock=200% CPU-work=67727763 device=33863881 VBlank=120 SPU samples=88187 PC=8006d6d8 stop=
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /mnt/data/Hybrid_PC_R10/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+clock=800% CPU-work=270911046 device=33863880 VBlank=120 SPU samples=88187 PC=8006d6d8 stop=
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /mnt/data/Hybrid_PC_R10/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+Enhanced startup: work=100000005 VBlanks=354 perspective triangles=0 precision triangles=0 PC=80082b74 stop=

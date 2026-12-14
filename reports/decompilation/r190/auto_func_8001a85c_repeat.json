@@ -1,0 +1,26 @@
+{
+  "name": "auto_func_8001a85c",
+  "variant": "recheck_card",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 404,
+  "target": "auto_func_8001a85c",
+  "target_address": "0x8001a85c",
+  "candidate_address": "0x8001a85c",
+  "address_correct": true,
+  "expected_bytes": 404,
+  "candidate_bytes": 404,
+  "expected_sha256": "ed35ac3940b8c3bf5fa5e27dc82f76f907981a67b33076c3b9477a6e6b9b9dfc",
+  "candidate_sha256": "ed35ac3940b8c3bf5fa5e27dc82f76f907981a67b33076c3b9477a6e6b9b9dfc",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "75c3dfcf3c1c7439de0b1ca5682ab3b8a85c6361ee1b535f7e64a891f330e80d",
+  "maspsx_small_data": 8
+}

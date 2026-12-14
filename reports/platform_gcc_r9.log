@@ -1,0 +1,2 @@
+Timer 1 HBlank progression, sync release, target/overflow flags, IRQ mask and load-delay gating, hook context save/restore, invalid exception return passed
+Platform checks passed: CD detach, critical sections, setjmp layout, IRQ hook, clear flags, I_STAT/I_MASK, DPCR/DICR, timer setup, GP0 NOP, unsupported draw/timer fail-closed

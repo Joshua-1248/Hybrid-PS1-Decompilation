@@ -1,0 +1,32 @@
+=== gcc test_r141_live_fixes ===
+576 actual hitscan prologue / pending-load endpoint cases PASS
+four level 7/8 timer IRQ fixtures: HUD, freeze, resume, rollover and expiry PASS
+individual give status, deferred guard and immediate sequential weapon grants PASS
+=== gcc test_r139_gameplay ===
+inventory, cure, removal, countdown, mine deployment PASS
+menu subpages, All commands, configuration PASS
+18 full-angle projectile/melee endpoint cases and nine projectile initialization cases PASS
+16 exact vertical surface/actor/no-hit tests and impact refinement PASS
+=== gcc test_r140_vertical_sweep ===
+40 native projectile integration/scratchpad/impact boundary cases PASS
+24 hitscan/melee native effect or miss boundary cases PASS
+=== gcc test_r58_vertical_ray ===
+304 native actor-search/collision ray cases: projectile/melee manual pitch, both auto-aim states, both AOT policies, disabled and NPC isolation PASS
+=== gcc test_r135_full_look ===
+R135 Full Vertical Look: native pad, modern digital, analog, +/-1024 limits, +/-340 restore, menu gates, default Off, legacy config and explicit persistence PASS
+=== clang test_r141_live_fixes ===
+576 actual hitscan prologue / pending-load endpoint cases PASS
+four level 7/8 timer IRQ fixtures: HUD, freeze, resume, rollover and expiry PASS
+individual give status, deferred guard and immediate sequential weapon grants PASS
+=== clang test_r139_gameplay ===
+inventory, cure, removal, countdown, mine deployment PASS
+menu subpages, All commands, configuration PASS
+18 full-angle projectile/melee endpoint cases and nine projectile initialization cases PASS
+16 exact vertical surface/actor/no-hit tests and impact refinement PASS
+=== clang test_r140_vertical_sweep ===
+40 native projectile integration/scratchpad/impact boundary cases PASS
+24 hitscan/melee native effect or miss boundary cases PASS
+=== clang test_r58_vertical_ray ===
+304 native actor-search/collision ray cases: projectile/melee manual pitch, both auto-aim states, both AOT policies, disabled and NPC isolation PASS
+=== clang test_r135_full_look ===
+R135 Full Vertical Look: native pad, modern digital, analog, +/-1024 limits, +/-340 restore, menu gates, default Off, legacy config and explicit persistence PASS

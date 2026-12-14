@@ -1,0 +1,11 @@
+R46 archive files: 1068
+Unchanged: 1062
+Changed: 6
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high.inc
+src/gpu.c
+Added: 64 (including this report)
+All reference/ and tools/ paths and existing third-party notices unchanged. Only host GPU integration and original OpenGL compute code changed. Archive whitelist consists of R46 files plus explicit R47 additions; no retail assets, generated AOT, saves or build cache included.

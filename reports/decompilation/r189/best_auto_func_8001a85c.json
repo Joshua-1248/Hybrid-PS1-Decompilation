@@ -1,0 +1,106 @@
+{
+  "name": "auto_func_8001a85c",
+  "variant": "flag3",
+  "flags": [
+    "-O2",
+    "-G0",
+    "-fno-gcse"
+  ],
+  "size": 404,
+  "target": "auto_func_8001a85c",
+  "target_address": "0x8001a85c",
+  "candidate_address": "0x8001a85c",
+  "address_correct": true,
+  "expected_bytes": 404,
+  "candidate_bytes": 404,
+  "expected_sha256": "ed35ac3940b8c3bf5fa5e27dc82f76f907981a67b33076c3b9477a6e6b9b9dfc",
+  "candidate_sha256": "935c5242147e5a2894edbfe05d6118fc996c13816aa978ad83fc73d2aede1c55",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 4,
+  "aligned_edit_word_count": 6,
+  "mismatches": [
+    {
+      "offset": "0x000000a0",
+      "retail": "3c0359f1",
+      "candidate": "27b0ff58",
+      "retail_asm": "lui $v1, 0x59f1",
+      "candidate_asm": "addiu $s0, $sp, -168",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000b4",
+      "retail": "34630003",
+      "candidate": "3c0359f1",
+      "retail_asm": "ori $v1, $v1, 0x3",
+      "candidate_asm": "lui $v1, 0x59f1",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000bc",
+      "retail": "00000000",
+      "candidate": "34630003",
+      "retail_asm": "nop",
+      "candidate_asm": "ori $v1, $v1, 0x3",
+      "same_mnemonic": false
+    },
+    {
+      "offset": "0x000000c4",
+      "retail": "27b0ff58",
+      "candidate": "00000000",
+      "retail_asm": "addiu $s0, $sp, -168",
+      "candidate_asm": "nop",
+      "same_mnemonic": false
+    }
+  ],
+  "alignment": [
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        40,
+        41
+      ],
+      "candidate_word_range": [
+        40,
+        41
+      ]
+    },
+    {
+      "operation": "insert",
+      "retail_word_range": [
+        45,
+        45
+      ],
+      "candidate_word_range": [
+        45,
+        47
+      ]
+    },
+    {
+      "operation": "replace",
+      "retail_word_range": [
+        46,
+        47
+      ],
+      "candidate_word_range": [
+        48,
+        49
+      ]
+    },
+    {
+      "operation": "delete",
+      "retail_word_range": [
+        48,
+        50
+      ],
+      "candidate_word_range": [
+        50,
+        50
+      ]
+    }
+  ],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "nonmatching",
+  "source_sha256": "e285d726062ac62cff4c9b1563c77e30ad875d442c6bd93a89f4064b920ef059",
+  "maspsx_small_data": 8,
+  "source": "tools/decompilation/target_candidates/r189/variants/next3/auto_func_8001a85c.c"
+}

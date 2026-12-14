@@ -1,0 +1,27 @@
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quicksave saved [/tmp/hybrid-r64-yt69g3_8/controls.cfg.quicksave]
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=51200 latency_dropped=0 queue_error=0
+Frames presented: 71 in 1.28 s (55.45 fps), guest vblanks 71, audio samples 52177
+
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quickload restored [/tmp/hybrid-r64-yt69g3_8/controls.cfg.quicksave]
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/hybrid18/Hybrid_PC_R63/bin/game (494 files, 29 directories, 52192 data sectors, 0 audio tracks)
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=24 key_off=8 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=9 ReadS=0 Setfilter=0 Pause=5 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=177152 latency_dropped=0 queue_error=0
+Frames presented: 312 in 5.28 s (59.10 fps), guest vblanks 309, audio samples 227083
+
+R64 SDL negative R63 overlay control PASS

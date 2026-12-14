@@ -1,0 +1,6 @@
+Disabled SPU drains CD stream: no delayed stale sector after enable PASS
+CD input independent of voice enable/mute bits PASS
+Frame-boundary tail submission: no duplicate or lost generated samples PASS
+Voice disable stops active voices, preserves CD input PASS
+Snapshot preserves CD cursor and unsent partial buffer PASS
+Host pre-submit queue threshold 40ms instead of 150ms PASS

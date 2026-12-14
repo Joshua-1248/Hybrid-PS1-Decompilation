@@ -1,0 +1,24 @@
+{
+  "target": "gte_nclip_positive",
+  "target_address": "0x80029d6c",
+  "candidate_address": "0x80029d6c",
+  "address_correct": true,
+  "expected_bytes": 56,
+  "candidate_bytes": 56,
+  "expected_sha256": "12a75348254e0d738a0deb8918aa4015a0a1451089bb584af10110b24b9495c7",
+  "candidate_sha256": "12a75348254e0d738a0deb8918aa4015a0a1451089bb584af10110b24b9495c7",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "source_sha256": "2c56322e445cfecd48329666ca346dcdc814173bccc028ecfc4b46e6a97dca90",
+  "compiler_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "flags": [
+    "-O2"
+  ],
+  "maspsx_version": "2.86",
+  "g": 0,
+  "classification": "C with explicit GTE hardware intrinsic"
+}

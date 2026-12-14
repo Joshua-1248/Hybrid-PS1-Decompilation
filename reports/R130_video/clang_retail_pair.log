@@ -1,0 +1,81 @@
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+retail mode=0 frames=24 elapsed_ms=337.492 avg_ms=14.062 GL_reads=0 resident_downloads=0 resident_bytes=0 direct=0 triangles=0 raster=0 blocks=0 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=0 uploads=0 cache_hits=0
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=0 texture_skipped_bytes=0 texture_invalidations=0
+compute_barriers=0 barriers_saved=0 uniform_updates=0 uniform_saved=0
+rect_batches=0 rect_triangles=0
+native_run_triangles=0 runs=0 bytes=0 replays=0
+native_surface_upload_calls=0 upload_bytes=0
+native_paired_dispatches=0
+native_gpu_blits=0
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=4272 CPU_enhanced_box_pixels=35069067 CPU_native_loops=595 CPU_precise_loops=3677
+native_geometry model_transform=4400 model_project=1560 room_corner=576 gt4_project=5834 gt4_shade=4590 steps=853412866 vblanks=3024 irq=52543
+native_subdivision child0=1590 child1=1590 child2=1590 child3=1590
+native_flat=0 0 0 0 model_faces=4 166 0 0
+native_gouraud=0 0 0 1046
+native_traversal=2328 2328 2112 1216 1216 2328
+native_setup= 168 114 54 168 168 0 168 168 168 0 168 0 168 168 8 160 168 168 168
+native_room= 464 224 0 544 48 464 280 224 0 544 48 320 96 80 320 280 432 152 432 144 144
+native_grid= 96 0 96 96 0 96 96 51 96 96 0 96 0 96 96 0 96 59 96 96 0 96 0 96 96 0 96 144 576 144
+native_lighting= 8 0 0 0 8 8 144 144 0 0 144 144 0 0 0 144 144 0 144 144 96 72 224 224 96 96 72 88 56 176 16 176 88 96 144 144 48 48 48 48 48 48 48 192 48 48 48 48 192 96 48 48 48 80 80 144 8
+native_surfaces= 96 280 280 280 280 0 280 159 280 280 0 280 280 280 280 0 280 161 280 280 0 280 464 412 250 412 452 464 400 364 211 364 388 205 96 205 206 0 0 0 0 381 185 381 526 48 24 48 48
+native_wallgrid= 136 80 136 84 136 136 0 136 66 136 136 0 136 96 0 96 96 0 200 16
+native_room_finish= 144 56 96 80 16 96 96 96 96 0 0 136 120 0 120 120 200 120 120 16 0
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+retail mode=1 frames=24 elapsed_ms=366.370 avg_ms=15.265 GL_reads=11 resident_downloads=0 resident_bytes=0 direct=0 triangles=0 raster=0 blocks=0 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=549272 uploads=3 cache_hits=3
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=0 texture_skipped_bytes=0 texture_invalidations=0
+compute_barriers=0 barriers_saved=0 uniform_updates=0 uniform_saved=0
+rect_batches=0 rect_triangles=0
+native_run_triangles=0 runs=0 bytes=0 replays=0
+native_surface_upload_calls=0 upload_bytes=0
+native_paired_dispatches=0
+native_gpu_blits=0
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=4260 CPU_enhanced_box_pixels=29504907 CPU_native_loops=595 CPU_precise_loops=3677
+native_geometry model_transform=4400 model_project=1560 room_corner=576 gt4_project=5834 gt4_shade=4590 steps=853412866 vblanks=3024 irq=52543
+native_subdivision child0=1590 child1=1590 child2=1590 child3=1590
+native_flat=0 0 0 0 model_faces=4 166 0 0
+native_gouraud=0 0 0 1046
+native_traversal=2328 2328 2112 1216 1216 2328
+native_setup= 168 114 54 168 168 0 168 168 168 0 168 0 168 168 8 160 168 168 168
+native_room= 464 224 0 544 48 464 280 224 0 544 48 320 96 80 320 280 432 152 432 144 144
+native_grid= 96 0 96 96 0 96 96 51 96 96 0 96 0 96 96 0 96 59 96 96 0 96 0 96 96 0 96 144 576 144
+native_lighting= 8 0 0 0 8 8 144 144 0 0 144 144 0 0 0 144 144 0 144 144 96 72 224 224 96 96 72 88 56 176 16 176 88 96 144 144 48 48 48 48 48 48 48 192 48 48 48 48 192 96 48 48 48 80 80 144 8
+native_surfaces= 96 280 280 280 280 0 280 159 280 280 0 280 280 280 280 0 280 161 280 280 0 280 464 412 250 412 452 464 400 364 211 364 388 205 96 205 206 0 0 0 0 381 185 381 526 48 24 48 48
+native_wallgrid= 136 80 136 84 136 136 0 136 66 136 136 0 136 96 0 96 96 0 200 16
+native_room_finish= 144 56 96 80 16 96 96 96 96 0 0 136 120 0 120 120 200 120 120 16 0
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+retail mode=2 frames=24 elapsed_ms=879.820 avg_ms=36.659 GL_reads=1 resident_downloads=0 resident_bytes=0 direct=24 triangles=4272 raster=244 blocks=0 RAM_diffs=0 VRAM_diffs=0
+native_texture_upload_bytes=2097152 uploads=8 cache_hits=53820
+tile_batches=0 tile_triangles=0 tiles=0 texture_breaks=0
+texture_compared_bytes=2704768 texture_skipped_bytes=101935104 texture_invalidations=0
+compute_barriers=3344 barriers_saved=928 uniform_updates=14800 uniform_saved=22532
+rect_batches=0 rect_triangles=0
+native_run_triangles=4272 runs=1 bytes=1269760 replays=0
+native_surface_upload_calls=18 upload_bytes=4063232
+native_paired_dispatches=4028
+native_gpu_blits=192
+cracks=1 verify=1 display_pixel_diffs=0 CPU_enhanced_loops=0 CPU_enhanced_box_pixels=0 CPU_native_loops=0 CPU_precise_loops=0
+native_geometry model_transform=4400 model_project=1560 room_corner=576 gt4_project=5834 gt4_shade=4590 steps=853412866 vblanks=3024 irq=52543
+native_subdivision child0=1590 child1=1590 child2=1590 child3=1590
+native_flat=0 0 0 0 model_faces=4 166 0 0
+native_gouraud=0 0 0 1046
+native_traversal=2328 2328 2112 1216 1216 2328
+native_setup= 168 114 54 168 168 0 168 168 168 0 168 0 168 168 8 160 168 168 168
+native_room= 464 224 0 544 48 464 280 224 0 544 48 320 96 80 320 280 432 152 432 144 144
+native_grid= 96 0 96 96 0 96 96 51 96 96 0 96 0 96 96 0 96 59 96 96 0 96 0 96 96 0 96 144 576 144
+native_lighting= 8 0 0 0 8 8 144 144 0 0 144 144 0 0 0 144 144 0 144 144 96 72 224 224 96 96 72 88 56 176 16 176 88 96 144 144 48 48 48 48 48 48 48 192 48 48 48 48 192 96 48 48 48 80 80 144 8
+native_surfaces= 96 280 280 280 280 0 280 159 280 280 0 280 280 280 280 0 280 161 280 280 0 280 464 412 250 412 452 464 400 364 211 364 388 205 96 205 206 0 0 0 0 381 185 381 526 48 24 48 48
+native_wallgrid= 136 80 136 84 136 136 0 136 66 136 136 0 136 96 0 96 96 0 200 16
+native_room_finish= 144 56 96 80 16 96 96 96 96 0 0 136 120 0 120 120 200 120 120 16 0
+reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18

@@ -1,0 +1,2 @@
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop

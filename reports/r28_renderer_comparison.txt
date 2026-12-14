@@ -1,0 +1,36 @@
+compiler=gcc mode=0 R27
+flags=0 native=bcca574ba9e34750 high=7b6882e5b5148525 seconds=1.547666
+flags=800000 native=bcca574ba9e34750 high=43b0954bfbe358f4 seconds=1.993988
+compiler=gcc mode=0 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=7b6882e5b5148525 seconds=0.986342
+flags=800000 native=bcca574ba9e34750 high=43b0954bfbe358f4 seconds=1.180162
+compiler=gcc mode=1 R27
+flags=0 native=bcca574ba9e34750 high=649c75265ee23de1 seconds=1.243481
+flags=800000 native=bcca574ba9e34750 high=49899fd655085198 seconds=1.744173
+compiler=gcc mode=1 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=649c75265ee23de1 seconds=0.667559
+flags=800000 native=bcca574ba9e34750 high=49899fd655085198 seconds=0.958990
+compiler=gcc mode=2 R27
+flags=0 native=bcca574ba9e34750 high=9185cdca75a5b64f seconds=1.191881
+flags=800000 native=bcca574ba9e34750 high=7027993a356de126 seconds=1.537658
+compiler=gcc mode=2 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=9185cdca75a5b64f seconds=0.749000
+flags=800000 native=bcca574ba9e34750 high=7027993a356de126 seconds=0.914601
+compiler=clang mode=0 R27
+flags=0 native=bcca574ba9e34750 high=7b6882e5b5148525 seconds=1.523838
+flags=800000 native=bcca574ba9e34750 high=43b0954bfbe358f4 seconds=2.064597
+compiler=clang mode=0 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=7b6882e5b5148525 seconds=0.843821
+flags=800000 native=bcca574ba9e34750 high=43b0954bfbe358f4 seconds=1.131013
+compiler=clang mode=1 R27
+flags=0 native=bcca574ba9e34750 high=649c75265ee23de1 seconds=1.164279
+flags=800000 native=bcca574ba9e34750 high=49899fd655085198 seconds=1.582076
+compiler=clang mode=1 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=649c75265ee23de1 seconds=0.621959
+flags=800000 native=bcca574ba9e34750 high=49899fd655085198 seconds=0.838646
+compiler=clang mode=2 R27
+flags=0 native=bcca574ba9e34750 high=9185cdca75a5b64f seconds=1.227582
+flags=800000 native=bcca574ba9e34750 high=7027993a356de126 seconds=1.556581
+compiler=clang mode=2 R28 threads=4
+flags=0 native=bcca574ba9e34750 high=9185cdca75a5b64f seconds=0.756807
+flags=800000 native=bcca574ba9e34750 high=7027993a356de126 seconds=0.938678

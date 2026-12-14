@@ -1,0 +1,92 @@
+{
+  "clang_retail_off.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=8e6110ca0077c156 frames=76fad38c3d08afa3",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      12.977,
+      17.325,
+      29.029
+    ],
+    "avg_ms_r128": [
+      12.361,
+      15.395,
+      25.055
+    ]
+  },
+  "clang_retail_on.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      16.52,
+      16.775,
+      30.013
+    ],
+    "avg_ms_r128": [
+      14.402,
+      15.367,
+      30.32
+    ]
+  },
+  "clang_retail_pair.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      15.91,
+      16.663,
+      34.491
+    ],
+    "avg_ms_r128": [
+      14.301,
+      16.191,
+      33.575
+    ]
+  },
+  "gcc_retail_off.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=8e6110ca0077c156 frames=76fad38c3d08afa3",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      14.618,
+      16.308,
+      31.963
+    ],
+    "avg_ms_r128": [
+      13.548,
+      16.979,
+      30.788
+    ]
+  },
+  "gcc_retail_on.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      18.068,
+      17.879,
+      31.11
+    ],
+    "avg_ms_r128": [
+      15.568,
+      20.032,
+      36.747
+    ]
+  },
+  "gcc_retail_pair.log": {
+    "frames": 72,
+    "hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_adapter_counts_match": true,
+    "avg_ms_r127": [
+      14.907,
+      18.194,
+      37.804
+    ],
+    "avg_ms_r128": [
+      16.763,
+      20.636,
+      43.032
+    ]
+  }
+}

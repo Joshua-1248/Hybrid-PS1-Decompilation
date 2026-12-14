@@ -1,0 +1,33 @@
+{
+  "baseline": "Hybrid_PC_R102_ROOM_GEOMETRY_PARTIAL_SOURCE_R93_BINARIES.zip",
+  "unchanged": 2243,
+  "changed": [
+    "README.md",
+    "decomp_drafts/README.md",
+    "decomp_drafts/room_renderer_entry_80030224.c",
+    "tools/decomp_inventory.py"
+  ],
+  "removed": [],
+  "added_excluding_this_report": [
+    "decomp_drafts/room_renderer_80030224.c",
+    "decomp_drafts/room_renderer_horizontal_80030f4c.c",
+    "reports/R103_RELEASE_NOTES.md",
+    "reports/R103_decomp_inventory/rendering_address_window.csv",
+    "reports/R103_decomp_inventory/summary.json",
+    "reports/R103_decomp_inventory/unmatched_asm.csv",
+    "reports/r103_clang_r101_regression.log",
+    "reports/r103_clang_r102_regression.log",
+    "reports/r103_clang_room.log",
+    "reports/r103_gcc_r101_regression.log",
+    "reports/r103_gcc_r102_regression.log",
+    "reports/r103_gcc_room.log",
+    "reports/r103_inventory.log",
+    "tests/r103_room_oracle.c",
+    "tests/test_r103_room_horizontal.c",
+    "tools/test_r103_room_horizontal.py"
+  ],
+  "binary_sha256": {
+    "bin/hybrid_pc_gcc": "c95e89bbc4986a7868465475b4184ccec26dc458400c16f54eacd71a1983e671",
+    "bin/hybrid_pc_clang": "c9fd60b385224eed92d76b77318e0c97d8efba3fc5c05b49809be22833cfa647"
+  }
+}

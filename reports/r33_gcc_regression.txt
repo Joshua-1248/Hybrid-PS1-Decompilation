@@ -1,0 +1,17 @@
+R33 gcc focused regressions
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop
+80 native activation block cases; both conditions, existing counter clear, optimized memory path, adjacent counter preservation, saved modifier PASS
+Renderer menu, default, saved settings, invalid/legacy settings, reset preservation and GPU candidate policy PASS
+426 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+Oversized projected opaque triangle recovered; retail, untagged and semi-transparent culls retained PASS
+Partial quad fix=0 interior holes=486
+Partial quad fix=1 interior holes=0
+Mixed metadata quad seam PASS
+Renderer: Software
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Renderer: Software
+Same-window software/GL texture readback, 2 actual GL drivers, fallback and recreation PASS

@@ -1,0 +1,244 @@
+=== build/gcc/test_platform ===
+Timer 2 divide-by-8, target-reset, repeated IRQ6 and sticky flags passed
+Timer 1 HBlank progression, sync release, target/overflow flags, IRQ mask and load-delay gating, hook context save/restore, invalid exception return passed
+Platform checks passed: CD detach, critical sections, setjmp layout, IRQ hook, clear flags, I_STAT/I_MASK, DPCR/DICR, timer setup, GP0 NOP, polygon packet acceptance, Timer 2 register reads
+RESULT build/gcc/test_platform 0
+=== build/gcc/test_gpu ===
+GPU checks passed: reset, version, display/status, environment, fill/wrap, odd upload/readback, mask bits, abort, DMA2 both directions, DMA IRQ, DMA6 ordering-table clear and bounds, linked lists, invalid command stop
+RESULT build/gcc/test_gpu 0
+=== build/gcc/test_raster ===
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+RESULT build/gcc/test_raster 0
+=== build/gcc/test_gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+RESULT build/gcc/test_gte_cmds 0
+=== build/gcc/test_controls ===
+R20: analog defaults, axis inversion, capture/clear, independent POV bindings, diagonal hats, persistence and malformed input PASS
+Controls: default keys/buttons/triggers, signed axes, range rejection, hierarchical menu, capture/cancel/unbind, settings roundtrip PASS
+RESULT build/gcc/test_controls 0
+=== build/gcc/test_options ===
+R21 native debug dispatch and cancel; R19 options: independent pitch preferences, stick look clamps, analog movement and native dispatch, one-shot inventory grant, R16 regression, moon-jump held/released velocity, acceleration override and restoration, menu toggles PASS
+RESULT build/gcc/test_options 0
+=== build/gcc/test_clock ===
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+R17: 29 clock multipliers, exact device elapsed time, VBlank, Timer2, SPU sample count, multiplier transition and menu checks PASS
+RESULT build/gcc/test_clock 0
+=== build/gcc/test_menu_layout ===
+426 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+RESULT build/gcc/test_menu_layout 0
+=== build/gcc/test_reverb ===
+Room preset CD send: dry energy 1535744, wet mix 6185040, tail samples 6095 PASS
+Circular RAM and write-disable PASS
+RESULT build/gcc/test_reverb 0
+=== build/gcc/test_r28_parallel ===
+options=00000000 native=8d2a65798fa15cc1 frame=11bd3e327d78482d wrapped=144240759b6cfabc
+options=00004000 native=9bd9e65170af9c65 frame=e42e333030d9491b wrapped=10ed75ee6b7f0067
+options=00008000 native=af02a81e9da91e68 frame=c928a10c4cb62426 wrapped=2dba92c643994cac
+options=0000c000 native=36bb9a9785c6fdee frame=1f1cf611b1c76b34 wrapped=005a77b1ee9feb78
+options=08000000 native=ae09560d4395bda8 frame=3cd4c50327abfe85 wrapped=24a1b6368c24e939
+options=08004000 native=be015b1f9e1335b1 frame=14364269ebc5925f wrapped=2a2f5446967bd8eb
+options=08008000 native=f0747fcc835ef1fe frame=b6b88dba99a9a047 wrapped=1917289679ba4122
+options=0800c000 native=63a03f8a9629630f frame=73466d98548b808a wrapped=cbc17ccae213edd7
+options=00800000 native=8d2a65798fa15cc1 frame=743fed5300d0d41f wrapped=cf25c75f21ec2c21
+options=00804000 native=9bd9e65170af9c65 frame=7ffcf14fd2bbf8d7 wrapped=accce12847e7f2ae
+options=00808000 native=af02a81e9da91e68 frame=67e876f59fa2427e wrapped=b583c634e5c6d7ee
+options=0080c000 native=36bb9a9785c6fdee frame=b7328343e3a98603 wrapped=5da9670ad6416a68
+options=08800000 native=ae09560d4395bda8 frame=cdc3c25dbb4b3ab6 wrapped=d79aacda42eb72fd
+options=08804000 native=be015b1f9e1335b1 frame=253b374f670d5291 wrapped=c783077dd355ac6d
+options=08808000 native=f0747fcc835ef1fe frame=6896f121a14ecc87 wrapped=c2bbb3285c5a2490
+options=0880c000 native=63a03f8a9629630f frame=c5e231686c68d276 wrapped=e4556b63126fde73
+RESULT build/gcc/test_r28_parallel 0
+=== build/gcc/test_r30_geometry ===
+Oversized projected opaque triangle recovered; retail, untagged and semi-transparent culls retained PASS
+Partial quad fix=0 interior holes=486
+Partial quad fix=1 interior holes=0
+Mixed metadata quad seam PASS
+RESULT build/gcc/test_r30_geometry 0
+=== build/gcc/test_renderer ===
+Renderer menu, default, saved settings, invalid/legacy settings, reset preservation and GPU candidate policy PASS
+RESULT build/gcc/test_renderer 0
+=== build/gcc/test_hybrid /mnt/data/files/P69(6).EXE ===
+BIOS caller=00000000 a0=00000000 a1=00000000
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+8001bdfc: 128/128 passed
+80027db4: 128/128 passed
+80032dd4: 128/128 passed
+8004446c: 128/128 passed
+80044560: 128/128 passed
+80049158: 128/128 passed
+8006a038: 128/128 passed
+8006c8b8: 128/128 passed
+8006f11c: 128/128 passed
+8006f158: 128/128 passed
+80082258: 128/128 passed
+8004cdd8: 128/128 passed
+8004cdf4: 128/128 passed
+8004ce10: 128/128 passed
+8004ce48: 128/128 passed
+8006f210: 128/128 passed
+8006f22c: 128/128 passed
+8004d038: 128/128 passed (translated caller -> native random -> translated caller)
+80038ee4: 128/128 passed (native C -> translated angle helper -> native C)
+80038f40: 128/128 passed (native C -> translated angle helper -> native C)
+2560 differential cases passed
+3 fail-closed boundary tests passed
+Retail boot passed previous CD_init blocker: 50000003 steps, 124 IRQ0 deliveries, guest VBlank callback counter=124
+RESULT build/gcc/test_hybrid 0
+=== build/gcc/test_gte /mnt/data/files/P69(6).EXE ===
+GTE checks passed: register width/sign rules, FLAG, FIFOs, color conversion, leading sign bits, 4096 NCLIP arithmetic cases, real AOT InitGeom, scratchpad aliases and bounds
+RESULT build/gcc/test_gte 0
+=== build/gcc/test_r23 /mnt/data/files/P69(6).EXE ===
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Geometry crack fix: one-pixel seam closed, untagged/semitransparent coverage unchanged PASS
+Classic/Modern independent binding, persistent renderer options and native action mask override PASS
+native target lock suppression and hostile-only damage, dormant/protected/zero-health/final-slot enemies PASS
+full noclip: native movement tail, repeated void travel, stationary void, signed-coordinate edge, unindexed sector reentry, sector lists and camera publication PASS
+RESULT build/gcc/test_r23 0
+=== build/gcc/test_weapon_select /mnt/data/files/P69(6).EXE ===
+Direct next/previous: native pending switch, no menu, skip unavailable, busy queue PASS
+Hold select: preview only, wrap and reverse, release commits and closes PASS
+Kill all: dormant, protected, zero-health and boss candidates; dead and non-hostile untouched PASS
+RESULT build/gcc/test_weapon_select 0
+=== build/gcc/test_r29 /mnt/data/files/P69(6).EXE ===
+Projectile slots 16–23, Akiko special slot 1, melee slots 0/2/3: native ray arguments and projectile vertical speed at -256/0/+256; NPC/disabled gates PASS
+RESULT build/gcc/test_r29 0
+=== build/gcc/test_r31 /mnt/data/files/P69(6).EXE ===
+80 native activation block cases; both conditions, existing counter clear, optimized memory path, adjacent counter preservation, saved modifier PASS
+RESULT build/gcc/test_r31 0
+=== build/gcc/test_devices /tmp/hybrid-r37-gcc-EDg4IB ===
+Disc: ISO9660 synthesised from /tmp/hybrid-r37-gcc-EDg4IB/bin/game (3 files, 3 directories, 589 data sectors, 0 audio tracks)
+Device checks passed: 9 groups (CD controller reading a synthesised ISO9660 volume: PVD, directories, 3-sector file, IRQ; INT5 on invalid command; SPU ADPCM voice output; B(15h) controller word layout; BIOS string/memory/rand functions; heap allocator; BIOS events; Krom2RawAdd glyphs)
+RESULT build/gcc/test_devices 0
+=== build/gcc/test_r25_render 4 0 ===
+flags=0 native=d10497c8b96214d7 high=63715aa4764d2fd5 seconds=0.153203
+flags=800000 native=d10497c8b96214d7 high=5b23a4eb7d59460b seconds=0.199163
+RESULT build/gcc/test_r25_render 0
+=== env SDL_AUDIODRIVER=dummy xvfb-run -a build/gcc/test_joystick ===
+SDL virtual unmapped joystick: analog axes, POV diagonal, button 31, neutral and detach PASS
+RESULT env 0
+=== env LIBGL_ALWAYS_SOFTWARE=1 LP_NUM_THREADS=2 xvfb-run -a build/gcc/test_renderer_sdl ===
+Renderer: Software
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Renderer: Software
+Same-window software/GL texture readback, 2 actual GL drivers, fallback and recreation PASS
+RESULT env 0
+=== build/gcc/test_quicksave /mnt/data/files/P69(6).EXE /tmp/hybrid-r37-gcc-EDg4IB /tmp/hybrid-r37-gcc-EDg4IB/r37.save save ===
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from /tmp/hybrid-r37-gcc-EDg4IB/bin/game (3 files, 3 directories, 589 data sectors, 0 audio tracks)
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+CD_init:addr=8009cfd0
+Wait 60
+Wait for completion
+CD reset Complete, 0x2
+CD file open error: '\STARTUP\FONT.MUF;1' not found?
+ResetGraph:jtb=8009c128,env=8009c170
+test_quicksave: tests/test_quicksave.c:19: frame_hash: Assertion `w==640&&ht==480' failed.

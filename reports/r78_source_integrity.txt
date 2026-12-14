@@ -1,0 +1,30 @@
+Unchanged 1822
+Modified 10
+Added 12
+Removed 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/geometry_cracks.h
+new/micro_ops.h
+src/gpu.c
+src/main.c
+src/pc_menu.c
+src/runtime.c
+
+Added:
+new/geometry_provenance.h
+reports/R78_RELEASE_NOTES.md
+reports/r78_binary_sha256.txt
+reports/r78_clang_build.txt
+reports/r78_clang_crack_tests.txt
+reports/r78_clang_tests.txt
+reports/r78_gcc_build.txt
+reports/r78_gcc_crack_tests.txt
+reports/r78_gcc_tests.txt
+reports/r78_live_gcc.txt
+reports/r78_source_integrity.txt
+tests/test_r78_cracks.c

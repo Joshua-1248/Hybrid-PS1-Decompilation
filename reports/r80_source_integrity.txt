@@ -1,0 +1,31 @@
+Unchanged 1851
+Modified 8
+Added 15
+Removed 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/geometry_cracks.h
+src/gpu.c
+tests/test_r79_cracks.c
+
+Added:
+decomp_drafts/gte_nclip_positive_80029d6c.c
+reports/R80_RELEASE_NOTES.md
+reports/r80_binary_sha256.txt
+reports/r80_clang_build.txt
+reports/r80_clang_extra_build.txt
+reports/r80_clang_extra_tests.txt
+reports/r80_clang_tests.txt
+reports/r80_gcc_build.txt
+reports/r80_gcc_extra_build.txt
+reports/r80_gcc_extra_tests.txt
+reports/r80_gcc_tests.txt
+tests/test_r80_cracks.c
+tests/test_r80_decomp.c
+tests/test_r80_r79_baseline.c
+reports/r80_source_integrity.txt

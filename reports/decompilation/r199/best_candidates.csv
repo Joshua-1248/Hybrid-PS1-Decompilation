@@ -1,0 +1,13 @@
+name,source,expected_bytes,candidate_bytes,aligned_edit_word_count,status,flags,maspsx_small_data,description,target_address
+auto_func_80019ac8,tools/decompilation/target_candidates/r199/auto_func_80019ac8/sym_gp_nv_o2/auto_func_80019ac8.c,1076,1088,144,nonmatching,"['-O2', '-G0']",0,Memory-card detection and initialization,0x80019ac8
+auto_func_80024340,tools/decompilation/target_candidates/r199/auto_func_80024340/target0o2/auto_func_80024340.c,704,716,40,nonmatching,"['-O2', '-G0']",0,Timed sequence processing and dispatch,0x80024340
+auto_func_80043978,tools/decompilation/target_candidates/r199/auto_func_80043978/sym_gp_nv_o1/auto_func_80043978.c,928,896,90,nonmatching,"['-O1', '-G0']",0,Password/cheat code handling,0x80043978
+auto_func_80044acc,tools/decompilation/target_candidates/r199/auto_func_80044acc/gp_nv_o2/auto_func_80044acc.c,896,832,233,nonmatching,"['-O2', '-G0']",0,Beveled HUD panel drawing,0x80044acc
+auto_func_800453ac,tools/decompilation/target_candidates/r199/auto_func_800453ac/sym_gp_nv_o2/auto_func_800453ac.c,940,836,229,nonmatching,"['-O2', '-G0']",0,HUD textured bar drawing,0x800453ac
+auto_func_8005a5e8,tools/decompilation/target_candidates/r199/auto_func_8005a5e8/sym_gp_nv_o1/auto_func_8005a5e8.c,700,692,63,nonmatching,"['-O1', '-G0']",0,Scrolling text presentation,0x8005a5e8
+auto_func_8005be58,tools/decompilation/target_candidates/r199/auto_func_8005be58/sym_gp_nv_o1/auto_func_8005be58.c,888,916,144,nonmatching,"['-O1', '-G0']",0,Intermission/presentation flow,0x8005be58
+auto_func_8006ae08,tools/decompilation/target_candidates/r199/auto_func_8006ae08/sym_gp_nv_o2/auto_func_8006ae08.c,704,740,94,nonmatching,"['-O2', '-G0']",0,Persistent game-state export,0x8006ae08
+auto_func_8006b0c8,tools/decompilation/target_candidates/r199/auto_func_8006b0c8/sym_gp_nv_o2/auto_func_8006b0c8.c,1160,1052,147,nonmatching,"['-O2', '-G0']",0,Persistent game-state import,0x8006b0c8
+auto_static_8005c1d0,tools/decompilation/target_candidates/r199/auto_static_8005c1d0/sym_gp_nv_o1/auto_static_8005c1d0.c,764,764,60,nonmatching,"['-O1', '-G0']",0,Timed menu selection,0x8005c1d0
+xbuild_8001cbf0,tools/decompilation/target_candidates/r199/xbuild_8001cbf0/sym_gp_nv_o2/xbuild_8001cbf0.c,684,696,75,nonmatching,"['-O2', '-G0']",0,CD sector reads and retries,0x8001cbf0
+xbuild_80027fd0,tools/decompilation/target_candidates/r199/xbuild_80027fd0/sym_gp_nv_o1/xbuild_80027fd0.c,684,672,108,nonmatching,"['-O1', '-G0']",0,Display diagnostic loop,0x80027fd0

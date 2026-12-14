@@ -1,0 +1,32 @@
+WARNING: the original disc files were not found (bin/game/STARTUP/FONT.MUF is missing).
+Copy the WHOLE disc (all folders: DEMOS, ENDGAME, FRONT, GUNS, LEV00-LEV09, LEV99, MODELS, SFX, STARTUP)
+into bin/game/, or put a BIN/CUE image in bin/disc/. Without them the game keeps retrying and shows nothing.
+Startup FMVs unavailable: supply the Japanese SLPS_011.02 at the disc root (or HYBRID_BOOTSTRAP_EXE). Booting P69.EXE directly.
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Performance capture: hybrid_r160_profile_frames.csv and hybrid_r160_profile_gpu.csv (GPU samples when supported)
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+R123 native room grid: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+R124 native room lighting and traversal: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+R122 native room blocks: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+R121 native model setup: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+R120 native model traversal: 0 0 0 0 0 0
+R119 native Gouraud G3 G4 GT3 GT4: 0 0 0 0
+R118 native flat subdivision: 0 0 0 0; model face F3 F4 FT3 FT4: 0 0 0 0
+R117 native textured subdivision: child0=0 child1=0 child2=0 child3=0
+R118 native geometry: model_transform=0 model_project=0 room_corner=0 gt4_project=0 gt4_shade=0
+R111 texture scope: compared_bytes=0 skipped_bytes=0 invalidations=0
+R110 resident DMA state: draws=0 runs=0 program_switches=0
+R112 submissions: compute_barriers=0 barriers_saved=0 uniform_updates=0 uniform_saved=0 rect_batches=0 rect_triangles=0
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=66140 latency_dropped=0 queue_error=0
+Frames presented: 90 in 1.64 s (54.95 fps), guest vblanks 90, audio samples 66140
+Host phase audit: frames=90 guest_frames=90 guest_ms=377.659 extraction_ms=11.671 presentation_ms=379.312 pacing_ms=0.021 (totals; guest includes GPU readbacks)
+CPU polygon audit: native_loops=0 native_box_pixels=0 precise_loops=0 precise_box_pixels=0 enhanced_loops=0 enhanced_box_pixels=0 native_mirror_loops=0 native_mirror_gpu_batches=0 native_mirror_gpu_triangles=0 (includes verification/replay; excludes non-triangle commands)
+R110 presentation audit: GPU_direct=0 CPU_upload=90 menu_only=0 audio_wait_calls=625 audio_wait_ms=670.536 (audio wait may be inside guest time)

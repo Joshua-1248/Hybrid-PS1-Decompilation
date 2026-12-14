@@ -1,0 +1,26 @@
+{
+  "name": "setvertex0",
+  "size": 16,
+  "status": "exact",
+  "target": "setvertex0",
+  "target_address": "0x8006e74c",
+  "candidate_address": "0x8006e74c",
+  "address_correct": true,
+  "expected_bytes": 16,
+  "candidate_bytes": 16,
+  "expected_sha256": "8901c82b29e97a0872c9fd5622f44111796ce9318a26a18975ce2f078be0889a",
+  "candidate_sha256": "8901c82b29e97a0872c9fd5622f44111796ce9318a26a18975ce2f078be0889a",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "d2c9468b84b0655d53596dd478afae1b91365d6a3169d411a5248a222159ea5b",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

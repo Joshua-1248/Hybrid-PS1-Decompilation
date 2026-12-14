@@ -1,0 +1,38 @@
+[
+  {
+    "name": "compile_valid",
+    "returncode": 0,
+    "output_exists": true,
+    "stderr": "",
+    "passed": true
+  },
+  {
+    "name": "repeat_valid",
+    "returncode": 0,
+    "output_exists": true,
+    "stderr": "",
+    "passed": true
+  },
+  {
+    "name": "deterministic_assembly",
+    "passed": true
+  },
+  {
+    "name": "invalid_c",
+    "returncode": 1,
+    "output_exists": false,
+    "stderr": "/input.i:1: parse error before `{'\ncc1 runner: guest exit/limit; exit=33; recent syscalls=[295, 295, 197, 3, 197, 33, 33, 20, 403, 196, 295, 10, 4, 4, 4, 3, 197, 140, 3, 6, 6, 4, 6, 252]\n",
+    "passed": true
+  },
+  {
+    "name": "reject_wrong_compiler",
+    "returncode": 1,
+    "output_exists": false,
+    "stderr": "cc1 runner: wrong compiler hash\n",
+    "passed": true
+  },
+  {
+    "name": "refuse_overwrite",
+    "passed": true
+  }
+]

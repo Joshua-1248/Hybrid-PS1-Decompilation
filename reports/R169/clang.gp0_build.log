@@ -1,0 +1,6 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 -ffunction-sections -fdata-sections tests/test_r131_resident_2d.c src/gpu.c new/gl_primitives.c -Wl,--gc-sections -ldl -pthread -o build/clang/test_r131_resident_2d
+In file included from new/gl_primitives.c:423:
+new/gl_surface.inc:784:13: warning: unused function 'pb_replace_all' [-Wunused-function]
+  784 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
+      |             ^~~~~~~~~~~~~~
+1 warning generated.

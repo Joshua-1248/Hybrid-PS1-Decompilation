@@ -1,0 +1,11 @@
+24 original-shaped 3E room/model cases: two-pixel cracks closed in native, window-resolution and true color
+STP blended and transparent textures retain byte-identical coverage, including true color and enhanced resolution
+Unrelated writers, rewritten and expired DMA headers do not qualify
+4-bit and 8-bit CLUT resolved opaque/STP/zero texels PASS
+Gouraud STP interpolation and coverage unchanged with/without perspective and precision options
+GPU mask-protected seam pixels retained in both surfaces
+Tagged semi-enabled polygons also close one-pixel opaque seams
+Native room emitter micro=0 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=0 fix=1 native holes=0 enhanced holes=0
+Native room emitter micro=1 fix=0 native holes=140 enhanced holes=560
+Native room emitter micro=1 fix=1 native holes=0 enhanced holes=0

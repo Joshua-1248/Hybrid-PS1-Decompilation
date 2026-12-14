@@ -1,0 +1,233 @@
+[
+  {
+    "variant": "dummy_mem",
+    "target": "SendPAD",
+    "target_address": "0x8006d354",
+    "candidate_address": "0x8006d354",
+    "address_correct": true,
+    "expected_bytes": 40,
+    "candidate_bytes": 40,
+    "expected_sha256": "859302ede60c7bbaeab79fce741187e62e4b13fa36df0e9b42aa945a98a0d6d9",
+    "candidate_sha256": "95da83c74fdba0b1399ddfa1592359871e912bd4313744adf38e3bdcf7aedd3e",
+    "exact_bytes_at_address": false,
+    "positional_word_distance": 4,
+    "aligned_edit_word_count": 4,
+    "mismatches": [
+      {
+        "offset": "0x00000008",
+        "retail": "27bdffe8",
+        "candidate": "27bdffe0",
+        "retail_asm": "addiu $sp, $sp, -24",
+        "candidate_asm": "addiu $sp, $sp, -32",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000000c",
+        "retail": "afbf0014",
+        "candidate": "afbf0018",
+        "retail_asm": "sw $ra, 20($sp)",
+        "candidate_asm": "sw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x00000018",
+        "retail": "8fbf0014",
+        "candidate": "8fbf0018",
+        "retail_asm": "lw $ra, 20($sp)",
+        "candidate_asm": "lw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000001c",
+        "retail": "27bd0018",
+        "candidate": "27bd0020",
+        "retail_asm": "addiu $sp, $sp, 24",
+        "candidate_asm": "addiu $sp, $sp, 32",
+        "same_mnemonic": true
+      }
+    ],
+    "alignment": [
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          2,
+          4
+        ],
+        "candidate_word_range": [
+          2,
+          4
+        ]
+      },
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          6,
+          8
+        ],
+        "candidate_word_range": [
+          6,
+          8
+        ]
+      }
+    ],
+    "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+    "flags": [
+      "-O2",
+      "-G0"
+    ]
+  },
+  {
+    "variant": "dummy_after",
+    "target": "SendPAD",
+    "target_address": "0x8006d354",
+    "candidate_address": "0x8006d354",
+    "address_correct": true,
+    "expected_bytes": 40,
+    "candidate_bytes": 40,
+    "expected_sha256": "859302ede60c7bbaeab79fce741187e62e4b13fa36df0e9b42aa945a98a0d6d9",
+    "candidate_sha256": "95da83c74fdba0b1399ddfa1592359871e912bd4313744adf38e3bdcf7aedd3e",
+    "exact_bytes_at_address": false,
+    "positional_word_distance": 4,
+    "aligned_edit_word_count": 4,
+    "mismatches": [
+      {
+        "offset": "0x00000008",
+        "retail": "27bdffe8",
+        "candidate": "27bdffe0",
+        "retail_asm": "addiu $sp, $sp, -24",
+        "candidate_asm": "addiu $sp, $sp, -32",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000000c",
+        "retail": "afbf0014",
+        "candidate": "afbf0018",
+        "retail_asm": "sw $ra, 20($sp)",
+        "candidate_asm": "sw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x00000018",
+        "retail": "8fbf0014",
+        "candidate": "8fbf0018",
+        "retail_asm": "lw $ra, 20($sp)",
+        "candidate_asm": "lw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000001c",
+        "retail": "27bd0018",
+        "candidate": "27bd0020",
+        "retail_asm": "addiu $sp, $sp, 24",
+        "candidate_asm": "addiu $sp, $sp, 32",
+        "same_mnemonic": true
+      }
+    ],
+    "alignment": [
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          2,
+          4
+        ],
+        "candidate_word_range": [
+          2,
+          4
+        ]
+      },
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          6,
+          8
+        ],
+        "candidate_word_range": [
+          6,
+          8
+        ]
+      }
+    ],
+    "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+    "flags": [
+      "-O2",
+      "-G0"
+    ]
+  },
+  {
+    "variant": "dummy_both",
+    "target": "SendPAD",
+    "target_address": "0x8006d354",
+    "candidate_address": "0x8006d354",
+    "address_correct": true,
+    "expected_bytes": 40,
+    "candidate_bytes": 40,
+    "expected_sha256": "859302ede60c7bbaeab79fce741187e62e4b13fa36df0e9b42aa945a98a0d6d9",
+    "candidate_sha256": "95da83c74fdba0b1399ddfa1592359871e912bd4313744adf38e3bdcf7aedd3e",
+    "exact_bytes_at_address": false,
+    "positional_word_distance": 4,
+    "aligned_edit_word_count": 4,
+    "mismatches": [
+      {
+        "offset": "0x00000008",
+        "retail": "27bdffe8",
+        "candidate": "27bdffe0",
+        "retail_asm": "addiu $sp, $sp, -24",
+        "candidate_asm": "addiu $sp, $sp, -32",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000000c",
+        "retail": "afbf0014",
+        "candidate": "afbf0018",
+        "retail_asm": "sw $ra, 20($sp)",
+        "candidate_asm": "sw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x00000018",
+        "retail": "8fbf0014",
+        "candidate": "8fbf0018",
+        "retail_asm": "lw $ra, 20($sp)",
+        "candidate_asm": "lw $ra, 24($sp)",
+        "same_mnemonic": true
+      },
+      {
+        "offset": "0x0000001c",
+        "retail": "27bd0018",
+        "candidate": "27bd0020",
+        "retail_asm": "addiu $sp, $sp, 24",
+        "candidate_asm": "addiu $sp, $sp, 32",
+        "same_mnemonic": true
+      }
+    ],
+    "alignment": [
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          2,
+          4
+        ],
+        "candidate_word_range": [
+          2,
+          4
+        ]
+      },
+      {
+        "operation": "replace",
+        "retail_word_range": [
+          6,
+          8
+        ],
+        "candidate_word_range": [
+          6,
+          8
+        ]
+      }
+    ],
+    "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+    "flags": [
+      "-O2",
+      "-G0"
+    ]
+  }
+]

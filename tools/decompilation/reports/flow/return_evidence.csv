@@ -1,0 +1,196 @@
+name,address,pc,sp_after_slot,v0_after_slot,v1_after_slot,pending_commit_differs
+ecd_update_by_type,0x800165b4,0x80017734,"[""entry_sp"", 0]",null,null,false
+ecd_init_by_type,0x80017738,0x80017e74,"[""entry_sp"", 0]",null,null,false
+entity_script_interpreter,0x80018018,0x800192d4,"[""entry_sp"", 0]",null,null,false
+auto_func_80019ac8,0x80019ac8,0x80019ef8,"[""entry_sp"", 0]",null,null,false
+auto_func_8001a514,0x8001a514,0x8001a764,"[""entry_sp"", 0]",null,null,false
+auto_func_8001a85c,0x8001a85c,0x8001a9ec,"[""entry_sp"", 0]",null,null,false
+xbuild_8001b448,0x8001b448,0x8001b6f0,"[""entry_sp"", 0]",null,null,false
+auto_static_8001bafc,0x8001bafc,0x8001bd00,"[""entry_sp"", 0]",null,null,false
+xbuild_8001cbf0,0x8001cbf0,0x8001ce98,"[""entry_sp"", 0]",null,null,false
+player_collect_pickup_ecd,0x8001e0c4,0x8001fabc,"[""entry_sp"", 0]","[""absolute"", 1]",null,false
+xbuild_8001fac0,0x8001fac0,0x8001fd98,"[""entry_sp"", 0]",null,null,false
+auto_func_8001fda4,0x8001fda4,0x8001ff90,"[""entry_sp"", 0]",null,null,false
+xbuild_80020128,0x80020128,0x800202f4,"[""entry_sp"", 0]",null,null,false
+xbuild_80020410,0x80020410,0x800205ec,"[""entry_sp"", 0]",null,null,false
+auto_func_800209cc,0x800209cc,0x80020f50,"[""entry_sp"", 0]",null,null,false
+auto_trap_800211cc,0x800211cc,0x80021d90,"[""entry_sp"", 0]",null,null,false
+auto_trap_80021fdc,0x80021fdc,0x80022258,"[""entry_sp"", 0]",null,null,false
+recovered_func_8002225c,0x8002225c,0x80023460,"[""entry_sp"", 0]",null,null,false
+auto_func_80023818,0x80023818,0x80023a90,"[""entry_sp"", 0]",null,null,false
+auto_func_80023bcc,0x80023bcc,0x80024074,"[""entry_sp"", 0]",null,null,false
+auto_func_80024340,0x80024340,0x800245fc,"[""entry_sp"", 0]",null,"[""absolute"", 2148048020]",false
+weapon_fire,0x80024600,0x8002498c,"[""entry_sp"", 0]",null,null,false
+auto_leaf_80024f94,0x80024f94,0x80025a54,"[""entry_sp"", 0]",null,null,false
+recovered_func_80025a58,0x80025a58,0x800278c4,"[""entry_sp"", 0]",null,null,false
+auto_switch_8002904c,0x8002904c,0x80029d68,"[""entry_sp"", 0]","[""absolute"", 1]",null,false
+gte_nclip_positive,0x80029d6c,0x80029da0,"[""entry_sp"", 0]",null,null,false
+model_pipeline_p37_000,0x8002a0fc,0x8002a1f8,"[""entry_sp"", 0]",null,"[""absolute"", 4294967292]",false
+split_8002a304,0x8002a304,0x8002b328,"[""entry_sp"", 0]",null,null,false
+ecd_render_primitive_8002b32c,0x8002b32c,0x8002ba24,"[""entry_sp"", 0]",null,null,false
+ecd_emit_render_quad_8002bae4,0x8002bae4,0x8002bfbc,"[""entry_sp"", 0]",null,null,false
+ecd_render_primitive_8002bfc0,0x8002bfc0,0x8002c640,"[""entry_sp"", 0]",null,null,false
+ecd_render_geometry_8002c768,0x8002c768,0x8002cd64,"[""entry_sp"", 0]",null,null,false
+ecd_render_geometry_8002cd68,0x8002cd68,0x8002d450,"[""entry_sp"", 0]",null,null,false
+ecd_render_geometry_8002d454,0x8002d454,0x8002d75c,"[""entry_sp"", 0]",null,null,false
+ecd_render_vertical_primitive,0x8002d760,0x8002daf4,"[""entry_sp"", 0]",null,null,false
+model_render_setup_8002dc44,0x8002dc44,0x8002e0a8,"[""entry_sp"", 0]",null,null,false
+ecd_render_model,0x8002e0ac,0x8002e4f4,"[""entry_sp"", 0]",null,null,false
+world_debug_label_render,0x8002e584,0x8002e660,"[""entry_sp"", 0]",null,null,false
+gpu_emit_world_line,0x8002e664,0x8002e7f8,"[""entry_sp"", 0]",null,null,false
+render_overlay_geometry_8002e88c,0x8002e88c,0x8002ef1c,"[""entry_sp"", 0]",null,null,false
+recovered_func_8002ef20,0x8002ef20,0x8002f744,"[""entry_sp"", 0]",null,null,false
+room_render_gte_setup,0x8002f7f4,0x8002f914,"[""entry_sp"", 0]",null,null,false
+gpu_project_emit_poly_f4_marker,0x8002fa1c,0x8002fb84,"[""entry_sp"", 0]",null,null,false
+gpu_project_emit_line_f2,0x8002fb88,0x8002fd78,"[""entry_sp"", 0]",null,null,false
+gpu_emit_clipped_poly_ft4,0x8002fd7c,0x8002ffd8,"[""entry_sp"", 0]",null,null,false
+render_visible_room_geometry,0x80030224,0x80032078,"[""entry_sp"", 0]",null,null,false
+split_8003207c,0x8003207c,0x80032138,"[""entry_sp"", 0]",null,null,false
+room_emit_subdivided_flat_quad,0x8003213c,0x8003260c,"[""entry_sp"", 0]",null,null,false
+room_emit_subdivided_textured_quad,0x80032610,0x80032dd0,"[""entry_sp"", 0]",null,null,false
+split_8003372c,0x8003372c,0x80033a1c,"[""entry_sp"", 0]",null,null,false
+split_80033dd0,0x80033dd0,0x80033f7c,"[""entry_sp"", 0]",null,null,false
+ecd_alloc,0x80033f80,0x800344c8,"[""entry_sp"", 0]",null,null,false
+ecd_update_all,0x8003466c,0x80034d50,"[""entry_sp"", 0]",null,null,false
+split_800354c0,0x800354c0,0x80035734,"[""entry_sp"", 0]",null,null,false
+evt_module_pre_nop_pre_p37_000,0x80035b34,0x80036ab8,"[""entry_sp"", 0]",null,null,false
+split_8003779c,0x8003779c,0x80037c14,"[""entry_sp"", 0]",null,null,false
+split_80037f80,0x80037f80,0x80038540,"[""entry_sp"", 0]",null,null,false
+split_80038544,0x80038544,0x80038a5c,"[""entry_sp"", 0]",null,null,false
+split_8003abbc,0x8003abbc,0x8003acc0,"[""entry_sp"", 0]",null,null,false
+split_8003b71c,0x8003b71c,0x8003bc74,"[""entry_sp"", 0]",null,null,false
+split_8003c638,0x8003c638,0x8003cd1c,"[""entry_sp"", 0]",null,null,false
+split_8003dd68,0x8003dd68,0x8003f470,"[""entry_sp"", 0]",null,null,false
+auto_func_80041a80,0x80041a80,0x80041fec,"[""entry_sp"", 0]",null,null,false
+auto_func_80041ff0,0x80041ff0,0x800428ac,"[""entry_sp"", 0]",null,null,false
+trusted_func_800428b0,0x800428b0,0x80043144,"[""entry_sp"", 0]",null,null,false
+auto_func_80043148,0x80043148,0x80043974,"[""entry_sp"", 0]","[""absolute"", 0]",null,false
+auto_func_80043978,0x80043978,0x80043d14,"[""entry_sp"", 0]",null,null,false
+auto_switch_80043d18,0x80043d18,0x800442c0,"[""entry_sp"", 0]",null,null,false
+auto_func_800448cc,0x800448cc,0x80044ac8,"[""entry_sp"", 0]",null,null,false
+auto_func_80044acc,0x80044acc,0x80044e48,"[""entry_sp"", 0]",null,null,false
+auto_func_800453ac,0x800453ac,0x80045754,"[""entry_sp"", 0]",null,null,false
+auto_switch_80045968,0x80045968,0x80045ecc,"[""entry_sp"", 0]",null,null,false
+auto_unusual_80045fc0,0x80045fc0,0x80046270,"[""entry_sp"", 0]",null,null,false
+muf_postprocess,0x80046e7c,0x800471b4,"[""entry_sp"", 0]",null,null,false
+auto_trap_80049714,0x80049714,0x80049908,"[""entry_sp"", 0]",null,null,false
+auto_func_80049984,0x80049984,0x80049d40,"[""entry_sp"", 0]",null,null,false
+auto_func_80049d44,0x80049d44,0x8004a1cc,"[""entry_sp"", 0]",null,null,false
+debug_ai_tuning_screen,0x8004a1d0,0x8004b1a8,"[""entry_sp"", 0]",null,null,false
+auto_func_8004b1ac,0x8004b1ac,0x8004b59c,"[""entry_sp"", 0]",null,null,false
+auto_switch_8004b72c,0x8004b72c,0x8004c038,"[""entry_sp"", 0]",null,null,false
+auto_switch_8004c37c,0x8004c37c,0x8004cd14,"[""entry_sp"", 0]",null,null,false
+split_8004df34,0x8004df34,0x8004f834,"[""entry_sp"", 0]","[""absolute"", 4294967294]",null,false
+split_8004f838,0x8004f838,0x800507bc,"[""entry_sp"", 0]",null,null,false
+split_8005140c,0x8005140c,0x8005197c,"[""entry_sp"", 0]",null,null,false
+auto_func_80051980,0x80051980,0x8005225c,"[""entry_sp"", 0]",null,null,false
+auto_func_80052668,0x80052668,0x800529fc,"[""entry_sp"", 0]",null,null,false
+auto_func_80052a00,0x80052a00,0x8005344c,"[""entry_sp"", 0]",null,null,false
+auto_large_80053630,0x80053630,0x800543a8,"[""entry_sp"", 0]",null,null,false
+auto_static_80055528,0x80055528,0x8005581c,"[""entry_sp"", 0]","[""absolute"", 0]",null,false
+parse_muf,0x80055f20,0x80056478,"[""entry_sp"", 0]",null,null,false
+auto_trap_8005647c,0x8005647c,0x80056a60,"[""entry_sp"", 0]",null,null,false
+auto_leaf_80057144,0x80057144,0x80057338,"[""entry_sp"", 0]",null,null,false
+auto_switch_8005733c,0x8005733c,0x80057a88,"[""entry_sp"", 0]",null,null,false
+recovered_func_80057bd0,0x80057bd0,0x80058cfc,"[""entry_sp"", 0]",null,null,false
+auto_leaf_80059084,0x80059084,0x80059364,"[""entry_sp"", 0]",null,null,false
+auto_func_800596dc,0x800596dc,0x8005a078,"[""entry_sp"", 0]",null,null,false
+auto_func_8005a27c,0x8005a27c,0x8005a5e4,"[""entry_sp"", 0]",null,null,false
+auto_func_8005a5e8,0x8005a5e8,0x8005a8a0,"[""entry_sp"", 0]",null,null,false
+auto_func_8005a8a4,0x8005a8a4,0x8005b058,"[""entry_sp"", 0]",null,null,false
+auto_trap_8005b05c,0x8005b05c,0x8005b714,"[""entry_sp"", 0]",null,null,false
+auto_func_8005b9d8,0x8005b9d8,0x8005bdd0,"[""entry_sp"", 0]",null,null,false
+auto_func_8005be58,0x8005be58,0x8005c1cc,"[""entry_sp"", 0]",null,null,false
+auto_static_8005c1d0,0x8005c1d0,0x8005c4c8,"[""entry_sp"", 0]",null,null,false
+auto_func_8005c4cc,0x8005c4cc,0x8005c7bc,"[""entry_sp"", 0]",null,null,false
+auto_func_8005c7c0,0x8005c7c0,0x8005d128,"[""entry_sp"", 0]",null,null,false
+auto_func_8005d12c,0x8005d12c,0x8005d538,"[""entry_sp"", 0]",null,null,false
+auto_switch_8005d53c,0x8005d53c,0x8005db14,"[""entry_sp"", 0]",null,null,false
+xbuild_8005defc,0x8005defc,0x8005e03c,"[""entry_sp"", 0]",null,null,false
+recovered_func_8005e444,0x8005e444,0x8005f16c,"[""entry_sp"", 0]",null,null,false
+xbuild_8005fb0c,0x8005fb0c,0x8005fca0,"[""entry_sp"", 0]",null,null,false
+auto_trap_8006039c,0x8006039c,0x80060ad0,"[""entry_sp"", 0]",null,null,false
+auto_trap_80060e74,0x80060e74,0x800617f0,"[""entry_sp"", 0]",null,null,false
+auto_trap_800617f4,0x800617f4,0x80061d48,"[""entry_sp"", 0]",null,null,false
+auto_large_80061ffc,0x80061ffc,0x80062480,"[""entry_sp"", 0]",null,null,false
+auto_trap_80062484,0x80062484,0x80062d74,"[""entry_sp"", 0]",null,null,false
+auto_trap_80062e08,0x80062e08,0x80063240,"[""entry_sp"", 0]",null,null,false
+auto_trap_80063244,0x80063244,0x800637e0,"[""entry_sp"", 0]",null,null,false
+auto_trap_800638d0,0x800638d0,0x80063f40,"[""entry_sp"", 0]",null,null,false
+xbuild_80064358,0x80064358,0x8006463c,"[""entry_sp"", 0]",null,null,false
+auto_func_8006476c,0x8006476c,0x80064be4,"[""entry_sp"", 0]",null,null,false
+auto_func_80065300,0x80065300,0x800658f8,"[""entry_sp"", 0]","[""absolute"", 2148537544]",null,false
+render_room_draw_order,0x80065980,0x800660b4,"[""entry_sp"", 0]",null,null,false
+load_level_map,0x800660b8,0x80066570,"[""entry_sp"", 0]",null,null,false
+xbuild_80066574,0x80066574,0x80066d94,"[""entry_sp"", 0]",null,null,false
+xbuild_80066d98,0x80066d98,0x8006750c,"[""entry_sp"", 0]",null,null,false
+auto_func_800692e4,0x800692e4,0x800696e4,"[""entry_sp"", 0]",null,null,false
+auto_func_8006ae08,0x8006ae08,0x8006b0c4,"[""entry_sp"", 0]",null,null,false
+auto_func_8006b0c8,0x8006b0c8,0x8006b54c,"[""entry_sp"", 0]",null,null,false
+auto_func_8006bbd8,0x8006bbd8,0x8006c1d4,"[""entry_sp"", 0]",null,null,false
+libapi_setsp,0x8006c9b0,0x8006c9b8,"[""arg0"", 0]","[""entry_sp"", 0]",null,false
+libapi_getsp,0x8006ca70,0x8006ca74,"[""entry_sp"", 0]","[""entry_sp"", 0]",null,false
+patch_pad,0x8006d2dc,0x8006d340,"[""entry_sp"", 0]",null,null,false
+SendPAD,0x8006d354,0x8006d378,"[""entry_sp"", 0]",null,null,false
+send_pad,0x8006d37c,0x8006d3f4,"[""entry_sp"", 0]",null,null,false
+remove_ChgclrPAD,0x8006d414,0x8006d46c,"[""entry_sp"", 0]",null,null,false
+initgeom,0x8006e2b4,0x8006e330,"[""entry_sp"", 0]",null,"[""absolute"", 1073741824]",false
+xbuild_8006e33c,0x8006e33c,0x8006e444,"[""entry_sp"", 0]","[""arg2"", 0]",null,false
+auto_unusual_8006e44c,0x8006e44c,0x8006e484,"[""entry_sp"", 0]",null,null,false
+auto_unusual_8006e44c,0x8006e44c,0x8006e4e8,"[""entry_sp"", 0]",null,null,false
+auto_unusual_8006e4ec,0x8006e4ec,0x8006e520,"[""entry_sp"", 0]",null,null,false
+auto_unusual_8006e4ec,0x8006e4ec,0x8006e588,"[""entry_sp"", 0]",null,null,false
+xbuild_8006e58c,0x8006e58c,0x8006e694,"[""entry_sp"", 0]","[""arg0"", 0]",null,false
+xbuild_8006e6cc,0x8006e6cc,0x8006e6f8,"[""entry_sp"", 0]",null,null,false
+xbuild_8006e6fc,0x8006e6fc,0x8006e728,"[""entry_sp"", 0]",null,null,false
+xbuild_8006e72c,0x8006e72c,0x8006e748,"[""entry_sp"", 0]",null,null,false
+setvertex0,0x8006e74c,0x8006e758,"[""entry_sp"", 0]",null,null,false
+setvertex1,0x8006e75c,0x8006e768,"[""entry_sp"", 0]",null,null,false
+setvertex2,0x8006e76c,0x8006e778,"[""entry_sp"", 0]",null,null,false
+setvertextri,0x8006e77c,0x8006e798,"[""entry_sp"", 0]",null,null,false
+setrgbfifo,0x8006e79c,0x8006e7ac,"[""entry_sp"", 0]",null,null,false
+setir123,0x8006e7b0,0x8006e7c0,"[""entry_sp"", 0]",null,null,false
+setir0,0x8006e7c4,0x8006e7cc,"[""entry_sp"", 0]",null,null,false
+setszfifo3,0x8006e7d0,0x8006e7e0,"[""entry_sp"", 0]",null,null,false
+setszfifo4,0x8006e7e4,0x8006e7f8,"[""entry_sp"", 0]",null,null,false
+setsxsyfifo,0x8006e7fc,0x8006e80c,"[""entry_sp"", 0]",null,null,false
+setrii,0x8006e810,0x8006e820,"[""entry_sp"", 0]",null,null,false
+setmac123,0x8006e824,0x8006e834,"[""entry_sp"", 0]",null,null,false
+setdata32,0x8006e838,0x8006e840,"[""entry_sp"", 0]",null,null,false
+setdqa,0x8006e844,0x8006e84c,"[""entry_sp"", 0]",null,null,false
+setdqb,0x8006e850,0x8006e858,"[""entry_sp"", 0]",null,null,false
+xbuild_8006e85c,0x8006e85c,0x8006e878,"[""entry_sp"", 0]",null,null,false
+set_geom_offset,0x8006e87c,0x8006e890,"[""entry_sp"", 0]",null,null,false
+set_geom_screen,0x8006e89c,0x8006e8a4,"[""entry_sp"", 0]",null,null,false
+rotmatrix,0x8006e8a8,0x8006eb34,"[""entry_sp"", 0]","[""arg1"", 0]",null,false
+rotmatrixyxz,0x8006eb38,0x8006edc4,"[""entry_sp"", 0]","[""arg1"", 0]",null,false
+patch_gte,0x8006edc8,0x8006ee30,"[""entry_sp"", 0]",null,null,false
+putdispenv,0x8007059c,0x80070a40,"[""entry_sp"", 0]","[""arg0"", 0]",null,false
+auto_static_800781e4,0x800781e4,0x80078608,"[""entry_sp"", 0]",null,null,false
+CdGetToc2,0x80081818,0x80081a38,"[""entry_sp"", 0]",null,null,false
+ExitCard,0x800857f0,0x80085854,"[""entry_sp"", 0]",null,null,false
+xbuild_8009d5b4,0x8009d5b4,0x8009d644,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d670,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d69c,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d6b8,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d6d4,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d6f0,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d70c,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d728,"[""entry_sp"", 0]",null,null,false
+highaddr_math_helper_8009d648,0x8009d648,0x8009d730,"[""entry_sp"", 0]",null,null,false
+auto_func_8009d734,0x8009d734,0x8009d770,null,null,null,false
+auto_func_8009d774,0x8009d774,0x8009d7b0,null,null,null,false
+auto_func_8009d7b4,0x8009d7b4,0x8009d7f0,null,null,null,false
+auto_func_8009d7f4,0x8009d7f4,0x8009d830,null,null,null,false
+auto_func_8009d834,0x8009d834,0x8009d870,null,null,null,false
+auto_func_8009d874,0x8009d874,0x8009d8b0,null,null,null,false
+auto_func_8009d8b4,0x8009d8b4,0x8009d8f0,null,null,null,false
+auto_func_8009d8f4,0x8009d8f4,0x8009d930,null,null,null,false
+auto_unusual_8009d934,0x8009d934,0x8009d99c,null,null,null,false
+highaddr_trampoline_8009d9a0,0x8009d9a0,0x8009d9c0,null,null,null,false
+highaddr_geometry_helper_8009d9d0,0x8009d9d0,0x8009db84,"[""entry_sp"", 0]","[""absolute"", 528482424]",null,false
+xbuild_8009db88,0x8009db88,0x8009dbe4,"[""entry_sp"", 0]","[""absolute"", 528482424]",null,false
+highaddr_shared_entries_8009dbe8,0x8009dbe8,0x8009dc34,"[""entry_sp"", 24]",null,null,false
+highaddr_shared_entries_8009dbe8,0x8009dbe8,0x8009dcc8,"[""entry_sp"", 24]",null,null,false
+highaddr_shared_entries_8009dbe8,0x8009dbe8,0x8009de28,"[""entry_sp"", 24]",null,null,false
+highaddr_shared_entries_8009dbe8,0x8009dbe8,0x8009e3e8,"[""entry_sp"", 24]",null,null,false

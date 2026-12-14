@@ -1,0 +1,44 @@
+Unchanged: 1755
+Modified: 20
+Added: 16 (including this report)
+Removed: 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/player_preferences.h
+new/qs_audio.h
+src/audio.c
+src/cdrom.c
+src/controls.c
+src/controls.h
+src/disc.c
+src/disc.h
+src/frontend.c
+src/pc_menu.c
+src/pc_menu.h
+src/pc_options.h
+src/runtime.c
+tests/test_menu_layout.c
+tests/test_r71_gaussian.c
+tests/test_r72_preferences.c
+
+Added:
+new/generated/micro_0.c
+new/generated/micro_1.c
+new/generated/micro_2.c
+new/generated/micro_3.c
+new/generated/micro_dispatch.c
+new/generated/stamp
+reports/R73_RELEASE_NOTES.md
+reports/r73_binary_sha256.txt
+reports/r73_clang_build.txt
+reports/r73_clang_help.txt
+reports/r73_clang_tests.txt
+reports/r73_gcc_build.txt
+reports/r73_gcc_help.txt
+reports/r73_gcc_tests.txt
+reports/r73_source_integrity.txt
+tests/test_r73_voice.c

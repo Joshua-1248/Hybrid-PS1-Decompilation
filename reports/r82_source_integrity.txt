@@ -1,0 +1,37 @@
+Unchanged 1889
+Modified 10
+Added 19
+Removed 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/geometry_cracks.h
+new/geometry_provenance.h
+src/gpu.c
+src/gte.c
+src/runtime.c
+
+Added:
+decomp_drafts/screen_clipped_ft4_8002fd7c.c
+new/geometry_projection.h
+reports/R82_RELEASE_NOTES.md
+reports/r82_binary_sha256.txt
+reports/r82_clang_baseline-build.txt
+reports/r82_clang_baseline.txt
+reports/r82_clang_final-build.txt
+reports/r82_clang_final-tests.txt
+reports/r82_clang_safety-build.txt
+reports/r82_clang_safety.txt
+reports/r82_gcc_baseline-build.txt
+reports/r82_gcc_baseline.txt
+reports/r82_gcc_final-build.txt
+reports/r82_gcc_final-tests.txt
+reports/r82_gcc_safety-build.txt
+reports/r82_gcc_safety.txt
+reports/r82_source_integrity.txt
+tests/test_r82_cracks.c
+tests/test_r82_decomp.c

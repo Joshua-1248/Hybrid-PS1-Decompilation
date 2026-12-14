@@ -1,0 +1,112 @@
+/* Unverified M2C draft; not matching C. */
+s32 ecd_render_vertical_primitive(void *arg0, s8 arg1, s8 arg2, s8 arg3) {
+    s16 sp0;
+    s16 sp2;
+    s16 sp4;
+    s16 sp8;
+    s16 spA;
+    s16 spC;
+    u16 sp10;
+    u16 sp18;
+    s32 sp20;
+    s16 temp_a1;
+    s16 temp_v0;
+    s16 temp_v0_2;
+    s32 var_t2;
+    s32 var_v0;
+    u16 temp_v1;
+    u32 temp_t1;
+    u32 temp_t1_2;
+    u32 temp_t1_3;
+    u32 temp_t1_4;
+    void *temp_a0;
+    void *temp_a0_2;
+    void *temp_a0_3;
+    void *temp_a0_4;
+
+    var_v0 = (u32) *(u32 *)0x8009E888 < (u32) *(u32 *)0x8009E860;
+    if (var_v0 != 0) {
+        temp_a1 = arg0->unk56;
+        temp_v0 = arg0->unk14 - *(u16 *)0x8009E8C4;
+        sp8 = temp_v0;
+        sp0 = temp_v0;
+        temp_v0_2 = arg0->unk16 - *(u16 *)0x8009E8CA;
+        spC = temp_v0_2;
+        sp4 = temp_v0_2;
+        temp_v1 = *(u16 *)0x8009E8C6;
+        sp2 = arg0->unk18 - temp_v1;
+        spA = (arg0->unk18 - temp_a1) - temp_v1;
+        M2C_ERROR(/* unknown instruction: lwc2 $0, ($sp) */);
+        M2C_ERROR(/* unknown instruction: lwc2 $1, 0x4($sp) */);
+        M2C_ERROR(/* unknown instruction: swc2 $14, ($v0) */);
+        M2C_ERROR(/* unknown instruction: swc2 $19, ($v0) */);
+        var_v0 = (s32) &sp8;
+        if (sp20 >= 0x51) {
+            M2C_ERROR(/* unknown instruction: lwc2 $0, ($v0) */);
+            M2C_ERROR(/* unknown instruction: lwc2 $1, 0x4($v0) */);
+            M2C_ERROR(/* unknown instruction: swc2 $14, ($v0) */);
+            var_t2 = 1;
+            if (temp_a1 != 0) {
+                var_t2 = (s32) (arg0->unk1C * (sp12 - sp1A)) / temp_a1;
+            }
+            temp_t1 = *(void *)0x8009E888;
+            *(void *)0x8009E888 = (u32) (temp_t1 + 0x10);
+            temp_t1->unk3 = 3;
+            temp_t1->unk7 = 0x40;
+            temp_t1->unk8 = (s16) (sp10 - var_t2);
+            temp_t1->unkA = (u16) sp12;
+            temp_t1->unkC = (s16) (sp10 + var_t2);
+            temp_t1->unk4 = arg1;
+            temp_t1->unk5 = arg2;
+            temp_t1->unk6 = arg3;
+            temp_a0 = *(void **)0x8009E78C;
+            temp_t1->unkE = (u16) sp12;
+            temp_t1->unk0 = (s32) ((temp_t1->unk0 & 0xFF000000) | (temp_a0->unk80 & 0xFFFFFF));
+            temp_t1_2 = *(void *)0x8009E888;
+            temp_a0->unk80 = (s32) ((temp_a0->unk80 & 0xFF000000) | (temp_t1 & 0xFFFFFF));
+            *(void *)0x8009E888 = (u32) (temp_t1_2 + 0x10);
+            temp_t1_2->unk3 = 3;
+            temp_t1_2->unk7 = 0x40;
+            temp_t1_2->unk8 = (s16) (sp18 - var_t2);
+            temp_t1_2->unkA = (u16) sp1A;
+            temp_t1_2->unkC = (s16) (sp18 + var_t2);
+            temp_t1_2->unkE = (u16) sp1A;
+            temp_t1_2->unk4 = arg1;
+            temp_t1_2->unk5 = arg2;
+            temp_t1_2->unk6 = arg3;
+            temp_a0_2 = *(void *)0x8009E78C;
+            temp_t1_2->unk0 = (s32) ((temp_t1_2->unk0 & 0xFF000000) | (temp_a0_2->unk80 & 0xFFFFFF));
+            temp_t1_3 = *(void *)0x8009E888;
+            temp_a0_2->unk80 = (s32) ((temp_a0_2->unk80 & 0xFF000000) | (temp_t1_2 & 0xFFFFFF));
+            *(void *)0x8009E888 = (u32) (temp_t1_3 + 0x10);
+            temp_t1_3->unk3 = 3;
+            temp_t1_3->unk7 = 0x40;
+            temp_t1_3->unk8 = (s16) (sp10 - var_t2);
+            temp_t1_3->unkA = (u16) sp12;
+            temp_t1_3->unkC = (s16) (sp18 - var_t2);
+            temp_t1_3->unk4 = arg1;
+            temp_t1_3->unk5 = arg2;
+            temp_t1_3->unk6 = arg3;
+            temp_a0_3 = *(void *)0x8009E78C;
+            temp_t1_3->unkE = (u16) sp1A;
+            temp_t1_3->unk0 = (s32) ((temp_t1_3->unk0 & 0xFF000000) | (temp_a0_3->unk80 & 0xFFFFFF));
+            temp_t1_4 = *(void *)0x8009E888;
+            temp_a0_3->unk80 = (s32) ((temp_a0_3->unk80 & 0xFF000000) | (temp_t1_3 & 0xFFFFFF));
+            *(void *)0x8009E888 = (u32) (temp_t1_4 + 0x10);
+            temp_t1_4->unk3 = 3;
+            temp_t1_4->unk7 = 0x40;
+            temp_t1_4->unk8 = (s16) (sp10 + var_t2);
+            temp_t1_4->unkA = (u16) sp12;
+            temp_t1_4->unkC = (s16) (sp18 + var_t2);
+            temp_t1_4->unk4 = arg1;
+            temp_t1_4->unk5 = arg2;
+            temp_t1_4->unk6 = arg3;
+            temp_a0_4 = *(void *)0x8009E78C;
+            temp_t1_4->unkE = (u16) sp1A;
+            temp_t1_4->unk0 = (s32) ((temp_t1_4->unk0 & 0xFF000000) | (temp_a0_4->unk80 & 0xFFFFFF));
+            var_v0 = (temp_a0_4->unk80 & 0xFF000000) | (temp_t1_4 & 0xFFFFFF);
+            temp_a0_4->unk80 = var_v0;
+        }
+    }
+    return var_v0;
+}

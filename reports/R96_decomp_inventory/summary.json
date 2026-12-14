@@ -1,0 +1,25 @@
+{
+  "retail_exe_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "layout_intervals": 3974,
+  "historical_bytes": {
+    "data": 366863,
+    "align": 2394,
+    "asm": 229364,
+    "c": 229424,
+    "reserve": 1395
+  },
+  "historical_sections": {
+    "data": 1627,
+    "align": 961,
+    "asm": 256,
+    "c": 1126,
+    "reserve": 4
+  },
+  "historical_matching_c_percent": 50.006538967889306,
+  "staged_complete_sections": 16,
+  "staged_original_asm_bytes": 11168,
+  "unstaged_historical_asm_sections": 240,
+  "unstaged_historical_asm_bytes": 218196,
+  "new_matching_promotions": 0,
+  "scope": "Updated from R95 retained authenticated layout inventory and R96 tested semantic draft; no new private EXE authentication or compiler rebuild. ASM includes special assembly routines."
+}

@@ -1,0 +1,236 @@
+=== test_r89_model_policy ===
+128 actual model face emissions across independent options: 0 incorrect vertex tags
+16 original face emissions: disabling crack fix hides all saved repair-only tags PASS
+=== test_r89_oversize_quad ===
+2688 partial-tag oversized quad cases: 0 inconsistent images
+=== test_r88_vertex_cache ===
+48 repeated-frame collision cases, 0 inconsistent images; 180 noncanonical SXY quad cases, 0 inconsistent images
+Four-way exact-address collision, partial overwrite, wrong word and expiry checks PASS
+=== test_r88_gte_depth ===
+262144 depth/UNR projection cases, 0 mismatches
+65536 AVSZ3/4 depth ordering cases PASS
+1024 MVMVA discarded far-color MAC cases, 0 mismatches
+=== test_gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+=== test_r87_gte_mac ===
+1536 signed MAC/IR boundary cases, 0 mismatches
+=== test_r87_quad_consistency ===
+2688 partial-tag quad cases, 0 inconsistent renders
+=== test_r74_distance ===
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+=== test_r75_fog ===
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS
+=== test_r86_model_tags ===
+original model projection + F4 writer micro=0 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=0 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=0 fix=1 saturated=0 tags=4 pixels=14926/59698
+original model projection + F4 writer micro=0 fix=1 saturated=1 tags=4 pixels=26240/104960
+original model projection + F4 writer micro=1 fix=0 saturated=0 tags=0 pixels=14400/57600
+original model projection + F4 writer micro=1 fix=0 saturated=1 tags=0 pixels=0/0
+original model projection + F4 writer micro=1 fix=1 saturated=0 tags=4 pixels=14926/59698
+original model projection + F4 writer micro=1 fix=1 saturated=1 tags=4 pixels=26240/104960
+32 original F3/F4/G3/G4/FT3/FT4/GT3/GT4 face emissions preserve packet coordinates and correct tags
+252 exact-site model copy checks: raw-word identity, freshness, option, source/destination, IRQ and unrelated writer rejection PASS
+new model clears stale tail tags PASS
+=== test_r87_model_near ===
+micro=0 fix=0 pattern=0 face=0 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=0 face=1 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=0 face=2 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=0 face=3 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=0 face=4 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=0 face=5 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=0 face=6 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=0 face=7 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=1 face=0 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=1 face=1 special=0 pixels=8000/31760
+micro=0 fix=0 pattern=1 face=2 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=1 face=3 special=0 pixels=8000/31760
+micro=0 fix=0 pattern=1 face=4 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=1 face=5 special=0 pixels=8000/31760
+micro=0 fix=0 pattern=1 face=6 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=1 face=7 special=0 pixels=8000/31760
+micro=0 fix=0 pattern=2 face=0 special=0 pixels=25599/101441
+micro=0 fix=0 pattern=2 face=1 special=0 pixels=50721/202884
+micro=0 fix=0 pattern=2 face=2 special=0 pixels=25599/101441
+micro=0 fix=0 pattern=2 face=3 special=0 pixels=50721/202884
+micro=0 fix=0 pattern=2 face=4 special=0 pixels=25599/101441
+micro=0 fix=0 pattern=2 face=5 special=0 pixels=50721/202884
+micro=0 fix=0 pattern=2 face=6 special=0 pixels=25599/101441
+micro=0 fix=0 pattern=2 face=7 special=0 pixels=50721/202884
+micro=0 fix=0 pattern=3 face=0 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=3 face=1 special=0 pixels=3200/12800
+micro=0 fix=0 pattern=3 face=2 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=3 face=3 special=0 pixels=3200/12800
+micro=0 fix=0 pattern=3 face=4 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=3 face=5 special=0 pixels=3200/12800
+micro=0 fix=0 pattern=3 face=6 special=0 pixels=1640/6400
+micro=0 fix=0 pattern=3 face=7 special=0 pixels=3200/12800
+micro=0 fix=0 pattern=4 face=0 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=4 face=1 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=4 face=2 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=4 face=3 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=4 face=4 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=4 face=5 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=4 face=6 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=4 face=7 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=5 face=0 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=5 face=1 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=5 face=2 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=5 face=3 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=5 face=4 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=5 face=5 special=0 pixels=19949/79600
+micro=0 fix=0 pattern=5 face=6 special=0 pixels=15969/63600
+micro=0 fix=0 pattern=5 face=7 special=0 pixels=19949/79600
+micro=0 fix=1 pattern=0 face=0 special=2 pixels=5387/21340
+micro=0 fix=1 pattern=0 face=1 special=2 pixels=9839/39126
+micro=0 fix=1 pattern=0 face=2 special=2 pixels=5387/21340
+micro=0 fix=1 pattern=0 face=3 special=2 pixels=9839/39126
+micro=0 fix=1 pattern=0 face=4 special=2 pixels=5387/21340
+micro=0 fix=1 pattern=0 face=5 special=2 pixels=9839/39126
+micro=0 fix=1 pattern=0 face=6 special=2 pixels=5387/21340
+micro=0 fix=1 pattern=0 face=7 special=2 pixels=9839/39126
+micro=0 fix=1 pattern=1 face=0 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=1 face=1 special=1 pixels=12006/47889
+micro=0 fix=1 pattern=1 face=2 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=1 face=3 special=1 pixels=12006/47889
+micro=0 fix=1 pattern=1 face=4 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=1 face=5 special=1 pixels=12006/47889
+micro=0 fix=1 pattern=1 face=6 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=1 face=7 special=1 pixels=12006/47889
+micro=0 fix=1 pattern=2 face=0 special=3 pixels=0/0
+micro=0 fix=1 pattern=2 face=1 special=4 pixels=0/0
+micro=0 fix=1 pattern=2 face=2 special=3 pixels=0/0
+micro=0 fix=1 pattern=2 face=3 special=4 pixels=0/0
+micro=0 fix=1 pattern=2 face=4 special=3 pixels=0/0
+micro=0 fix=1 pattern=2 face=5 special=4 pixels=0/0
+micro=0 fix=1 pattern=2 face=6 special=3 pixels=0/0
+micro=0 fix=1 pattern=2 face=7 special=4 pixels=0/0
+micro=0 fix=1 pattern=3 face=0 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=3 face=1 special=0 pixels=3445/13778
+micro=0 fix=1 pattern=3 face=2 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=3 face=3 special=0 pixels=3445/13778
+micro=0 fix=1 pattern=3 face=4 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=3 face=5 special=0 pixels=3445/13778
+micro=0 fix=1 pattern=3 face=6 special=0 pixels=1892/7396
+micro=0 fix=1 pattern=3 face=7 special=0 pixels=3445/13778
+micro=0 fix=1 pattern=4 face=0 special=2 pixels=11057/43960
+micro=0 fix=1 pattern=4 face=1 special=2 pixels=15930/63489
+micro=0 fix=1 pattern=4 face=2 special=2 pixels=11057/43960
+micro=0 fix=1 pattern=4 face=3 special=2 pixels=15930/63489
+micro=0 fix=1 pattern=4 face=4 special=2 pixels=11057/43960
+micro=0 fix=1 pattern=4 face=5 special=2 pixels=15930/63489
+micro=0 fix=1 pattern=4 face=6 special=2 pixels=11057/43960
+micro=0 fix=1 pattern=4 face=7 special=2 pixels=15930/63489
+micro=0 fix=1 pattern=5 face=0 special=2 pixels=7624/30257
+micro=0 fix=1 pattern=5 face=1 special=2 pixels=12479/49684
+micro=0 fix=1 pattern=5 face=2 special=2 pixels=7624/30257
+micro=0 fix=1 pattern=5 face=3 special=2 pixels=12479/49684
+micro=0 fix=1 pattern=5 face=4 special=2 pixels=7624/30257
+micro=0 fix=1 pattern=5 face=5 special=2 pixels=12479/49684
+micro=0 fix=1 pattern=5 face=6 special=2 pixels=7624/30257
+micro=0 fix=1 pattern=5 face=7 special=2 pixels=12479/49684
+micro=1 fix=0 pattern=0 face=0 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=0 face=1 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=0 face=2 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=0 face=3 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=0 face=4 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=0 face=5 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=0 face=6 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=0 face=7 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=1 face=0 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=1 face=1 special=0 pixels=8000/31760
+micro=1 fix=0 pattern=1 face=2 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=1 face=3 special=0 pixels=8000/31760
+micro=1 fix=0 pattern=1 face=4 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=1 face=5 special=0 pixels=8000/31760
+micro=1 fix=0 pattern=1 face=6 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=1 face=7 special=0 pixels=8000/31760
+micro=1 fix=0 pattern=2 face=0 special=0 pixels=25599/101441
+micro=1 fix=0 pattern=2 face=1 special=0 pixels=50721/202884
+micro=1 fix=0 pattern=2 face=2 special=0 pixels=25599/101441
+micro=1 fix=0 pattern=2 face=3 special=0 pixels=50721/202884
+micro=1 fix=0 pattern=2 face=4 special=0 pixels=25599/101441
+micro=1 fix=0 pattern=2 face=5 special=0 pixels=50721/202884
+micro=1 fix=0 pattern=2 face=6 special=0 pixels=25599/101441
+micro=1 fix=0 pattern=2 face=7 special=0 pixels=50721/202884
+micro=1 fix=0 pattern=3 face=0 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=3 face=1 special=0 pixels=3200/12800
+micro=1 fix=0 pattern=3 face=2 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=3 face=3 special=0 pixels=3200/12800
+micro=1 fix=0 pattern=3 face=4 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=3 face=5 special=0 pixels=3200/12800
+micro=1 fix=0 pattern=3 face=6 special=0 pixels=1640/6400
+micro=1 fix=0 pattern=3 face=7 special=0 pixels=3200/12800
+micro=1 fix=0 pattern=4 face=0 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=4 face=1 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=4 face=2 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=4 face=3 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=4 face=4 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=4 face=5 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=4 face=6 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=4 face=7 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=5 face=0 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=5 face=1 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=5 face=2 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=5 face=3 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=5 face=4 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=5 face=5 special=0 pixels=19949/79600
+micro=1 fix=0 pattern=5 face=6 special=0 pixels=15969/63600
+micro=1 fix=0 pattern=5 face=7 special=0 pixels=19949/79600
+micro=1 fix=1 pattern=0 face=0 special=2 pixels=5387/21340
+micro=1 fix=1 pattern=0 face=1 special=2 pixels=9839/39126
+micro=1 fix=1 pattern=0 face=2 special=2 pixels=5387/21340
+micro=1 fix=1 pattern=0 face=3 special=2 pixels=9839/39126
+micro=1 fix=1 pattern=0 face=4 special=2 pixels=5387/21340
+micro=1 fix=1 pattern=0 face=5 special=2 pixels=9839/39126
+micro=1 fix=1 pattern=0 face=6 special=2 pixels=5387/21340
+micro=1 fix=1 pattern=0 face=7 special=2 pixels=9839/39126
+micro=1 fix=1 pattern=1 face=0 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=1 face=1 special=1 pixels=12006/47889
+micro=1 fix=1 pattern=1 face=2 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=1 face=3 special=1 pixels=12006/47889
+micro=1 fix=1 pattern=1 face=4 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=1 face=5 special=1 pixels=12006/47889
+micro=1 fix=1 pattern=1 face=6 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=1 face=7 special=1 pixels=12006/47889
+micro=1 fix=1 pattern=2 face=0 special=3 pixels=0/0
+micro=1 fix=1 pattern=2 face=1 special=4 pixels=0/0
+micro=1 fix=1 pattern=2 face=2 special=3 pixels=0/0
+micro=1 fix=1 pattern=2 face=3 special=4 pixels=0/0
+micro=1 fix=1 pattern=2 face=4 special=3 pixels=0/0
+micro=1 fix=1 pattern=2 face=5 special=4 pixels=0/0
+micro=1 fix=1 pattern=2 face=6 special=3 pixels=0/0
+micro=1 fix=1 pattern=2 face=7 special=4 pixels=0/0
+micro=1 fix=1 pattern=3 face=0 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=3 face=1 special=0 pixels=3445/13778
+micro=1 fix=1 pattern=3 face=2 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=3 face=3 special=0 pixels=3445/13778
+micro=1 fix=1 pattern=3 face=4 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=3 face=5 special=0 pixels=3445/13778
+micro=1 fix=1 pattern=3 face=6 special=0 pixels=1892/7396
+micro=1 fix=1 pattern=3 face=7 special=0 pixels=3445/13778
+micro=1 fix=1 pattern=4 face=0 special=2 pixels=11057/43960
+micro=1 fix=1 pattern=4 face=1 special=2 pixels=15930/63489
+micro=1 fix=1 pattern=4 face=2 special=2 pixels=11057/43960
+micro=1 fix=1 pattern=4 face=3 special=2 pixels=15930/63489
+micro=1 fix=1 pattern=4 face=4 special=2 pixels=11057/43960
+micro=1 fix=1 pattern=4 face=5 special=2 pixels=15930/63489
+micro=1 fix=1 pattern=4 face=6 special=2 pixels=11057/43960
+micro=1 fix=1 pattern=4 face=7 special=2 pixels=15930/63489
+micro=1 fix=1 pattern=5 face=0 special=2 pixels=7624/30257
+micro=1 fix=1 pattern=5 face=1 special=2 pixels=12479/49684
+micro=1 fix=1 pattern=5 face=2 special=2 pixels=7624/30257
+micro=1 fix=1 pattern=5 face=3 special=2 pixels=12479/49684
+micro=1 fix=1 pattern=5 face=4 special=2 pixels=7624/30257
+micro=1 fix=1 pattern=5 face=5 special=2 pixels=12479/49684
+micro=1 fix=1 pattern=5 face=6 special=2 pixels=7624/30257
+micro=1 fix=1 pattern=5 face=7 special=2 pixels=12479/49684
+12 original GT3/GT4 texture-zero/STP/opaque cases PASS
+6 stale/incomplete model metadata cases PASS
+192 model near-plane emission cases complete
+=== test_r87_model_cull ===

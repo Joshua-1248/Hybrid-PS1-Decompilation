@@ -1,0 +1,26 @@
+{
+  "name": "setdata32",
+  "size": 12,
+  "status": "exact",
+  "target": "setdata32",
+  "target_address": "0x8006e838",
+  "candidate_address": "0x8006e838",
+  "address_correct": true,
+  "expected_bytes": 12,
+  "candidate_bytes": 12,
+  "expected_sha256": "e9189e5454ae227c211de6f62fe1f2602ca0d3e8b81e2524c511ba5d4085ec02",
+  "candidate_sha256": "e9189e5454ae227c211de6f62fe1f2602ca0d3e8b81e2524c511ba5d4085ec02",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "048888d2d68591851e12e478ef394415ee83c1d50df45f52126d7ba0c272407a",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

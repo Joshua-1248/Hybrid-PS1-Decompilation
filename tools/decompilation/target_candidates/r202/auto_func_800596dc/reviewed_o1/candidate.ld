@@ -1,0 +1,22 @@
+auto_func_8001d658 = 0x8001d658;
+auto_func_80044acc = 0x80044acc;
+auto_func_80046328 = 0x80046328;
+auto_func_80046c08 = 0x80046c08;
+auto_func_800488d8 = 0x800488d8;
+auto_func_80048c94 = 0x80048c94;
+auto_func_800595b8 = 0x800595b8;
+auto_func_8005b754 = 0x8005b754;
+auto_func_8005b9d8 = 0x8005b9d8;
+auto_func_8006849c = 0x8006849c;
+func_80046bcc = 0x80046bcc;
+gpu_set_material_draw_mode = 0x80047598;
+muf_loader = 0x800471b8;
+split_80047238 = 0x80047238;
+xbuild_8001d204 = 0x8001d204;
+xbuild_8001d5c0 = 0x8001d5c0;
+xbuild_80046d44 = 0x80046d40;
+xbuild_80046dcc = 0x80046dc8;
+xbuild_80047448 = 0x80047448;
+xbuild_800474f0 = 0x800474f0;
+xbuild_80047638 = 0x80047634;
+SECTIONS { .text 0x800596dc : SUBALIGN(4) { *(.text.auto_func_800596dc) *(.text .text.*) } }

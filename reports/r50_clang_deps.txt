@@ -1,0 +1,8 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+20000 layouts, 2623438 mapped texture rows PASS
+pass=0 narrow=0 120 frame/VRAM hashes, omitted=0 draws=0 upload=0 elapsed=0.936
+pass=1 narrow=0 120 frame/VRAM hashes, omitted=0 draws=0 upload=6103040 elapsed=1.066
+pass=1 narrow=1 120 frame/VRAM hashes, omitted=1720 draws=120 upload=1278464 elapsed=1.011

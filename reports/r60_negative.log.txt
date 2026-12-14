@@ -1,0 +1,12 @@
+In file included from tests/../src/audio.c:15,
+                 from tests/test_r60_audio_timing.c:3:
+new/xa_decode.h: In function 'xa_decode_sample':
+new/xa_decode.h:18:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   18 |  if(value>32767)value=32767;if(value<-32768)value=-32768;
+      |  ^~
+new/xa_decode.h:18:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   18 |  if(value>32767)value=32767;if(value<-32768)value=-32768;
+      |                             ^~
+Disc: ISO9660 synthesised from /tmp/hybrid-r60-rAHK3v/game (0 files, 1 directories, 177 data sectors, 0 audio tracks)
+test_r60_audio_timing: tests/test_r60_audio_timing.c:17: main: Assertion `frames==1024&&audible==1024&&S.cd_read==S.cd_write' failed.
+bash: line 32:  9968 Aborted                 ( ulimit -c 0; build/gcc/test_r60_audio_timing )

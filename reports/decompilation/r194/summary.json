@@ -1,0 +1,48 @@
+{
+  "revision": "R194",
+  "previous_inventory": {
+    "c_ranges": 1143,
+    "asm_ranges": 239,
+    "c_bytes": 233336,
+    "asm_bytes": 225452,
+    "code_bytes": 458788,
+    "percent": 50.85922038065512
+  },
+  "inventory": {
+    "c_ranges": 1144,
+    "asm_ranges": 238,
+    "c_bytes": 233836,
+    "asm_bytes": 224952,
+    "code_bytes": 458788,
+    "percent": 50.968203178810256
+  },
+  "new_functions": [
+    [
+      "gpu_project_emit_line_f2",
+      500
+    ]
+  ],
+  "trial_count": 59,
+  "status_counts": {
+    "nonmatching": 57,
+    "exact": 2
+  },
+  "independent_recompilations": 1,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "remaining_candidates": [
+    {
+      "name": "SendPAD",
+      "remaining_aligned_instruction_edits": 2
+    },
+    {
+      "name": "auto_func_8001fda4",
+      "retail_size": 496,
+      "compiled_size": 500,
+      "remaining_aligned_instruction_edits": 32,
+      "scope": "unverified draft, no semantic test or promotion"
+    }
+  ]
+}

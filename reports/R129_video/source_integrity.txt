@@ -1,0 +1,52 @@
+Unchanged: 3102
+Modified: 13
+New (including this report): 33
+Removed: 0
+Modified files:
+Makefile
+README.md
+RELEASE_COMPLIANCE.md
+SOURCE_PROVENANCE.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+src/audio.c
+src/cdrom.c
+src/main.c
+src/platform.c
+src/runtime.c
+src/runtime.h
+tools/generate.py
+New files:
+new/runtime_dispatch_guard.h
+reports/R129_RELEASE_NOTES.md
+reports/R129_video/binary_sha256.txt
+reports/R129_video/clang_boot.log
+reports/R129_video/clang_code_guard.log
+reports/R129_video/clang_retail_off.log
+reports/R129_video/clang_retail_on.log
+reports/R129_video/clang_retail_pair.log
+reports/R129_video/clang_test_clock.log
+reports/R129_video/clang_test_devices.log
+reports/R129_video/clang_test_r121_full_model.log
+reports/R129_video/clang_test_r128_memory.log
+reports/R129_video/clang_test_r60_audio_timing.log
+reports/R129_video/clang_test_r67_cdda_timing.log
+reports/R129_video/clang_timing_compare.log
+reports/R129_video/gcc_boot.log
+reports/R129_video/gcc_code_guard.log
+reports/R129_video/gcc_retail_off.log
+reports/R129_video/gcc_retail_on.log
+reports/R129_video/gcc_retail_pair.log
+reports/R129_video/gcc_test_clock.log
+reports/R129_video/gcc_test_devices.log
+reports/R129_video/gcc_test_r121_full_model.log
+reports/R129_video/gcc_test_r128_memory.log
+reports/R129_video/gcc_test_r60_audio_timing.log
+reports/R129_video/gcc_test_r67_cdda_timing.log
+reports/R129_video/gcc_timing_compare.log
+reports/R129_video/generation.log
+reports/R129_video/retail_verification.json
+tests/reference/code_ranges_r128.c
+tests/test_r129_code_guard.c
+tests/test_r129_timing.c
+reports/R129_video/source_integrity.txt

@@ -1,0 +1,26 @@
+{
+  "name": "setszfifo4",
+  "size": 24,
+  "status": "exact",
+  "target": "setszfifo4",
+  "target_address": "0x8006e7e4",
+  "candidate_address": "0x8006e7e4",
+  "address_correct": true,
+  "expected_bytes": 24,
+  "candidate_bytes": 24,
+  "expected_sha256": "72d848610c07f57d296c6b6b120efcfab9a91cee5d935a03dd4f2f11bde50ef6",
+  "candidate_sha256": "72d848610c07f57d296c6b6b120efcfab9a91cee5d935a03dd4f2f11bde50ef6",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "6395d6de2ca778bc76ea5310ac89b00f9759aaabc57c35eaf710e3c0aad18235",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

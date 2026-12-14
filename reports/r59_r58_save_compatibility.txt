@@ -1,0 +1,16 @@
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quicksave saved
+Frames presented: 86 in 1.54 s (55.73 fps), guest vblanks 86, audio samples 63201
+Host phase audit: frames=86 guest_frames=86 guest_ms=559.813 extraction_ms=1.202 presentation_ms=314.896 pacing_ms=556.175 (totals; guest includes GPU readbacks)
+
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quickload restored [/tmp/hybrid-r59-input-wefp6vd8/controls.cfg.quicksave]
+Quickload restored [/tmp/hybrid-r59-input-wefp6vd8/controls.cfg.quicksave]
+Frames presented: 114 in 2.07 s (55.12 fps), guest vblanks 73, audio samples 53647
+Host phase audit: frames=114 guest_frames=101 guest_ms=604.570 extraction_ms=3.292 presentation_ms=653.753 pacing_ms=636.074 (totals; guest includes GPU readbacks)
+
+modern SDL Quickload PASS, including menu release gate and repeated loads

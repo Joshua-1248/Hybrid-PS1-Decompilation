@@ -1,0 +1,8 @@
+R32 source archive compared with R33 working tree.
+Unchanged R32 source/build-input files verified against prior compiled R32 tree: 70
+Changed R32 members (before documentation and binary refresh):
+Makefile
+new/renderer_sdl.h
+src/frontend.c
+src/gpu.c
+Original reference/ and tools/ files unchanged. GPU and frontend host bridge hooks are the only pre-existing C files changed.

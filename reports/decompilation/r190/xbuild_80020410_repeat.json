@@ -1,0 +1,26 @@
+{
+  "name": "xbuild_80020410",
+  "variant": "recheck_edge",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 480,
+  "target": "xbuild_80020410",
+  "target_address": "0x80020410",
+  "candidate_address": "0x80020410",
+  "address_correct": true,
+  "expected_bytes": 480,
+  "candidate_bytes": 480,
+  "expected_sha256": "04aca6184a132a2e11090c2494a8114c05260657fed465351d0f4f935a0ea6ca",
+  "candidate_sha256": "04aca6184a132a2e11090c2494a8114c05260657fed465351d0f4f935a0ea6ca",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "16be8cc5da451c51bcfb048b40a2f9c643122de0c9babf98f395bab9e27c3f55",
+  "maspsx_small_data": 0
+}

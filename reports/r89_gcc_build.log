@@ -1,0 +1,8 @@
+In file included from src/runtime.c:11:
+new/player_modifiers.h: In function 'pc_modern_map':
+new/player_modifiers.h:33:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |   ^~
+new/player_modifiers.h:33:22: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |                      ^~

@@ -1,0 +1,23 @@
+{
+  "target": "auto_func_8001fda4",
+  "target_address": "0x8001fda4",
+  "candidate_address": "0x8001fda4",
+  "address_correct": true,
+  "expected_bytes": 496,
+  "candidate_bytes": 496,
+  "expected_sha256": "f70a06b76b10238af09207dd1d8a39e2e89fc27e6b8909a420ea14d563d8bb8b",
+  "candidate_sha256": "f70a06b76b10238af09207dd1d8a39e2e89fc27e6b8909a420ea14d563d8bb8b",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "name": "auto_func_8001fda4",
+  "variant": "add111",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 0
+}

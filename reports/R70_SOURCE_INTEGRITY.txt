@@ -1,0 +1,35 @@
+Baseline: Hybrid_PC_R69_COMPLETE_SOURCE_LINUX_GCC_CLANG.zip
+Existing unchanged: 1718
+Modified: 8
+Added: 19
+Removed: 0
+Original reference and generators byte-identical.
+Modified paths:
+README.md
+Makefile
+src/audio.c
+src/main.c
+new/qs_audio.h
+tests/test_reverb.c
+bin/hybrid_pc_gcc
+bin/hybrid_pc_clang
+New paths:
+new/spu_volume.h
+tests/test_r70_volume.c
+reports/R70_AUDIO_ABI.txt
+reports/R70_RELEASE_NOTES.md
+reports/r70_clang_build.log
+reports/r70_clang_cd.log
+reports/r70_clang_fmv.log
+reports/r70_clang_help.log
+reports/r70_clang_regress.log
+reports/r70_clang_retail.log
+reports/r70_clang_unit.log
+reports/r70_gcc_build.log
+reports/r70_gcc_cd.log
+reports/r70_gcc_fmv.log
+reports/r70_gcc_help.log
+reports/r70_gcc_regress.log
+reports/r70_gcc_retail.log
+reports/r70_gcc_unit.log
+reports/R70_SOURCE_INTEGRITY.txt

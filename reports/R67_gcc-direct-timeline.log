@@ -1,0 +1,134 @@
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+CD cmd 0a params @39214772
+Audio trace: CD flush frames=0 step=39214464
+CD cmd 0c params @39287752
+Audio trace: KON voice=0 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=1 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=2 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=3 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=4 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=5 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=6 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=7 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=8 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=9 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=10 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=11 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=12 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=13 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=14 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=15 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=16 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=17 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=18 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=19 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=20 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=21 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=22 step=47681280 addr=01000 pitch=3fff
+Audio trace: KON voice=23 step=47681280 addr=01000 pitch=3fff
+Audio trace: KOFF voice=16 step=47690496
+Audio trace: KOFF voice=17 step=47690496
+Audio trace: KOFF voice=18 step=47690496
+Audio trace: KOFF voice=19 step=47690496
+Audio trace: KOFF voice=20 step=47690496
+Audio trace: KOFF voice=21 step=47690496
+Audio trace: KOFF voice=22 step=47690496
+Audio trace: KOFF voice=23 step=47690496
+CD cmd 0e params a0 @47697091
+CD cmd 02 params 00 02 16 @80122393
+CD cmd 06 params @80135844
+Audio trace: CD flush frames=0 step=80135808
+CD cmd 09 params @80374645
+Audio trace: CD flush frames=0 step=80374272
+CD cmd 02 params 00 02 18 @80417741
+CD cmd 06 params @80431226
+Audio trace: CD flush frames=0 step=80431104
+CD cmd 09 params @80670027
+Audio trace: CD flush frames=0 step=80669952
+CD cmd 02 params 00 02 44 @80713079
+CD cmd 06 params @80726530
+Audio trace: CD flush frames=0 step=80726400
+CD cmd 09 params @80965331
+Audio trace: CD flush frames=0 step=80965248
+CD cmd 02 params 07 42 14 @81008390
+CD cmd 06 params @81021597
+Audio trace: CD flush frames=0 step=81021312
+CD cmd 02 params 06 04 33 @81285171
+CD cmd 06 params @81298378
+Audio trace: CD flush frames=0 step=81298176
+CD cmd 02 params 06 04 42 @82152175
+CD cmd 06 params @82165380
+Audio trace: CD flush frames=0 step=82165248
+CD cmd 02 params 00 02 43 @82426522
+CD cmd 09 params @82439837
+Audio trace: CD flush frames=0 step=82439808
+CD cmd 06 params @82483186
+Audio trace: CD flush frames=0 step=82482816
+CD cmd 09 params @82721989
+Audio trace: CD flush frames=0 step=82721664
+CD cmd 02 params 05 56 74 @82765063
+CD cmd 06 params @82778268
+Audio trace: CD flush frames=0 step=82778112
+CD cmd 02 params 05 54 62 @85050447
+CD cmd 06 params @85063652
+Audio trace: CD flush frames=0 step=85063296
+CD cmd 02 params 00 02 51 @103601765
+CD cmd 09 params @103615080
+Audio trace: CD flush frames=0 step=103614720
+CD cmd 06 params @103658400
+Audio trace: CD flush frames=0 step=103658112
+CD cmd 09 params @103897203
+Audio trace: CD flush frames=0 step=103896960
+CD cmd 02 params 00 02 53 @103940249
+CD cmd 06 params @103953698
+Audio trace: CD flush frames=0 step=103953408
+CD cmd 09 params @104192501
+Audio trace: CD flush frames=0 step=104192256
+CD cmd 02 params 00 02 50 @104235600
+CD cmd 06 params @104249049
+Audio trace: CD flush frames=0 step=104248704
+CD cmd 09 params @104487855
+Audio trace: CD flush frames=0 step=104487552
+CD cmd 02 params 00 02 52 @104533123
+CD cmd 06 params @104546572
+Audio trace: CD flush frames=0 step=104546304
+CD cmd 09 params @104785375
+Audio trace: CD flush frames=0 step=104785152
+CD cmd 02 params 00 02 30 @104828435
+CD cmd 06 params @104841886
+Audio trace: CD flush frames=0 step=104841600
+CD cmd 09 params @105080689
+Audio trace: CD flush frames=0 step=105080448
+Hybrid Version 5.877, dated 97/10/20
+CD cmd 02 params 00 02 44 @105123768
+CD cmd 06 params @105137276
+Audio trace: CD flush frames=0 step=105136896
+CD cmd 09 params @105376079
+Audio trace: CD flush frames=0 step=105375744
+CD cmd 02 params 09 55 33 @105419109
+CD cmd 06 params @105432314
+Audio trace: CD flush frames=0 step=105432192
+CD cmd 02 params 07 46 50 @108948341
+CD cmd 06 params @108961546
+Audio trace: CD flush frames=0 step=108961536
+CD cmd 02 params 07 42 18 @126136869
+CD cmd 06 params @126150074
+Audio trace: CD flush frames=0 step=126149760
+CD cmd 0e params 07 @126392791
+CD cmd 0c params @126406579
+CD cmd 02 params 11 39 00 @126420140
+CD cmd 03 params @126433567
+CDDA Play track 02 LBA 52341
+Audio trace: CD flush frames=0 step=126433536
+First intro marker: submitted sample 330167 (7.486780 seconds), guest step 127008829, frame 450, SPUCNT c081, CD backlog 3, marker hits 585
+Two-second follow-up: intro markers 88200, first marker unchanged yes, queue backlog 3

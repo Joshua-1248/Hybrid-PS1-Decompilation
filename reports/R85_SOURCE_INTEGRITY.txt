@@ -1,0 +1,32 @@
+Unchanged: 1940
+Modified: 7
+Added (including this report): 17
+Removed: 0
+
+Modified files:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/geometry_near_clip.h
+src/runtime.c
+
+Added files:
+decomp_drafts/room_render_gte_setup_8002f7f4.c
+reports/R85_RELEASE_NOTES.md
+reports/R85_SOURCE_INTEGRITY.txt
+reports/r85_binary_sha256.txt
+reports/r85_clang_decomp.log
+reports/r85_clang_direct.log
+reports/r85_clang_help.log
+reports/r85_clang_reg.log
+reports/r85_clang_reg_build.log
+reports/r85_gcc_decomp.log
+reports/r85_gcc_direct.log
+reports/r85_gcc_help.log
+reports/r85_gcc_reg.log
+reports/r85_gcc_reg_build.log
+reports/r85_r84_baseline.log
+tests/test_r85_decomp.c
+tests/test_r85_direct_near.c

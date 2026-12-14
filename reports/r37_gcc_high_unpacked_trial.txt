@@ -1,0 +1,27 @@
+CPU enhanced GP0 sequence hashes 112 PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL enhanced GP0 sequence hashes 112 PASS
+enhanced gpu=188 checks=36 failures=0 bytes=185213952
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+mixed enhanced/CPU fallback: exact full frame and VRAM PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle parity mismatch at 15,9; retaining CPU enhanced rasterizer.
+corrupted first enhanced result: CPU oracle preserved PASS
+CPU color=0 rep=0 frames=20 fps=100.636 ms=9.937 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=1 frames=20 fps=105.717 ms=9.459 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=2 frames=20 fps=103.223 ms=9.688 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 median 103.223 FPS 9.688 ms
+CPU color=1 rep=0 frames=20 fps=70.304 ms=14.224 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=1 frames=20 fps=84.796 ms=11.793 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=2 frames=20 fps=85.344 ms=11.717 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 median 84.796 FPS 11.793 ms
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL color=0 rep=0 frames=20 fps=46.189 ms=21.650 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=1 frames=20 fps=39.954 ms=25.029 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=2 frames=20 fps=40.234 ms=24.855 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 median 40.234 FPS 24.855 ms
+GL color=1 rep=0 frames=20 fps=34.422 ms=29.051 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=1 frames=20 fps=36.537 ms=27.369 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=2 frames=20 fps=43.042 ms=23.233 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 median 36.537 FPS 27.369 ms
+enhanced benchmark commits=1092 checks=12 failures=0 bytes=912840192

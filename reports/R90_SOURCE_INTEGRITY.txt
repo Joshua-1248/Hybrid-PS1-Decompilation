@@ -1,0 +1,35 @@
+Unchanged R89 files: 2037
+Changed: 8
+Added: 19
+Removed: 0
+
+Changed files:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/micro_ops.h
+src/main.c
+src/runtime.c
+
+Added files:
+new/geometry_ecd_tags.h
+tests/test_r90_ecd_tags.c
+tests/test_r90_decomp.c
+decomp_drafts/ecd_ft4_packet_tail_8002cc00.c
+reports/r90_clang_build.log
+reports/r90_clang_decomp.log
+reports/r90_clang_ecd.log
+reports/r90_clang_help.log
+reports/r90_clang_replay.log
+reports/r90_clang_test.log
+reports/r90_gcc_build.log
+reports/r90_gcc_decomp.log
+reports/r90_gcc_ecd.log
+reports/r90_gcc_help.log
+reports/r90_gcc_replay.log
+reports/r90_gcc_test.log
+reports/r90_r89_ecd_baseline.log
+reports/R90_RELEASE_NOTES.md
+reports/R90_SOURCE_INTEGRITY.txt

@@ -1,0 +1,39 @@
+{
+  "function": "split_80033dd0",
+  "profile": "O2",
+  "flags": [
+    "-O2"
+  ],
+  "repeat": false,
+  "source_sha256": "474fe9e40b7e423f6091420d097c1d0f6092116b9f16c2c39d46d29d244a2471",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "stage": "compare",
+  "preprocessed_sha256": "22fbcf29efc1f2ff6e4e3f8ac3625d750b761698a152c4b9e119762fc8288f5c",
+  "cc1_returncode": 0,
+  "assembly_sha256": "e842c99b496bd71da4359df2fb706bc36d35d6ccd8d4ec490f60843e6667a34d",
+  "backend": "Clang integrated assembler (experimental)",
+  "maspsx_sha256": "7c165d0fd32768b9e9d4ffc6f8cb685721135b2ee275545c5b49c65c9352fd23",
+  "aspsx_version": "2.86",
+  "g": 8,
+  "function_address": "0x80033dd0",
+  "function_size": 580,
+  "function_sha256": "09a1bce06254222e87f6a65b790b30143e51afcb0d3fc732493474c3820f4c5d",
+  "symbol_map": {
+    "room_lookup": 2147893392,
+    "entity_initialize": 2147618892,
+    "entity_free_count": 2148132296
+  },
+  "target": "split_80033dd0",
+  "target_address": "0x80033dd0",
+  "candidate_address": "0x80033dd0",
+  "address_correct": true,
+  "expected_bytes": 432,
+  "candidate_bytes": 580,
+  "expected_sha256": "67c6e9a75382d689bb969e2ab8583f1d5064f5fd6a9517b5d5827ae7df709fe5",
+  "candidate_sha256": "09a1bce06254222e87f6a65b790b30143e51afcb0d3fc732493474c3820f4c5d",
+  "exact_bytes_at_address": false,
+  "positional_word_distance": 142,
+  "aligned_edit_word_count": 138,
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "different"
+}

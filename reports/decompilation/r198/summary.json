@@ -1,0 +1,68 @@
+{
+  "revision": "R198",
+  "baseline": "R197",
+  "baseline_sha256": "a302fdfa0e9f8c03e4ae519ff567610867ec073a7fd5fb66f927d8dbc20f2471",
+  "matching_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "new_exact_functions": 0,
+  "attempts": 32,
+  "counts": {
+    "nonmatching": 32
+  },
+  "drafts": [
+    {
+      "name": "auto_func_8001a514",
+      "source": "tools/decompilation/target_candidates/r198/auto_func_8001a514/fixed6/auto_func_8001a514.c",
+      "expected_bytes": 596,
+      "candidate_bytes": 592,
+      "aligned_edit_word_count": 50,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "auto_static_80055528",
+      "source": "tools/decompilation/target_candidates/r198/auto_static_80055528/v4/auto_static_80055528.c",
+      "expected_bytes": 760,
+      "candidate_bytes": 784,
+      "aligned_edit_word_count": 107,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    },
+    {
+      "name": "auto_trap_80021fdc",
+      "source": "tools/decompilation/target_candidates/r198/auto_trap_80021fdc/base/auto_trap_80021fdc.c",
+      "expected_bytes": 640,
+      "candidate_bytes": 608,
+      "aligned_edit_word_count": 142,
+      "status": "nonmatching",
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0
+    }
+  ],
+  "draft_retail_bytes": 1996,
+  "inventory_filter": "ASM ranges not found by exact function filename in dedicated target candidates (excluding mass-generated R187/R188 drafts), c89_render_candidates, or decomp_drafts; not proof that all past research never addressed them",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "behavioral_validation": false,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173"
+}

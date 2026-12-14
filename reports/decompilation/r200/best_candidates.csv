@@ -1,0 +1,13 @@
+name,source,expected_bytes,candidate_bytes,aligned_edit_word_count,flags,maspsx_small_data,target_address,status,description,variant
+CdGetToc2,tools/decompilation/target_candidates/r200/CdGetToc2/target10/CdGetToc2.c,548,548,14,"['-O2', '-G0']",0,0x80081818,nonmatching,CD table of contents and track addresses,target10
+auto_func_80023bcc,tools/decompilation/target_candidates/r200/auto_func_80023bcc/symbol_o2/auto_func_80023bcc.c,1196,1204,193,"['-O2', '-G0']",0,0x80023bcc,nonmatching,Gameplay reset and per-type resource allocation,symbol_o2
+auto_func_80049984,tools/decompilation/target_candidates/r200/auto_func_80049984/symbol_o2/auto_func_80049984.c,960,928,157,"['-O2', '-G0']",0,0x80049984,nonmatching,Two-choice menu and controller input,symbol_o2
+auto_func_80049d44,tools/decompilation/target_candidates/r200/auto_func_80049d44/symbol_o2/auto_func_80049d44.c,1164,1180,167,"['-O2', '-G0']",0,0x80049d44,nonmatching,Eight-row menu and option adjustment,symbol_o2
+auto_func_8004b1ac,tools/decompilation/target_candidates/r200/auto_func_8004b1ac/nv_o2/auto_func_8004b1ac.c,1012,980,167,"['-O2', '-G0']",0,0x8004b1ac,nonmatching,Eleven-row menu and selection state,nv_o2
+auto_func_80052668,tools/decompilation/target_candidates/r200/auto_func_80052668/symbol_o2/auto_func_80052668.c,920,928,74,"['-O2', '-G0']",0,0x80052668,nonmatching,Memory-card load menu and error flow,symbol_o2
+auto_func_8005a27c,tools/decompilation/target_candidates/r200/auto_func_8005a27c/nv_o1/auto_func_8005a27c.c,876,852,76,"['-O1', '-G0']",0,0x8005a27c,nonmatching,Scrolling wide-text display,nv_o1
+auto_func_8005c4cc,tools/decompilation/target_candidates/r200/auto_func_8005c4cc/nv_o2/auto_func_8005c4cc.c,756,736,112,"['-O2', '-G0']",0,0x8005c4cc,nonmatching,Numbered scrollable text display,nv_o2
+auto_func_8005d12c,tools/decompilation/target_candidates/r200/auto_func_8005d12c/symbol_o2/auto_func_8005d12c.c,1040,1052,115,"['-O2', '-G0']",0,0x8005d12c,nonmatching,Timed menu and inactivity handling,symbol_o2
+auto_func_800692e4,tools/decompilation/target_candidates/r200/auto_func_800692e4/symbol_o2/auto_func_800692e4.c,1028,1052,85,"['-O2', '-G0']",0,0x800692e4,nonmatching,Sound/sequence slot allocation and initialization,symbol_o2
+auto_large_80061ffc,tools/decompilation/target_candidates/r200/auto_large_80061ffc/nv_o2/auto_large_80061ffc.c,1160,1236,308,"['-O2', '-G0']",0,0x80061ffc,nonmatching,Fixed-point quadrilateral edge intersection,nv_o2
+xbuild_8001b448,tools/decompilation/target_candidates/r200/xbuild_8001b448/o2/xbuild_8001b448.c,684,648,100,"['-O2', '-G0']",0,0x8001b448,nonmatching,Memory-card directory and icon/header listing,o2

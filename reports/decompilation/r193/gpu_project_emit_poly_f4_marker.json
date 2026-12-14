@@ -1,0 +1,28 @@
+{
+  "name": "gpu_project_emit_poly_f4_marker",
+  "variant": "markc25",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 364,
+  "target": "gpu_project_emit_poly_f4_marker",
+  "target_address": "0x8002fa1c",
+  "candidate_address": "0x8002fa1c",
+  "address_correct": true,
+  "expected_bytes": 364,
+  "candidate_bytes": 364,
+  "expected_sha256": "5cc819d971a20a667e14cb2c5f5986d2b708802b9d527dcbb543f3ba387d6d6d",
+  "candidate_sha256": "5cc819d971a20a667e14cb2c5f5986d2b708802b9d527dcbb543f3ba387d6d6d",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "5ae8703d1fe149a55afd1f2333ef75e32b1397ad5646156904de278247502cf2",
+  "maspsx_small_data": 0,
+  "source": "reference/matching_c/gpu_project_emit_poly_f4_marker.c",
+  "independent_recompilation_exact": true
+}

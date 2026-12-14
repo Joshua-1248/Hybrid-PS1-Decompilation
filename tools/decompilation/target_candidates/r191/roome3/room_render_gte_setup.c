@@ -1,0 +1,31 @@
+typedef unsigned U;
+typedef unsigned short H;
+extern int pitch;
+extern H yaw;
+extern int focal; extern int geom_screen __asm__("5440($gp)");
+extern U matrix_view[],matrix_yaw[];
+extern void rotmatrix(short *,U *),set_translation(U *,int *),setfognear(int,int),setbackcolor(int,int,int);
+void room_render_gte_setup(void) {
+ struct { short angle[4]; int translation[3]; int pad; } f;
+ register U *view __asm__("$17");
+ register U *ym __asm__("$18");
+ register int *tr __asm__("$16");
+ register U a __asm__("$12"),b __asm__("$13"),c __asm__("$14");
+ register int d __asm__("$5"); register int x __asm__("$3"); register int y __asm__("$2");
+ view=matrix_view; x=pitch; y=yaw; f.angle[2]=0; y=-y; __asm__ volatile("" : "=r"(y):"0"(y)); f.angle[0]=x; f.angle[1]=y; rotmatrix(f.angle,view);
+ ym=matrix_yaw; f.angle[0]=0; f.angle[2]=0; f.angle[1]=-yaw;
+ rotmatrix(f.angle,ym);
+ tr=f.translation; tr[0]=0; tr[1]=0; tr[2]=0;
+ set_translation(view,tr); set_translation(ym,tr);
+ __asm__ volatile("" : "=r"(view):"0"(view)); a=view[0]; b=view[1];
+ __asm__ volatile(".word 0x48cc0000\n\t.word 0x48cd0800" ::"r"(a),"r"(b):"memory");
+ a=view[2]; b=view[3]; c=view[4];
+ __asm__ volatile(".word 0x48cc1000\n\t.word 0x48cd1800\n\t.word 0x48ce2000" ::"r"(a),"r"(b),"r"(c):"memory");
+ a=view[5]; b=view[6];
+ __asm__ volatile(".word 0x48cc2800" ::"r"(a),"r"(b):"memory");
+ c=view[7];
+ __asm__ volatile(".word 0x48cd3000\n\t.word 0x48ce3800" ::"r"(b),"r"(c):"memory");
+ d=focal;geom_screen=d;
+ __asm__ volatile(".word 0x48c5d000" ::"r"(d):"memory");
+ setfognear(1000,d);setbackcolor(0,0,0);
+}

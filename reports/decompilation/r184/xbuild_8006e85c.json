@@ -1,0 +1,25 @@
+{
+  "target": "xbuild_8006e85c",
+  "target_address": "0x8006e85c",
+  "candidate_address": "0x8006e85c",
+  "address_correct": true,
+  "expected_bytes": 32,
+  "candidate_bytes": 32,
+  "expected_sha256": "7c5febbc8fceb4e4b3065c8276416832651867316006f05c53e0a20b893d522d",
+  "candidate_sha256": "7c5febbc8fceb4e4b3065c8276416832651867316006f05c53e0a20b893d522d",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "source_sha256": "4bb625c54194da343df1657350068369968dc6c2768dc1babaaddcf34beac813",
+  "compiler_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_version": "2.86",
+  "g": 8,
+  "classification": "exact C with GTE hardware intrinsics"
+}

@@ -1,0 +1,6 @@
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+window resolution: independent subpixel triangle coverage, 2D rectangle and exact output dimensions PASS
+GTE projection, RAM tag invalidation, DMA polygon metadata, perspective texture sampling and geometry precision PASS
+Classic/Modern independent binding, persistent renderer options and native action mask override PASS
+native target lock suppression and hostile-only native damage PASS
+full noclip: native sector lookup, void fallback and valid sector transition PASS

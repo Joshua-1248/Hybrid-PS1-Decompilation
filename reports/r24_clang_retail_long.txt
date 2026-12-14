@@ -1,0 +1,714 @@
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc audio track 02: LBA 52342, 1127 sectors
+Disc audio track 03: LBA 53619, 1128 sectors
+Disc audio track 04: LBA 54897, 1129 sectors
+Disc audio track 05: LBA 56176, 1130 sectors
+Disc audio track 06: LBA 57456, 1131 sectors
+Disc: ISO9660 synthesised from /tmp/r24retail/bin/game (494 files, 29 directories, 52192 data sectors, 5 audio tracks)
+CD cmd 01 params @39201581
+CD INT3 len 1 first 02 enable 1f imask 00d @39214081
+CD cmd 0a params @39214772
+CD INT3 len 1 first 02 enable 07 imask 00d @39227272
+CD INT2 len 1 first 02 enable 07 imask 00d @39287273
+CD cmd 0c params @39287752
+CD INT3 len 1 first 02 enable 07 imask 00d @39300252
+CD cmd 0e params a0 @47697099
+CD INT3 len 1 first 02 enable 07 imask 00d @47709599
+CD cmd 02 params 00 02 16 @80122401
+CD INT3 len 1 first 02 enable 07 imask 04d @80134909
+CD cmd 06 params @80135852
+CD INT3 len 1 first 22 enable 07 imask 04d @80148355
+CD INT1 len 1 first 22 enable 07 imask 04d @80373750
+CD cmd 09 params @80374653
+CD INT3 len 1 first 22 enable 07 imask 04d @80387159
+CD INT2 len 1 first 02 enable 07 imask 04d @80417155
+CD cmd 02 params 00 02 18 @80417749
+CD INT3 len 1 first 02 enable 07 imask 04d @80430249
+CD cmd 06 params @80431234
+CD INT3 len 1 first 22 enable 07 imask 04d @80443737
+CD INT1 len 1 first 22 enable 07 imask 04d @80669132
+CD cmd 09 params @80670035
+CD INT3 len 1 first 22 enable 07 imask 04d @80682536
+CD INT2 len 1 first 02 enable 07 imask 04d @80712541
+CD cmd 02 params 00 02 44 @80713087
+CD INT3 len 1 first 02 enable 07 imask 04d @80725595
+CD cmd 06 params @80726538
+CD INT3 len 1 first 22 enable 07 imask 04d @80739041
+CD INT1 len 1 first 22 enable 07 imask 04d @80964436
+CD cmd 09 params @80965339
+CD INT3 len 1 first 22 enable 07 imask 04d @80977842
+CD INT2 len 1 first 02 enable 07 imask 04d @81007840
+CD cmd 02 params 07 42 15 @81008398
+CD INT3 len 1 first 02 enable 07 imask 04d @81020906
+CD cmd 06 params @81021605
+CD INT3 len 1 first 22 enable 07 imask 04d @81034113
+CD INT1 len 1 first 22 enable 07 imask 04d @81259504
+CD cmd 02 params 06 04 34 @81285179
+CD INT3 len 1 first 22 enable 07 imask 04d @81297687
+CD cmd 06 params @81298386
+CD INT3 len 1 first 22 enable 07 imask 04d @81310886
+CD INT1 len 1 first 22 enable 07 imask 04d @81536283
+CD INT1 len 1 first 22 enable 07 imask 04d @81649185
+CD INT1 len 1 first 22 enable 07 imask 04d @81762081
+CD INT1 len 1 first 22 enable 07 imask 04d @81874980
+CD INT1 len 1 first 22 enable 07 imask 04d @81987879
+CD INT1 len 1 first 22 enable 07 imask 04d @82100777
+CD cmd 02 params 06 04 43 @82152183
+CD INT3 len 1 first 22 enable 07 imask 04d @82164689
+CD cmd 06 params @82165388
+CD INT3 len 1 first 22 enable 07 imask 04d @82177888
+CD INT1 len 1 first 22 enable 07 imask 04d @82403290
+CD cmd 02 params 00 02 43 @82426530
+CD INT3 len 1 first 22 enable 07 imask 04d @82439036
+CD cmd 09 params @82439845
+CD INT3 len 1 first 22 enable 07 imask 04d @82452351
+CD INT2 len 1 first 02 enable 07 imask 04d @82482347
+CD cmd 06 params @82483194
+CD INT3 len 1 first 22 enable 07 imask 04d @82495695
+CD INT1 len 1 first 22 enable 07 imask 04d @82721094
+CD cmd 09 params @82721997
+CD INT3 len 1 first 22 enable 07 imask 04d @82734498
+CD INT2 len 1 first 02 enable 07 imask 04d @82764498
+CD cmd 02 params 05 57 00 @82765071
+CD INT3 len 1 first 02 enable 07 imask 04d @82777577
+CD cmd 06 params @82778276
+CD INT3 len 1 first 22 enable 07 imask 04d @82790782
+CD INT1 len 1 first 22 enable 07 imask 04d @83016172
+CD INT1 len 1 first 22 enable 07 imask 04d @83129068
+CD INT1 len 1 first 22 enable 07 imask 04d @83241964
+CD INT1 len 1 first 22 enable 07 imask 04d @83354860
+CD INT1 len 1 first 22 enable 07 imask 04d @83467765
+CD INT1 len 1 first 22 enable 07 imask 04d @83580666
+CD INT1 len 1 first 22 enable 07 imask 04d @83693566
+CD INT1 len 1 first 22 enable 07 imask 04d @83806462
+CD INT1 len 1 first 22 enable 07 imask 04d @83919362
+CD INT1 len 1 first 22 enable 07 imask 04d @84032258
+CD INT1 len 1 first 22 enable 07 imask 04d @84145162
+CD INT1 len 1 first 22 enable 07 imask 04d @84258065
+CD INT1 len 1 first 22 enable 07 imask 04d @84370963
+CD INT1 len 1 first 22 enable 07 imask 04d @84483861
+CD INT1 len 1 first 22 enable 07 imask 04d @84596757
+CD INT1 len 1 first 22 enable 07 imask 04d @84709653
+CD INT1 len 1 first 22 enable 07 imask 04d @84822549
+CD INT1 len 1 first 22 enable 07 imask 04d @84935445
+CD INT1 len 1 first 22 enable 07 imask 04d @85048341
+CD cmd 02 params 05 54 63 @85050597
+CD INT3 len 1 first 22 enable 07 imask 04d @85063103
+CD cmd 06 params @85063802
+CD INT3 len 1 first 22 enable 07 imask 04d @85076308
+CD INT1 len 1 first 22 enable 07 imask 04d @85301698
+CD INT1 len 1 first 22 enable 07 imask 04d @85414594
+CD INT1 len 1 first 22 enable 07 imask 04d @85527491
+CD INT1 len 1 first 22 enable 07 imask 04d @85640388
+CD INT1 len 1 first 22 enable 07 imask 04d @85753285
+CD INT1 len 1 first 22 enable 07 imask 04d @85866186
+CD INT1 len 1 first 22 enable 07 imask 04d @85979087
+CD INT1 len 1 first 22 enable 07 imask 04d @86091989
+CD INT1 len 1 first 22 enable 07 imask 04d @86204887
+CD INT1 len 1 first 22 enable 07 imask 04d @86317783
+CD INT1 len 1 first 22 enable 07 imask 04d @86430686
+CD INT1 len 1 first 22 enable 07 imask 04d @86543584
+CD INT1 len 1 first 22 enable 07 imask 04d @86656485
+CD INT1 len 1 first 22 enable 07 imask 04d @86769386
+CD INT1 len 1 first 22 enable 07 imask 04d @86882282
+CD INT1 len 1 first 22 enable 07 imask 04d @86995179
+CD INT1 len 1 first 22 enable 07 imask 04d @87108078
+CD INT1 len 1 first 22 enable 07 imask 04d @87220988
+CD INT1 len 1 first 22 enable 07 imask 04d @87333890
+CD INT1 len 1 first 22 enable 07 imask 04d @87446791
+CD INT1 len 1 first 22 enable 07 imask 04d @87559689
+CD INT1 len 1 first 22 enable 07 imask 04d @87672590
+CD INT1 len 1 first 22 enable 07 imask 04d @87785486
+CD INT1 len 1 first 22 enable 07 imask 04d @87898383
+CD INT1 len 1 first 22 enable 07 imask 04d @88011280
+CD INT1 len 1 first 22 enable 07 imask 04d @88124181
+CD INT1 len 1 first 22 enable 07 imask 04d @88237082
+CD INT1 len 1 first 22 enable 07 imask 04d @88349980
+CD INT1 len 1 first 22 enable 07 imask 04d @88462877
+CD INT1 len 1 first 22 enable 07 imask 04d @88575774
+CD INT1 len 1 first 22 enable 07 imask 04d @88688673
+CD INT1 len 1 first 22 enable 07 imask 04d @88801573
+CD INT1 len 1 first 22 enable 07 imask 04d @88914477
+CD INT1 len 1 first 22 enable 07 imask 04d @89027379
+CD INT1 len 1 first 22 enable 07 imask 04d @89140280
+CD INT1 len 1 first 22 enable 07 imask 04d @89253178
+CD INT1 len 1 first 22 enable 07 imask 04d @89366079
+CD INT1 len 1 first 22 enable 07 imask 04d @89478980
+CD INT1 len 1 first 22 enable 07 imask 04d @89591877
+CD INT1 len 1 first 22 enable 07 imask 04d @89704778
+CD INT1 len 1 first 22 enable 07 imask 04d @89817679
+CD INT1 len 1 first 22 enable 07 imask 04d @89930575
+CD INT1 len 1 first 22 enable 07 imask 04d @90043473
+CD INT1 len 1 first 22 enable 07 imask 04d @90156372
+CD INT1 len 1 first 22 enable 07 imask 04d @90269270
+CD INT1 len 1 first 22 enable 07 imask 04d @90382168
+CD INT1 len 1 first 22 enable 07 imask 04d @90495067
+CD INT1 len 1 first 22 enable 07 imask 04d @90607969
+CD INT1 len 1 first 22 enable 07 imask 04d @90720867
+CD INT1 len 1 first 22 enable 07 imask 04d @90833764
+CD INT1 len 1 first 22 enable 07 imask 04d @90946663
+CD INT1 len 1 first 22 enable 07 imask 04d @91059560
+CD INT1 len 1 first 22 enable 07 imask 04d @91172456
+CD INT1 len 1 first 22 enable 07 imask 04d @91285353
+CD INT1 len 1 first 22 enable 07 imask 04d @91398250
+CD INT1 len 1 first 22 enable 07 imask 04d @91511151
+CD INT1 len 1 first 22 enable 07 imask 04d @91624052
+CD INT1 len 1 first 22 enable 07 imask 04d @91736950
+CD INT1 len 1 first 22 enable 07 imask 04d @91849847
+CD INT1 len 1 first 22 enable 07 imask 04d @91962744
+CD INT1 len 1 first 22 enable 07 imask 04d @92075643
+CD INT1 len 1 first 22 enable 07 imask 04d @92188543
+CD INT1 len 1 first 22 enable 07 imask 04d @92301440
+CD INT1 len 1 first 22 enable 07 imask 04d @92414342
+CD INT1 len 1 first 22 enable 07 imask 04d @92527243
+CD INT1 len 1 first 22 enable 07 imask 04d @92640141
+CD INT1 len 1 first 22 enable 07 imask 04d @92753042
+CD INT1 len 1 first 22 enable 07 imask 04d @92865940
+CD INT1 len 1 first 22 enable 07 imask 04d @92978841
+CD INT1 len 1 first 22 enable 07 imask 04d @93091738
+CD INT1 len 1 first 22 enable 07 imask 04d @93204639
+CD INT1 len 1 first 22 enable 07 imask 04d @93317540
+CD INT1 len 1 first 22 enable 07 imask 04d @93430439
+CD INT1 len 1 first 22 enable 07 imask 04d @93543336
+CD INT1 len 1 first 22 enable 07 imask 04d @93656233
+CD INT1 len 1 first 22 enable 07 imask 04d @93769129
+CD INT1 len 1 first 22 enable 07 imask 04d @93882026
+CD INT1 len 1 first 22 enable 07 imask 04d @93994935
+CD INT1 len 1 first 22 enable 07 imask 04d @94107837
+CD INT1 len 1 first 22 enable 07 imask 04d @94220738
+CD INT1 len 1 first 22 enable 07 imask 04d @94333636
+CD INT1 len 1 first 22 enable 07 imask 04d @94446537
+CD INT1 len 1 first 22 enable 07 imask 04d @94559436
+CD INT1 len 1 first 22 enable 07 imask 04d @94672337
+CD INT1 len 1 first 22 enable 07 imask 04d @94785234
+CD INT1 len 1 first 22 enable 07 imask 04d @94898135
+CD INT1 len 1 first 22 enable 07 imask 04d @95011036
+CD INT1 len 1 first 22 enable 07 imask 04d @95123937
+CD INT1 len 1 first 22 enable 07 imask 04d @95236838
+CD INT1 len 1 first 22 enable 07 imask 04d @95349734
+CD INT1 len 1 first 22 enable 07 imask 04d @95462631
+CD INT1 len 1 first 22 enable 07 imask 04d @95575530
+CD INT1 len 1 first 22 enable 07 imask 04d @95688433
+CD INT1 len 1 first 22 enable 07 imask 04d @95801335
+CD INT1 len 1 first 22 enable 07 imask 04d @95914236
+CD INT1 len 1 first 22 enable 07 imask 04d @96027134
+CD INT1 len 1 first 22 enable 07 imask 04d @96140035
+CD INT1 len 1 first 22 enable 07 imask 04d @96252931
+CD INT1 len 1 first 22 enable 07 imask 04d @96365828
+CD INT1 len 1 first 22 enable 07 imask 04d @96478728
+CD INT1 len 1 first 22 enable 07 imask 04d @96591627
+CD INT1 len 1 first 22 enable 07 imask 04d @96704524
+CD INT1 len 1 first 22 enable 07 imask 04d @96817425
+CD INT1 len 1 first 22 enable 07 imask 04d @96930323
+CD INT1 len 1 first 22 enable 07 imask 04d @97043224
+CD INT1 len 1 first 22 enable 07 imask 04d @97156125
+CD INT1 len 1 first 22 enable 07 imask 04d @97269021
+CD INT1 len 1 first 22 enable 07 imask 04d @97381930
+CD INT1 len 1 first 22 enable 07 imask 04d @97494826
+CD INT1 len 1 first 22 enable 07 imask 04d @97607723
+CD INT1 len 1 first 22 enable 07 imask 04d @97720624
+CD INT1 len 1 first 22 enable 07 imask 04d @97833525
+CD INT1 len 1 first 22 enable 07 imask 04d @97946423
+CD INT1 len 1 first 22 enable 07 imask 04d @98059324
+CD INT1 len 1 first 22 enable 07 imask 04d @98172224
+CD INT1 len 1 first 22 enable 07 imask 04d @98285122
+CD INT1 len 1 first 22 enable 07 imask 04d @98398023
+CD INT1 len 1 first 22 enable 07 imask 04d @98510925
+CD INT1 len 1 first 22 enable 07 imask 04d @98623821
+CD INT1 len 1 first 22 enable 07 imask 04d @98736718
+CD INT1 len 1 first 22 enable 07 imask 04d @98849617
+CD INT1 len 1 first 22 enable 07 imask 04d @98962515
+CD INT1 len 1 first 22 enable 07 imask 04d @99075411
+CD INT1 len 1 first 22 enable 07 imask 04d @99188307
+CD INT1 len 1 first 22 enable 07 imask 04d @99301204
+CD INT1 len 1 first 22 enable 07 imask 04d @99414105
+CD INT1 len 1 first 22 enable 07 imask 04d @99527006
+CD INT1 len 1 first 22 enable 07 imask 04d @99639905
+CD INT1 len 1 first 22 enable 07 imask 04d @99752806
+CD INT1 len 1 first 22 enable 07 imask 04d @99865706
+CD INT1 len 1 first 22 enable 07 imask 04d @99978604
+CD INT1 len 1 first 22 enable 07 imask 04d @100091505
+CD INT1 len 1 first 22 enable 07 imask 04d @100204406
+CD INT1 len 1 first 22 enable 07 imask 04d @100317302
+CD INT1 len 1 first 22 enable 07 imask 04d @100430199
+CD INT1 len 1 first 22 enable 07 imask 04d @100543098
+CD INT1 len 1 first 22 enable 07 imask 04d @100655996
+CD INT1 len 1 first 22 enable 07 imask 04d @100768893
+CD INT1 len 1 first 22 enable 07 imask 04d @100881789
+CD INT1 len 1 first 22 enable 07 imask 04d @100994686
+CD INT1 len 1 first 22 enable 07 imask 04d @101107583
+CD INT1 len 1 first 22 enable 07 imask 04d @101220479
+CD INT1 len 1 first 22 enable 07 imask 04d @101333375
+CD INT1 len 1 first 22 enable 07 imask 04d @101446277
+CD INT1 len 1 first 22 enable 07 imask 04d @101559178
+CD INT1 len 1 first 22 enable 07 imask 04d @101672076
+CD INT1 len 1 first 22 enable 07 imask 04d @101784977
+CD INT1 len 1 first 22 enable 07 imask 04d @101897876
+CD INT1 len 1 first 22 enable 07 imask 04d @102010777
+CD INT1 len 1 first 22 enable 07 imask 04d @102123674
+CD INT1 len 1 first 22 enable 07 imask 04d @102236575
+CD INT1 len 1 first 22 enable 07 imask 04d @102349476
+CD INT1 len 1 first 22 enable 07 imask 04d @102462373
+CD INT1 len 1 first 22 enable 07 imask 04d @102575274
+CD INT1 len 1 first 22 enable 07 imask 04d @102688175
+CD INT1 len 1 first 22 enable 07 imask 04d @102801078
+CD INT1 len 1 first 22 enable 07 imask 04d @102913974
+CD INT1 len 1 first 22 enable 07 imask 04d @103026871
+CD INT1 len 1 first 22 enable 07 imask 04d @103139773
+CD INT1 len 1 first 22 enable 07 imask 04d @103252674
+CD INT1 len 1 first 22 enable 07 imask 04d @103365572
+CD INT1 len 1 first 22 enable 07 imask 04d @103478473
+CD cmd 13 params @103486230
+CD INT3 len 3 first 22 enable 07 imask 04d @103498731
+CD cmd 14 params 00 @103499746
+CD INT3 len 3 first 22 enable 07 imask 04d @103512254
+CD cmd 14 params 01 @103513257
+CD INT3 len 3 first 22 enable 07 imask 04d @103525757
+CD cmd 14 params 02 @103526802
+CD INT3 len 3 first 22 enable 07 imask 04d @103539310
+CD cmd 14 params 03 @103540313
+CD INT3 len 3 first 22 enable 07 imask 04d @103552815
+CD cmd 14 params 04 @103553834
+CD INT3 len 3 first 22 enable 07 imask 04d @103566342
+CD cmd 14 params 05 @103567345
+CD INT3 len 3 first 22 enable 07 imask 04d @103579853
+CD cmd 14 params 06 @103580856
+CD INT1 len 1 first 22 enable 07 imask 04d @103591370
+CD INT3 len 3 first 22 enable 07 imask 04d @103593357
+CD cmd 02 params 00 02 51 @103601915
+CD INT3 len 1 first 22 enable 07 imask 04d @103614421
+CD cmd 09 params @103615230
+CD INT3 len 1 first 22 enable 07 imask 04d @103627730
+CD INT2 len 1 first 02 enable 07 imask 04d @103657732
+CD cmd 06 params @103658550
+CD INT3 len 1 first 22 enable 07 imask 04d @103671051
+CD INT1 len 1 first 22 enable 07 imask 04d @103896450
+CD cmd 09 params @103897353
+CD INT3 len 1 first 22 enable 07 imask 04d @103909853
+CD INT2 len 1 first 02 enable 07 imask 04d @103939853
+CD cmd 02 params 00 02 53 @103940399
+CD INT3 len 1 first 02 enable 07 imask 04d @103952905
+CD cmd 06 params @103953848
+CD INT3 len 1 first 22 enable 07 imask 04d @103966349
+CD INT1 len 1 first 22 enable 07 imask 04d @104191748
+CD cmd 09 params @104192651
+CD INT3 len 1 first 22 enable 07 imask 04d @104205153
+CD INT2 len 1 first 02 enable 07 imask 04d @104235156
+CD cmd 02 params 00 02 50 @104235750
+CD INT3 len 1 first 02 enable 07 imask 04d @104248256
+CD cmd 06 params @104249199
+CD INT3 len 1 first 22 enable 07 imask 04d @104261700
+CD INT1 len 1 first 22 enable 07 imask 04d @104487095
+CD cmd 09 params @104488005
+CD INT3 len 1 first 22 enable 07 imask 04d @104500507
+CD INT2 len 1 first 02 enable 07 imask 04d @104530506
+CD cmd 02 params 00 02 52 @104533273
+CD INT3 len 1 first 02 enable 07 imask 04d @104545779
+CD cmd 06 params @104546722
+CD INT3 len 1 first 22 enable 07 imask 04d @104559223
+CD INT1 len 1 first 22 enable 07 imask 04d @104784622
+CD cmd 09 params @104785525
+CD INT3 len 1 first 22 enable 07 imask 04d @104798030
+CD INT2 len 1 first 02 enable 07 imask 04d @104828030
+CD cmd 02 params 00 02 30 @104828592
+CD INT3 len 1 first 02 enable 07 imask 04d @104841100
+CD cmd 06 params @104842043
+CD INT3 len 1 first 22 enable 07 imask 04d @104854546
+CD INT1 len 1 first 22 enable 07 imask 04d @105079943
+CD cmd 09 params @105080846
+Hybrid Version 5.877, dated 97/10/20
+CD INT3 len 1 first 22 enable 07 imask 04d @105093349
+CD INT2 len 1 first 02 enable 07 imask 04d @105123346
+CD cmd 02 params 00 02 44 @105123925
+CD INT3 len 1 first 02 enable 07 imask 04d @105136425
+CD cmd 06 params @105137433
+CD INT3 len 1 first 22 enable 07 imask 04d @105149934
+CD INT1 len 1 first 22 enable 07 imask 04d @105375333
+CD cmd 09 params @105376236
+CD INT3 len 1 first 22 enable 07 imask 04d @105388736
+CD INT2 len 1 first 02 enable 07 imask 04d @105418741
+CD cmd 02 params 09 55 34 @105419266
+CD INT3 len 1 first 02 enable 07 imask 04d @105431772
+CD cmd 06 params @105432471
+CD INT3 len 1 first 22 enable 07 imask 04d @105444977
+CD INT1 len 1 first 22 enable 07 imask 04d @105670367
+CD INT1 len 1 first 22 enable 07 imask 04d @105783263
+CD INT1 len 1 first 22 enable 07 imask 04d @105896159
+CD INT1 len 1 first 22 enable 07 imask 04d @106009055
+CD INT1 len 1 first 22 enable 07 imask 04d @106121958
+CD INT1 len 1 first 22 enable 07 imask 04d @106234861
+CD INT1 len 1 first 22 enable 07 imask 04d @106347757
+CD INT1 len 1 first 22 enable 07 imask 04d @106460658
+CD INT1 len 1 first 22 enable 07 imask 04d @106573558
+CD INT1 len 1 first 22 enable 07 imask 04d @106686456
+CD INT1 len 1 first 22 enable 07 imask 04d @106799357
+CD INT1 len 1 first 22 enable 07 imask 04d @106912260
+CD INT1 len 1 first 22 enable 07 imask 04d @107025158
+CD INT1 len 1 first 22 enable 07 imask 04d @107138056
+CD INT1 len 1 first 22 enable 07 imask 04d @107250952
+CD INT1 len 1 first 22 enable 07 imask 04d @107363848
+CD INT1 len 1 first 22 enable 07 imask 04d @107476745
+CD INT1 len 1 first 22 enable 07 imask 04d @107589641
+CD INT1 len 1 first 22 enable 07 imask 04d @107702537
+CD INT1 len 1 first 22 enable 07 imask 04d @107815440
+CD INT1 len 1 first 22 enable 07 imask 04d @107928343
+CD INT1 len 1 first 22 enable 07 imask 04d @108041243
+CD INT1 len 1 first 22 enable 07 imask 04d @108154139
+CD INT1 len 1 first 22 enable 07 imask 04d @108267036
+CD INT1 len 1 first 22 enable 07 imask 04d @108379932
+CD INT1 len 1 first 22 enable 07 imask 04d @108492831
+CD INT1 len 1 first 22 enable 07 imask 04d @108605728
+CD INT1 len 1 first 22 enable 07 imask 04d @108718626
+CD INT1 len 1 first 22 enable 07 imask 04d @108831525
+CD INT1 len 1 first 22 enable 07 imask 04d @108944427
+CD cmd 02 params 07 46 51 @108948498
+CD INT3 len 1 first 22 enable 07 imask 04d @108961004
+CD cmd 06 params @108961703
+CD INT3 len 1 first 22 enable 07 imask 04d @108974209
+CD INT1 len 1 first 22 enable 07 imask 04d @109199599
+CD INT1 len 1 first 22 enable 07 imask 04d @109312497
+CD INT1 len 1 first 22 enable 07 imask 04d @109425393
+CD INT1 len 1 first 22 enable 07 imask 04d @109538289
+CD INT1 len 1 first 22 enable 07 imask 04d @109651185
+CD INT1 len 1 first 22 enable 07 imask 04d @109764088
+CD INT1 len 1 first 22 enable 07 imask 04d @109876991
+CD INT1 len 1 first 22 enable 07 imask 04d @109989891
+CD INT1 len 1 first 22 enable 07 imask 04d @110102787
+CD INT1 len 1 first 22 enable 07 imask 04d @110215686
+CD INT1 len 1 first 22 enable 07 imask 04d @110328582
+CD INT1 len 1 first 22 enable 07 imask 04d @110441478
+CD INT1 len 1 first 22 enable 07 imask 04d @110554374
+CD INT1 len 1 first 22 enable 07 imask 04d @110667270
+CD INT1 len 1 first 22 enable 07 imask 04d @110780167
+CD INT1 len 1 first 22 enable 07 imask 04d @110893063
+CD INT1 len 1 first 22 enable 07 imask 04d @111005960
+CD INT1 len 1 first 22 enable 07 imask 04d @111118857
+CD INT1 len 1 first 22 enable 07 imask 04d @111231758
+CD INT1 len 1 first 22 enable 07 imask 04d @111344660
+CD INT1 len 1 first 22 enable 07 imask 04d @111457558
+CD INT1 len 1 first 22 enable 07 imask 04d @111570455
+CD INT1 len 1 first 22 enable 07 imask 04d @111683352
+CD INT1 len 1 first 22 enable 07 imask 04d @111796251
+CD INT1 len 1 first 22 enable 07 imask 04d @111909148
+CD INT1 len 1 first 22 enable 07 imask 04d @112022047
+CD INT1 len 1 first 22 enable 07 imask 04d @112134946
+CD INT1 len 1 first 22 enable 07 imask 04d @112247844
+CD INT1 len 1 first 22 enable 07 imask 04d @112360747
+CD INT1 len 1 first 22 enable 07 imask 04d @112473643
+CD INT1 len 1 first 22 enable 07 imask 04d @112586546
+CD INT1 len 1 first 22 enable 07 imask 04d @112699448
+CD INT1 len 1 first 22 enable 07 imask 04d @112812349
+CD INT1 len 1 first 22 enable 07 imask 04d @112925247
+CD INT1 len 1 first 22 enable 07 imask 04d @113038143
+CD INT1 len 1 first 22 enable 07 imask 04d @113151040
+CD INT1 len 1 first 22 enable 07 imask 04d @113263941
+CD INT1 len 1 first 22 enable 07 imask 04d @113376838
+CD INT1 len 1 first 22 enable 07 imask 04d @113489739
+CD INT1 len 1 first 22 enable 07 imask 04d @113602640
+CD INT1 len 1 first 22 enable 07 imask 04d @113715538
+CD INT1 len 1 first 22 enable 07 imask 04d @113828435
+CD INT1 len 1 first 22 enable 07 imask 04d @113941332
+CD INT1 len 1 first 22 enable 07 imask 04d @114054236
+CD INT1 len 1 first 22 enable 07 imask 04d @114167133
+CD INT1 len 1 first 22 enable 07 imask 04d @114280029
+CD INT1 len 1 first 22 enable 07 imask 04d @114392931
+CD INT1 len 1 first 22 enable 07 imask 04d @114505832
+CD INT1 len 1 first 22 enable 07 imask 04d @114618730
+CD INT1 len 1 first 22 enable 07 imask 04d @114731631
+CD INT1 len 1 first 22 enable 07 imask 04d @114844532
+CD INT1 len 1 first 22 enable 07 imask 04d @114957429
+CD INT1 len 1 first 22 enable 07 imask 04d @115070330
+CD INT1 len 1 first 22 enable 07 imask 04d @115183231
+CD INT1 len 1 first 22 enable 07 imask 04d @115296128
+CD INT1 len 1 first 22 enable 07 imask 04d @115409025
+CD INT1 len 1 first 22 enable 07 imask 04d @115521924
+CD INT1 len 1 first 22 enable 07 imask 04d @115634822
+CD INT1 len 1 first 22 enable 07 imask 04d @115747718
+CD INT1 len 1 first 22 enable 07 imask 04d @115860614
+CD INT1 len 1 first 22 enable 07 imask 04d @115973510
+CD INT1 len 1 first 22 enable 07 imask 04d @116086412
+CD INT1 len 1 first 22 enable 07 imask 04d @116199313
+CD INT1 len 1 first 22 enable 07 imask 04d @116312211
+CD INT1 len 1 first 22 enable 07 imask 04d @116425107
+CD INT1 len 1 first 22 enable 07 imask 04d @116538004
+CD INT1 len 1 first 22 enable 07 imask 04d @116650902
+CD INT1 len 1 first 22 enable 07 imask 04d @116763803
+CD INT1 len 1 first 22 enable 07 imask 04d @116876704
+CD INT1 len 1 first 22 enable 07 imask 04d @116989601
+CD INT1 len 1 first 22 enable 07 imask 04d @117102502
+CD INT1 len 1 first 22 enable 07 imask 04d @117215403
+CD INT1 len 1 first 22 enable 07 imask 04d @117328299
+CD INT1 len 1 first 22 enable 07 imask 04d @117441198
+CD INT1 len 1 first 22 enable 07 imask 04d @117554100
+CD INT1 len 1 first 22 enable 07 imask 04d @117667006
+CD INT1 len 1 first 22 enable 07 imask 04d @117779908
+CD INT1 len 1 first 22 enable 07 imask 04d @117892809
+CD INT1 len 1 first 22 enable 07 imask 04d @118005707
+CD INT1 len 1 first 22 enable 07 imask 04d @118118608
+CD INT1 len 1 first 22 enable 07 imask 04d @118231506
+CD INT1 len 1 first 22 enable 07 imask 04d @118344407
+CD INT1 len 1 first 22 enable 07 imask 04d @118457304
+CD INT1 len 1 first 22 enable 07 imask 04d @118570205
+CD INT1 len 1 first 22 enable 07 imask 04d @118683107
+CD INT1 len 1 first 22 enable 07 imask 04d @118796005
+CD INT1 len 1 first 22 enable 07 imask 04d @118908902
+CD INT1 len 1 first 22 enable 07 imask 04d @119021799
+CD INT1 len 1 first 22 enable 07 imask 04d @119134709
+CD INT1 len 1 first 22 enable 07 imask 04d @119247605
+CD INT1 len 1 first 22 enable 07 imask 04d @119360501
+CD INT1 len 1 first 22 enable 07 imask 04d @119473403
+CD INT1 len 1 first 22 enable 07 imask 04d @119586304
+CD INT1 len 1 first 22 enable 07 imask 04d @119699202
+CD INT1 len 1 first 22 enable 07 imask 04d @119812098
+CD INT1 len 1 first 22 enable 07 imask 04d @119924995
+CD INT1 len 1 first 22 enable 07 imask 04d @120037896
+CD INT1 len 1 first 22 enable 07 imask 04d @120150793
+CD INT1 len 1 first 22 enable 07 imask 04d @120263694
+CD INT1 len 1 first 22 enable 07 imask 04d @120376595
+CD INT1 len 1 first 22 enable 07 imask 04d @120489496
+CD INT1 len 1 first 22 enable 07 imask 04d @120602397
+CD INT1 len 1 first 22 enable 07 imask 04d @120715293
+CD INT1 len 1 first 22 enable 07 imask 04d @120828192
+CD INT1 len 1 first 22 enable 07 imask 04d @120941093
+CD INT1 len 1 first 22 enable 07 imask 04d @121053999
+CD INT1 len 1 first 22 enable 07 imask 04d @121166901
+CD INT1 len 1 first 22 enable 07 imask 04d @121279802
+CD INT1 len 1 first 22 enable 07 imask 04d @121392700
+CD INT1 len 1 first 22 enable 07 imask 04d @121505596
+CD INT1 len 1 first 22 enable 07 imask 04d @121618493
+CD INT1 len 1 first 22 enable 07 imask 04d @121731394
+CD INT1 len 1 first 22 enable 07 imask 04d @121844291
+CD INT1 len 1 first 22 enable 07 imask 04d @121957192
+CD INT1 len 1 first 22 enable 07 imask 04d @122070093
+CD INT1 len 1 first 22 enable 07 imask 04d @122182991
+CD INT1 len 1 first 22 enable 07 imask 04d @122295888
+CD INT1 len 1 first 22 enable 07 imask 04d @122408785
+CD INT1 len 1 first 22 enable 07 imask 04d @122521683
+CD INT1 len 1 first 22 enable 07 imask 04d @122634582
+CD INT1 len 1 first 22 enable 07 imask 04d @122747488
+CD INT1 len 1 first 22 enable 07 imask 04d @122860384
+CD INT1 len 1 first 22 enable 07 imask 04d @122973282
+CD INT1 len 1 first 22 enable 07 imask 04d @123086178
+CD INT1 len 1 first 22 enable 07 imask 04d @123199074
+CD INT1 len 1 first 22 enable 07 imask 04d @123311970
+CD INT1 len 1 first 22 enable 07 imask 04d @123424872
+CD INT1 len 1 first 22 enable 07 imask 04d @123537773
+CD INT1 len 1 first 22 enable 07 imask 04d @123650671
+CD INT1 len 1 first 22 enable 07 imask 04d @123763567
+CD INT1 len 1 first 22 enable 07 imask 04d @123876464
+CD INT1 len 1 first 22 enable 07 imask 04d @123989365
+CD INT1 len 1 first 22 enable 07 imask 04d @124102262
+CD INT1 len 1 first 22 enable 07 imask 04d @124215161
+CD INT1 len 1 first 22 enable 07 imask 04d @124328063
+CD INT1 len 1 first 22 enable 07 imask 04d @124440961
+CD INT1 len 1 first 22 enable 07 imask 04d @124553862
+CD INT1 len 1 first 22 enable 07 imask 04d @124666763
+CD INT1 len 1 first 22 enable 07 imask 04d @124779666
+CD INT1 len 1 first 22 enable 07 imask 04d @124892563
+CD INT1 len 1 first 22 enable 07 imask 04d @125005459
+CD INT1 len 1 first 22 enable 07 imask 04d @125118361
+CD INT1 len 1 first 22 enable 07 imask 04d @125231262
+CD INT1 len 1 first 22 enable 07 imask 04d @125344160
+CD INT1 len 1 first 22 enable 07 imask 04d @125457061
+CD INT1 len 1 first 22 enable 07 imask 04d @125569959
+CD INT1 len 1 first 22 enable 07 imask 04d @125682860
+CD INT1 len 1 first 22 enable 07 imask 04d @125795757
+CD INT1 len 1 first 22 enable 07 imask 04d @125908656
+CD INT1 len 1 first 22 enable 07 imask 04d @126021559
+CD INT1 len 1 first 22 enable 07 imask 04d @126134457
+CD cmd 02 params 07 42 19 @126137026
+CD INT3 len 1 first 22 enable 07 imask 04d @126149532
+CD cmd 06 params @126150231
+CD INT3 len 1 first 22 enable 07 imask 04d @126162731
+CD INT1 len 1 first 22 enable 07 imask 04d @126388127
+CD cmd 0e params 07 @126392948
+CD INT3 len 1 first 22 enable 07 imask 04d @126405449
+CD cmd 0c params @126406736
+CD INT3 len 1 first 22 enable 07 imask 04d @126419244
+CD cmd 02 params 11 39 00 @126420297
+CD INT3 len 1 first 22 enable 07 imask 04d @126432797
+CD cmd 03 params @126433724
+CDDA Play track 02 LBA 52342
+CD INT3 len 1 first 82 enable 07 imask 04d @126446232
+CD INT1 len 8 first 82 enable 07 imask 04d @128365063
+CD INT1 len 8 first 82 enable 07 imask 04d @130622981
+CD INT1 len 8 first 82 enable 07 imask 04d @132880904
+CD INT1 len 8 first 82 enable 07 imask 04d @135138827
+CD INT1 len 8 first 82 enable 07 imask 04d @137396742
+CD INT1 len 8 first 82 enable 07 imask 04d @139654662
+CD INT1 len 8 first 82 enable 07 imask 04d @141912587
+CD INT1 len 8 first 82 enable 07 imask 04d @144170504
+CD INT1 len 8 first 82 enable 07 imask 04d @146428421
+CD INT1 len 8 first 82 enable 07 imask 04d @148686343
+CD INT1 len 8 first 82 enable 07 imask 04d @150944264
+CD INT1 len 8 first 82 enable 07 imask 04d @153202185
+CD INT1 len 8 first 82 enable 07 imask 04d @155460105
+CD INT1 len 8 first 82 enable 07 imask 04d @157718023
+CD INT1 len 8 first 82 enable 07 imask 04d @159975943
+CD INT1 len 8 first 82 enable 07 imask 04d @162233863
+CD INT1 len 8 first 82 enable 07 imask 04d @164491784
+CD INT1 len 8 first 82 enable 07 imask 04d @166749700
+CD INT1 len 8 first 82 enable 07 imask 04d @169007622
+CD INT1 len 8 first 82 enable 07 imask 04d @171265541
+CD INT1 len 8 first 82 enable 07 imask 04d @173523463
+CD INT1 len 8 first 82 enable 07 imask 04d @175781384
+CD INT1 len 8 first 82 enable 07 imask 04d @178039305
+CD INT1 len 8 first 82 enable 07 imask 04d @180297220
+CD INT1 len 8 first 82 enable 07 imask 04d @182555146
+CD INT1 len 8 first 82 enable 07 imask 04d @184813063
+CD INT1 len 8 first 82 enable 07 imask 04d @187070982
+CD INT1 len 8 first 82 enable 07 imask 04d @189328903
+CD INT1 len 8 first 82 enable 07 imask 04d @191586821
+CD INT1 len 8 first 82 enable 07 imask 04d @193844740
+CD INT1 len 8 first 82 enable 07 imask 04d @196102665
+CD INT1 len 8 first 82 enable 07 imask 04d @198360580
+CD INT1 len 8 first 82 enable 07 imask 04d @200618504
+CD INT1 len 8 first 82 enable 07 imask 04d @202876425
+CD INT1 len 8 first 82 enable 07 imask 04d @205134345
+CD INT1 len 8 first 82 enable 07 imask 04d @207392260
+CD INT1 len 8 first 82 enable 07 imask 04d @209650181
+CD INT1 len 8 first 82 enable 07 imask 04d @211908100
+CD INT1 len 8 first 82 enable 07 imask 04d @214166028
+CD INT1 len 8 first 82 enable 07 imask 04d @216423941
+CD INT1 len 8 first 82 enable 07 imask 04d @218681867
+CD INT1 len 8 first 82 enable 07 imask 000 @220939794
+CD INT1 len 8 first 82 enable 07 imask 04d @223197700
+CD INT1 len 8 first 82 enable 07 imask 000 @225455622
+CD INT1 len 8 first 82 enable 07 imask 000 @227713544
+CD INT1 len 8 first 82 enable 07 imask 000 @229971465
+CD INT1 len 8 first 82 enable 07 imask 04d @232229382
+CD INT1 len 8 first 82 enable 07 imask 04d @234487306
+CD INT1 len 8 first 82 enable 07 imask 04d @236745220
+CD INT1 len 8 first 82 enable 07 imask 04d @239003145
+CD INT1 len 8 first 82 enable 07 imask 04d @241261064
+CD INT1 len 8 first 82 enable 07 imask 04d @243518985
+CD INT1 len 8 first 82 enable 07 imask 04d @245776904
+CD INT1 len 8 first 82 enable 07 imask 04d @248034823
+CD INT1 len 8 first 82 enable 07 imask 04d @250292740
+CD INT1 len 8 first 82 enable 07 imask 04d @252550664
+CD INT1 len 8 first 82 enable 07 imask 04d @254808586
+CD INT1 len 8 first 82 enable 07 imask 04d @257066502
+CD INT1 len 8 first 82 enable 07 imask 04d @259324424
+CD INT1 len 8 first 82 enable 07 imask 04d @261582343
+CD INT1 len 8 first 82 enable 07 imask 04d @263840262
+CD INT1 len 8 first 82 enable 07 imask 04d @266098182
+CD INT1 len 8 first 82 enable 07 imask 04d @268356100
+CD INT1 len 8 first 82 enable 07 imask 04d @270614024
+CD INT1 len 8 first 82 enable 07 imask 04d @272871940
+CD INT1 len 8 first 82 enable 07 imask 04d @275129863
+CD INT1 len 8 first 82 enable 07 imask 04d @277387780
+CD INT1 len 8 first 82 enable 07 imask 04d @279645706
+CD INT1 len 8 first 82 enable 07 imask 04d @281903624
+CD INT1 len 8 first 82 enable 07 imask 04d @284161543
+CD INT1 len 8 first 82 enable 07 imask 04d @286419466
+CD INT1 len 8 first 82 enable 07 imask 04d @288677384
+CD INT1 len 8 first 82 enable 07 imask 04d @290935306
+CD INT1 len 8 first 82 enable 07 imask 04d @293193222
+CD INT1 len 8 first 82 enable 07 imask 04d @295451144
+CD INT1 len 8 first 82 enable 07 imask 04d @297709064
+CD INT1 len 8 first 82 enable 07 imask 04d @299966982
+CD INT1 len 8 first 82 enable 07 imask 04d @302224903
+CD INT1 len 8 first 82 enable 07 imask 04d @304482820
+CD INT1 len 8 first 82 enable 07 imask 04d @306740744
+CD INT1 len 8 first 82 enable 07 imask 04d @308998664
+CD INT1 len 8 first 82 enable 07 imask 04d @311256580
+CD INT1 len 8 first 82 enable 07 imask 000 @313514501
+CD INT1 len 8 first 82 enable 07 imask 000 @315772423
+CD INT1 len 8 first 82 enable 07 imask 04d @318030340
+CD INT1 len 8 first 82 enable 07 imask 04d @320288260
+CD INT1 len 8 first 82 enable 07 imask 04d @322546183
+CD INT1 len 8 first 82 enable 07 imask 04d @324804100
+CD INT1 len 8 first 82 enable 07 imask 04d @327062021
+CD INT1 len 8 first 82 enable 07 imask 04d @329319944
+CD INT1 len 8 first 82 enable 07 imask 04d @331577860
+CD INT1 len 8 first 82 enable 07 imask 04d @333835780
+CD INT1 len 8 first 82 enable 07 imask 04d @336093700
+CD INT1 len 8 first 82 enable 07 imask 04d @338351620
+CD INT1 len 8 first 82 enable 07 imask 04d @340609541
+CD INT1 len 8 first 82 enable 07 imask 04d @342867464
+CD INT1 len 8 first 82 enable 07 imask 04d @345125381
+CD INT1 len 8 first 82 enable 07 imask 04d @347383303
+CD INT1 len 8 first 82 enable 07 imask 04d @349641220
+CD INT1 len 8 first 82 enable 07 imask 04d @351899140
+CD INT1 len 8 first 82 enable 07 imask 04d @354157063
+CD INT1 len 8 first 82 enable 07 imask 04d @356414980
+CD INT1 len 8 first 82 enable 07 imask 04d @358672903
+CD INT1 len 8 first 82 enable 07 imask 04d @360930826
+CD INT1 len 8 first 82 enable 07 imask 04d @363188740
+CD INT1 len 8 first 82 enable 07 imask 04d @365446662
+CD INT1 len 8 first 82 enable 07 imask 04d @367704584
+CD INT1 len 8 first 82 enable 07 imask 04d @369962502
+CD INT1 len 8 first 82 enable 07 imask 04d @372220426
+CD INT1 len 8 first 82 enable 07 imask 04d @374478342
+CD INT1 len 8 first 82 enable 07 imask 04d @376736263
+CD INT1 len 8 first 82 enable 07 imask 04d @378994184
+CD INT4 len 1 first 02 enable 07 imask 04d @381038813
+CD cmd 02 params 11 39 00 @381039558
+CD INT3 len 1 first 02 enable 07 imask 04d @381052060
+CD cmd 16 params @381052667
+CD INT3 len 1 first 02 enable 07 imask 04d @381065169
+CD INT2 len 1 first 02 enable 07 imask 04d @381190170
+CD cmd 03 params @381190801
+CDDA Play track 02 LBA 52342
+CD INT3 len 1 first 82 enable 07 imask 04d @381203303
+CD INT1 len 8 first 82 enable 07 imask 04d @383122138
+CD INT1 len 8 first 82 enable 07 imask 04d @385380058
+CD INT1 len 8 first 82 enable 07 imask 04d @387637981
+CD INT1 len 8 first 82 enable 07 imask 04d @389895897
+CD INT1 len 8 first 82 enable 07 imask 04d @392153819
+CD INT1 len 8 first 82 enable 07 imask 04d @394411739
+CD INT1 len 8 first 82 enable 07 imask 04d @396669661
+CD INT1 len 8 first 82 enable 07 imask 04d @398927577
+CD INT1 len 8 first 82 enable 07 imask 04d @401185503
+CD INT1 len 8 first 82 enable 07 imask 04d @403443423
+CD INT1 len 8 first 82 enable 07 imask 04d @405701341
+CD INT1 len 8 first 82 enable 07 imask 04d @407959258
+CD INT1 len 8 first 82 enable 07 imask 04d @410217177
+CD INT1 len 8 first 82 enable 07 imask 04d @412475100
+CD INT1 len 8 first 82 enable 07 imask 04d @414733018
+CD INT1 len 8 first 82 enable 07 imask 04d @416990940
+CD INT1 len 8 first 82 enable 07 imask 04d @419248857
+CD INT1 len 8 first 82 enable 07 imask 04d @421506783
+CD INT1 len 8 first 82 enable 07 imask 04d @423764699
+CD INT1 len 8 first 82 enable 07 imask 04d @426022620
+CD INT1 len 8 first 82 enable 07 imask 04d @428280537
+CD INT1 len 8 first 82 enable 07 imask 04d @430538462
+CD INT1 len 8 first 82 enable 07 imask 04d @432796377
+CD INT1 len 8 first 82 enable 07 imask 04d @435054297
+CD INT1 len 8 first 82 enable 07 imask 04d @437312219
+CD INT1 len 8 first 82 enable 07 imask 04d @439570140
+CD INT1 len 8 first 82 enable 07 imask 04d @441828060
+CD INT1 len 8 first 82 enable 07 imask 04d @444085980
+CD INT1 len 8 first 82 enable 07 imask 04d @446343899
+CD INT1 len 8 first 82 enable 07 imask 04d @448601820
+CD INT1 len 8 first 82 enable 07 imask 000 @450859740
+CD INT1 len 8 first 82 enable 07 imask 04d @453117676
+CD INT1 len 8 first 82 enable 07 imask 04d @455375582
+CD INT1 len 8 first 82 enable 07 imask 000 @457633506
+CD INT1 len 8 first 82 enable 07 imask 04d @459891417
+CD INT1 len 8 first 82 enable 07 imask 04d @462149338
+CD INT1 len 8 first 82 enable 07 imask 04d @464407262
+CD INT1 len 8 first 82 enable 07 imask 000 @466665181
+CD INT1 len 8 first 82 enable 07 imask 000 @468923097
+CD INT1 len 8 first 82 enable 07 imask 04d @471181017
+CD INT1 len 8 first 82 enable 07 imask 04d @473438940
+CD INT1 len 8 first 82 enable 07 imask 04d @475696859
+CD INT1 len 8 first 82 enable 07 imask 04d @477954780
+CD INT1 len 8 first 82 enable 07 imask 04d @480212702
+CD INT1 len 8 first 82 enable 07 imask 04d @482470617
+CD INT1 len 8 first 82 enable 07 imask 04d @484728538
+CD INT1 len 8 first 82 enable 07 imask 04d @486986461
+CD INT1 len 8 first 82 enable 07 imask 04d @489244380
+CD INT1 len 8 first 82 enable 07 imask 04d @491502301
+CD INT1 len 8 first 82 enable 07 imask 000 @493760220
+CD INT1 len 8 first 82 enable 07 imask 000 @496018141
+CD INT1 len 8 first 82 enable 07 imask 000 @498276059
+Retail work=500000000 stop= selected=2 volume=7ffe/7ffe SPUCNT=c081
+PCM track 2 matched 970063
+PCM track 3 matched 0
+PCM track 4 matched 0
+PCM track 5 matched 0
+PCM track 6 matched 0

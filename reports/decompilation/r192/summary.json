@@ -1,0 +1,39 @@
+{
+  "revision": "R192",
+  "previous_inventory": {
+    "c_ranges": 1140,
+    "asm_ranges": 242,
+    "c_bytes": 232272,
+    "asm_bytes": 226516,
+    "code_bytes": 458788,
+    "percent": 50.62730498618098
+  },
+  "inventory": {
+    "c_ranges": 1142,
+    "asm_ranges": 240,
+    "c_bytes": 232972,
+    "asm_bytes": 225816,
+    "code_bytes": 458788,
+    "percent": 50.779880903598176
+  },
+  "new_functions": [
+    [
+      "room_render_gte_setup",
+      292
+    ],
+    [
+      "gpu_emit_world_line",
+      408
+    ]
+  ],
+  "trial_count": 160,
+  "status_counts": {
+    "nonmatching": 146,
+    "exact": 14
+  },
+  "independent_recompilations": 2,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "hardware_only_wrappers_bytes_excluded": 284
+}

@@ -1,0 +1,102 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=122 checks=100 failures=0 readback_bytes=64627048
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=18432 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=122 oracle_checks=2 readback_bytes_saved=28894752
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=35 checks=10 failures=0 readback_bytes=21919752
+OpenGL enhanced blend/mask audit: committed=10 oracle_checks=6 destination_upload_bytes=3888528
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=26588 destination_hits=0 plan_hits=2
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=35 oracle_checks=3 readback_bytes_saved=16506576
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL enhanced triangle parity mismatch at 16,9; retaining CPU enhanced rasterizer.
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=0 checks=1 failures=1 readback_bytes=439296
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=0 checks=1 failures=1 readback_bytes=548352
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL compact enhanced parity mismatch; retaining CPU enhanced rasterizer.
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=0 checks=1 failures=1 readback_bytes=548352
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=1 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=2 checks=3 failures=0 readback_bytes=13252744
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=1 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=2 oracle_checks=2 readback_bytes_saved=2974612
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=0 checks=0 failures=0 readback_bytes=0
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=0 oracle_checks=0 readback_bytes_saved=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=1 checks=1 failures=0 batches=0 readbacks=2 upload=1835008 readback_bytes=61248; enhanced triangles=35 checks=10 failures=0 readback_bytes=21919752
+OpenGL enhanced blend/mask audit: committed=10 oracle_checks=6 destination_upload_bytes=3888528
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=26588 destination_hits=0 plan_hits=2
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=35 oracle_checks=3 readback_bytes_saved=16506576
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=0 readback_bytes=0; enhanced triangles=2 checks=2 failures=0 readback_bytes=9317748
+OpenGL enhanced blend/mask audit: committed=0 oracle_checks=0 destination_upload_bytes=0
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=2 oracle_checks=2 readback_bytes_saved=2408760
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=1630 checks=20 failures=0 readback_bytes=436815832
+OpenGL enhanced blend/mask audit: committed=540 oracle_checks=12 destination_upload_bytes=74143448
+OpenGL enhanced exact upload cache: destination_saved=992256 plan_saved=1357568 destination_hits=0 plan_hits=128
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=1630 oracle_checks=6 readback_bytes_saved=550272128
+CPU enhanced GP0 sequence hashes 112 PASS
+GL enhanced GP0 sequence hashes 112 PASS
+enhanced gpu=122 checks=100 failures=0 bytes=64627048
+mixed enhanced/CPU fallback: exact full frame and VRAM PASS
+corrupted first enhanced result: CPU oracle preserved PASS
+malformed verified enhanced result: CPU fallback preserves full frame PASS
+corrupted first compact span result: whole-rectangle CPU oracle preserved PASS
+1920x1440 native-grid and True Color plus tagged perspective compute and subpixel/seam CPU fallback: 5 exact frame hashes PASS
+enhanced compute override leaves native OpenGL available PASS
+active enhanced True Color quicksave/restore: exact full display and native VRAM; next frame replay PASS
+enhanced-to-native compute transition: identical VRAM to CPU PASS
+exact half-step interpolation ties, clipped gradient and winding reversal PASS
+CPU color=0 rep=0 frames=20 fps=117.863 ms=8.484 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=1 frames=20 fps=139.405 ms=7.173 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 rep=2 frames=20 fps=137.899 ms=7.252 hash=8433b2cfd37339bc native=2519bd3279950fe3
+CPU color=0 median 137.899 FPS 7.252 ms
+CPU color=1 rep=0 frames=20 fps=111.700 ms=8.953 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=1 frames=20 fps=114.735 ms=8.716 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 rep=2 frames=20 fps=113.026 ms=8.848 hash=47cf080f5a299c41 native=2519bd3279950fe3
+CPU color=1 median 113.026 FPS 8.848 ms
+GL color=0 rep=0 frames=20 fps=66.587 ms=15.018 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=1 frames=20 fps=67.854 ms=14.737 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 rep=2 frames=20 fps=65.728 ms=15.214 hash=8433b2cfd37339bc native=2519bd3279950fe3
+GL color=0 median 66.587 FPS 15.018 ms
+GL color=1 rep=0 frames=20 fps=59.999 ms=16.667 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=1 frames=20 fps=63.986 ms=15.628 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 rep=2 frames=20 fps=61.987 ms=16.132 hash=47cf080f5a299c41 native=2519bd3279950fe3
+GL color=1 median 61.987 FPS 16.132 ms
+enhanced benchmark commits=1630 checks=20 failures=0 bytes=436815832
+compact benchmark draws=1630 checks=6 saved_bytes=550272128
+destination benchmark draws=540 upload_bytes=74143448 checks=12

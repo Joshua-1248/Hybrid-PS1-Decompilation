@@ -1,0 +1,11 @@
+# R170 — Four-entry DMA-local palette proof cache
+
+R169 baseline. Extends the shared CLUT equality cache from one to four exact keys per 16-row native VRAM band. Keys include X, Y and palette width. Round-robin replacement, lazy clearing after band invalidation, full invalidation at DMA entry; existing texture scope and row comparison remain unchanged. No dynamic allocation or shader changes. Enabled by default; `HYBRID_GL_CLUT_SINGLE=1` selects the same path with one entry (R169 policy), and `HYBRID_GL_CLUT_CACHE=0` disables palette proofs. Existing `HYBRID_GL_TEXTURE_SCOPE=0` also disables proofs. No OpenGL state changes made in this sweep.
+
+## Verification
+
+16 production CPU-oracle A/B cases per compiler, covering 4/8-bit textures, 4/5 alternating palettes in one band, True Color off/on, block/linked DMA, wrapped palette addresses, native GP0 palette upload and host mutation between lists. Full native VRAM and enhanced frame byte parity. Four palettes: 4-bit total comparison accounting 6752 to 6528 bytes (3.32%), 8-bit 22016 to 18432 bytes (16.28%); both DMA and color modes identical. Five cyclic palettes: no savings, exact output despite eviction. Comparison byte counters are requested lengths, not actual CPU bandwidth or FPS. Both compiler builds, R162–R169 tests and production GP0/DMA suite pass (historical suite uses unpacked gather for old byte-count assertions). Both 100-million-step startup results match R169: 100000011 work, 354 VBlanks, PC 8006d55c, 514 files. Retail hashes reconfirmed. Four fresh game/profile binaries relinked from retained generated AOT objects. Existing source comparison against R169 archive shows only `new/gl_surface.inc` and `src/main.c` changed among previous source/test/tool files. Matching C unchanged at previously recorded 229424/458788 bytes (50.0065%).
+
+Mesa llvmpipe; physical NVIDIA performance, sustained explosion FPS and full gameplay unmeasured. Five-entry thrash is a limitation of four-way round-robin. Existing compiler and XA warnings remain. Startup did not exercise perspective geometry. No new proprietary assets or build objects bundled; existing redistribution rights review remains open.
+
+Reproduce: `LIBGL_ALWAYS_SOFTWARE=1 SDL_VIDEODRIVER=offscreen make test-r170-clut CC=gcc BUILD=build/gcc` (repeat with clang; generated AOT required), or run supplied synthetic test executable.

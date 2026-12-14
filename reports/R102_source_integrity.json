@@ -1,0 +1,30 @@
+{
+  "unchanged": 2230,
+  "changed": [
+    "README.md",
+    "decomp_drafts/README.md"
+  ],
+  "added": [
+    "decomp_drafts/room_renderer_geometry_setup_800305c4.c",
+    "reports/R102_RELEASE_NOTES.md",
+    "reports/R102_decomp_inventory/partial_room.json",
+    "reports/R102_decomp_inventory/rendering_address_window.csv",
+    "reports/R102_decomp_inventory/summary.json",
+    "reports/R102_decomp_inventory/unmatched_asm.csv",
+    "reports/r102_clang_r101_regression.log",
+    "reports/r102_clang_room.log",
+    "reports/r102_gcc_r101_regression.log",
+    "reports/r102_gcc_room.log",
+    "reports/r102_inventory.log",
+    "tests/r102_room_oracle.c",
+    "tests/test_r102_room_geometry.c",
+    "tools/test_r102_room_geometry.py",
+    "reports/R102_source_integrity.json"
+  ],
+  "removed": [],
+  "production_binaries_unchanged": true,
+  "binary_sha256": {
+    "gcc": "c95e89bbc4986a7868465475b4184ccec26dc458400c16f54eacd71a1983e671",
+    "clang": "c9fd60b385224eed92d76b77318e0c97d8efba3fc5c05b49809be22833cfa647"
+  }
+}

@@ -1,0 +1,26 @@
+1000 deterministic merged-readback plans: coverage, band containment, packed offsets and nonincreasing size PASS
+CPU DMA boundary cases 16 PASS
+CPU extended exact DMA comparisons: 6 PASS
+CPU DMA synthetic rep=0 frames=60 seconds=0.101800 fps=589.392 ms=1.697 hash=007552b6a995290f
+CPU DMA synthetic rep=1 frames=60 seconds=0.102210 fps=587.027 ms=1.704 hash=007552b6a995290f
+CPU DMA synthetic rep=2 frames=60 seconds=0.101540 fps=590.898 ms=1.692 hash=007552b6a995290f
+CPU DMA median 589.392 FPS 1.697 ms/frame
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL DMA boundary cases 16 PASS
+GL extended exact DMA comparisons: 6 PASS
+Active GL quicksave/restore: VRAM and next DMA frame identical PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+GL DMA synthetic rep=0 frames=60 seconds=0.137827 fps=435.328 ms=2.297 hash=007552b6a995290f
+GL DMA synthetic rep=1 frames=60 seconds=0.124790 fps=480.809 ms=2.080 hash=007552b6a995290f
+GL DMA synthetic rep=2 frames=60 seconds=0.138461 fps=433.334 ms=2.308 hash=007552b6a995290f
+GL DMA median 435.328 FPS 2.297 ms/frame
+DMA benchmark gpu=4868 checks=12 batches=405 reads=430 upload=201588736 readback bytes=30853264
+Gathered batches=406 additional readback bytes saved=34185200 first-use checks=1
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL primitive compute error; retaining CPU rasterizer.
+GL DMA boundary cases 16 PASS
+Injected readback size=78076 bytes after 17 dispatches
+Injected GL readback failure: full VRAM, env and status replay PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL gathered VRAM parity mismatch; retaining CPU rasterizer.
+Corrupted first gather: CPU parity gate and full VRAM recovery PASS

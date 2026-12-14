@@ -1,0 +1,14 @@
+R44 archive: 999 files
+Unchanged: 990
+Changed: 9
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high.inc
+new/gl_high_bridge.h
+new/gl_high_spans.h
+new/gl_primitives.h
+reports/binary_sha256.txt
+Protected src/reference/tools/THIRD_PARTY_NOTICES changes: 0
+R44 supplied executables matched previous working build binaries before relink. Changed host units recompiled against unchanged generated AOT objects; not a clean full rebuild.

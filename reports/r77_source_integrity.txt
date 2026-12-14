@@ -1,0 +1,28 @@
+R76 baseline files unchanged: 1811
+Modified: 12
+Added: 9
+Removed: 0
+Modified files:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+src/cdrom.c
+src/disc.c
+src/disc.h
+src/frontend.c
+src/main.c
+src/pc_menu.c
+src/pc_options.h
+src/runtime.c
+Added files:
+new/voice_preferences.h
+tests/test_r77_voice.c
+reports/R77_RELEASE_NOTES.md
+reports/r77_gcc_build.txt
+reports/r77_clang_build.txt
+reports/r77_gcc_tests.txt
+reports/r77_clang_tests.txt
+reports/r77_binary_sha256.txt
+reports/r77_source_integrity.txt
+Original reference and AOT generator files byte-identical.

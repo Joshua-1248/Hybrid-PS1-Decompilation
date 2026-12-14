@@ -1,0 +1,34 @@
+Unchanged 1910
+Modified 8
+Added 18
+Removed 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+decomp_drafts/README.md
+new/geometry_projection.h
+src/gpu.c
+src/runtime.c
+
+Added:
+decomp_drafts/project_f4_marker_8002fa1c.c
+new/geometry_near_clip.h
+new/geometry_near_raster.h
+reports/R83_RELEASE_NOTES.md
+reports/r83_binary_sha256.txt
+reports/r83_clang_decomp.txt
+reports/r83_clang_final-build.txt
+reports/r83_clang_final-near.txt
+reports/r83_clang_reg-build.txt
+reports/r83_clang_reg.txt
+reports/r83_gcc_decomp.txt
+reports/r83_gcc_final-build.txt
+reports/r83_gcc_final-near.txt
+reports/r83_gcc_reg-build.txt
+reports/r83_gcc_reg.txt
+reports/r83_source_integrity.txt
+tests/test_r83_decomp.c
+tests/test_r83_near.c

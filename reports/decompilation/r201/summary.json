@@ -1,0 +1,245 @@
+{
+  "revision": "R201",
+  "baseline": "R200",
+  "baseline_sha256": "77c01ddb5e1483b44dba0caa57e4150e2bb33bb773f84d5828f7437a7b5232d0",
+  "matching_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "new_exact_functions": 0,
+  "attempts": 60,
+  "counts": {
+    "nonmatching": 60
+  },
+  "drafts": [
+    {
+      "name": "load_level_map",
+      "source": "tools/decompilation/target_candidates/r201/load_level_map/reviewed_o2/load_level_map.c",
+      "expected_bytes": 1212,
+      "candidate_bytes": 1364,
+      "aligned_edit_word_count": 243,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800660b8",
+      "status": "nonmatching",
+      "description": "Level map and spatial-list loading",
+      "variant": "reviewed_o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/load_level_map.c",
+      "note": "unvalidated reconstruction"
+    },
+    {
+      "name": "parse_muf",
+      "source": "tools/decompilation/target_candidates/r201/parse_muf/reviewed_o1/parse_muf.c",
+      "expected_bytes": 1372,
+      "candidate_bytes": 1620,
+      "aligned_edit_word_count": 279,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80055f20",
+      "status": "nonmatching",
+      "description": "MUF texture and palette parsing",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/parse_muf.c",
+      "note": "unvalidated reconstruction"
+    },
+    {
+      "name": "muf_postprocess",
+      "source": "tools/decompilation/target_candidates/r201/muf_postprocess/reviewed_nonvolatile/muf_postprocess.c",
+      "expected_bytes": 828,
+      "candidate_bytes": 884,
+      "aligned_edit_word_count": 118,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80046e7c",
+      "status": "nonmatching",
+      "description": "Texture material and CLUT postprocessing",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/muf_postprocess.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "split_8003779c",
+      "source": "tools/decompilation/target_candidates/r201/split_8003779c/reviewed_nonvolatile/split_8003779c.c",
+      "expected_bytes": 1148,
+      "candidate_bytes": 1024,
+      "aligned_edit_word_count": 188,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8003779c",
+      "status": "nonmatching",
+      "description": "Player damage and response effects",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/split_8003779c.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_func_80041a80",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_80041a80/reviewed_nonvolatile/auto_func_80041a80.c",
+      "expected_bytes": 1392,
+      "candidate_bytes": 1356,
+      "aligned_edit_word_count": 329,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80041a80",
+      "status": "nonmatching",
+      "description": "Timed seven-option adjustment screen",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_80041a80.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_func_80041ff0",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_80041ff0/reviewed_nonvolatile/auto_func_80041ff0.c",
+      "expected_bytes": 2240,
+      "candidate_bytes": 2112,
+      "aligned_edit_word_count": 443,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80041ff0",
+      "status": "nonmatching",
+      "description": "Timed main options and audio settings",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_80041ff0.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "trusted_func_800428b0",
+      "source": "tools/decompilation/target_candidates/r201/trusted_func_800428b0/reviewed_o1/trusted_func_800428b0.c",
+      "expected_bytes": 2200,
+      "candidate_bytes": 2144,
+      "aligned_edit_word_count": 403,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800428b0",
+      "status": "nonmatching",
+      "description": "Model-preview menu and input handling",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/trusted_func_800428b0.c",
+      "note": "unvalidated reconstruction"
+    },
+    {
+      "name": "auto_func_80051980",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_80051980/reviewed_nonvolatile/auto_func_80051980.c",
+      "expected_bytes": 2272,
+      "candidate_bytes": 2220,
+      "aligned_edit_word_count": 248,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80051980",
+      "status": "nonmatching",
+      "description": "Five-slot memory-card selection",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_80051980.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_func_80052a00",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_80052a00/reviewed_nonvolatile/auto_func_80052a00.c",
+      "expected_bytes": 2640,
+      "candidate_bytes": 2508,
+      "aligned_edit_word_count": 234,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80052a00",
+      "status": "nonmatching",
+      "description": "Memory-card save/error workflow",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_80052a00.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_func_8005c7c0",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_8005c7c0/reviewed_nonvolatile/auto_func_8005c7c0.c",
+      "expected_bytes": 2412,
+      "candidate_bytes": 2264,
+      "aligned_edit_word_count": 360,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005c7c0",
+      "status": "nonmatching",
+      "description": "Grid-based code-entry interface",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_8005c7c0.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_trap_800638d0",
+      "source": "tools/decompilation/target_candidates/r201/auto_trap_800638d0/reviewed_nonvolatile/auto_trap_800638d0.c",
+      "expected_bytes": 1652,
+      "candidate_bytes": 1772,
+      "aligned_edit_word_count": 447,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800638d0",
+      "status": "nonmatching",
+      "description": "Spatial grid traversal and candidate collection",
+      "variant": "reviewed_nonvolatile",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_trap_800638d0.c",
+      "note": "nonvolatile variants are speculative compiler searches; never use as validated runtime code"
+    },
+    {
+      "name": "auto_func_8005a8a4",
+      "source": "tools/decompilation/target_candidates/r201/auto_func_8005a8a4/reviewed_o1/auto_func_8005a8a4.c",
+      "expected_bytes": 1976,
+      "candidate_bytes": 2056,
+      "aligned_edit_word_count": 244,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005a8a4",
+      "status": "nonmatching",
+      "description": "Gameplay statistics and results display",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r201/reviewed_reconstructions/auto_func_8005a8a4.c",
+      "note": "unvalidated reconstruction"
+    }
+  ],
+  "draft_retail_bytes": 21344,
+  "inventory_filter": "Selected ASM entries with R188 M2C output and no dedicated candidate .c filename found outside r187/r188 in target_candidates. No assertion of absence of all historical analysis.",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "behavioral_validation": false,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173"
+}

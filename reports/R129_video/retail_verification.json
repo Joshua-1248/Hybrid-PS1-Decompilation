@@ -1,0 +1,92 @@
+{
+  "clang_retail_off": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=8e6110ca0077c156 frames=76fad38c3d08afa3",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "12.361",
+      "15.395",
+      "25.055"
+    ],
+    "after_avg_ms": [
+      "12.667",
+      "14.230",
+      "32.823"
+    ]
+  },
+  "clang_retail_on": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "14.402",
+      "15.367",
+      "30.320"
+    ],
+    "after_avg_ms": [
+      "15.223",
+      "16.774",
+      "31.431"
+    ]
+  },
+  "clang_retail_pair": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "14.301",
+      "16.191",
+      "33.575"
+    ],
+    "after_avg_ms": [
+      "17.803",
+      "21.517",
+      "32.480"
+    ]
+  },
+  "gcc_retail_off": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=8e6110ca0077c156 frames=76fad38c3d08afa3",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "13.548",
+      "16.979",
+      "30.788"
+    ],
+    "after_avg_ms": [
+      "13.921",
+      "15.919",
+      "29.096"
+    ]
+  },
+  "gcc_retail_on": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "15.568",
+      "20.032",
+      "36.747"
+    ],
+    "after_avg_ms": [
+      "14.731",
+      "16.644",
+      "33.322"
+    ]
+  },
+  "gcc_retail_pair": {
+    "reference_hashes": "reference_hashes RAM=1147ae2062917912 VRAM=196737ab6c6ef35d frames=4cbaf1cf64f5bc18",
+    "timing_and_native_usage_match": true,
+    "frames": 72,
+    "before_avg_ms": [
+      "16.763",
+      "20.636",
+      "43.032"
+    ],
+    "after_avg_ms": [
+      "15.261",
+      "16.540",
+      "35.050"
+    ]
+  }
+}

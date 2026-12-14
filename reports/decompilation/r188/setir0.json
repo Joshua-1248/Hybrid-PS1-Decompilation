@@ -1,0 +1,26 @@
+{
+  "name": "setir0",
+  "size": 12,
+  "status": "exact",
+  "target": "setir0",
+  "target_address": "0x8006e7c4",
+  "candidate_address": "0x8006e7c4",
+  "address_correct": true,
+  "expected_bytes": 12,
+  "candidate_bytes": 12,
+  "expected_sha256": "96f7dcc76ee52f98f3c538025fe3d5df5f0a5e20df30714924f9f0fc134b2eb3",
+  "candidate_sha256": "96f7dcc76ee52f98f3c538025fe3d5df5f0a5e20df30714924f9f0fc134b2eb3",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "classification": "GTE hardware wrapper",
+  "source_sha256": "7c8a04ab05e93fc63ee369bb449858ec4ab4bdc900747d43e47bdb1847a71971",
+  "compiler_flags": [
+    "-O2",
+    "-G0"
+  ],
+  "maspsx_small_data": 8
+}

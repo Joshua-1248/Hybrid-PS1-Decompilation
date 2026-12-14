@@ -1,0 +1,18 @@
+# R112 — OpenGL synchronization and submission
+
+## Production changes
+- Within a synchronous DMA2 scope, defer SSBO storage barriers for strictly disjoint enhanced output rectangles. Flush on any overlap, texture buffer replacement, boundary, or capacity. Keep destination order and all non-polygon synchronization. This is not reordering of overlapping geometry. Enabled by default; `HYBRID_GL_DEFER_BARRIERS=0` restores per-compute-draw barriers.
+- Cache identical uniform values for private resident programs, scoped to their lifetime. Enabled by default; `HYBRID_GL_UNIFORM_CACHE=0` disables value caching. The R111 tile-coherence checks and GPU-resident presentation are retained.
+- Streamline the native True Color precision mirror when the enhanced surface is active and high-resolution mirroring is suppressed: resolve surface/mask state once per triangle, sample once and use the shared visual foreground and store operations. Native CPU triangle counts remain unchanged; this is NOT native GPU residency.
+- Optional `HYBRID_GL_RECT_BATCH=1`: combine strictly disjoint, same-variant compute rectangles with bounded workgroup padding and compatible source data. Z workgroup index selects the job; shader workgroups share only their job parameters. Flush at overlap, texture hazard, state boundary, DMA end, and capacity. Disabled by default after unfavorable llvmpipe timing. No normal-settings change required. Existing tile mode takes precedence.
+
+## Measurements
+Same private Japanese retail 24-frame True Color/No Warp/No Affine/No Dither sequence at 960x720, no cracks. Measured direct resident triangle compute calls (not all GL barriers): 3,972 -> 3,051 barriers (921 fewer, 23.19% reduction); 13,070 -> 4,648 uniform uploads (8,422 fewer, 64.44% reduction). Single paired llvmpipe GCC run with these two submission changes toggled: 32.557 -> 29.877 ms/frame; not a robust physical GPU benchmark. Native CPU precision/affine raster loops 3,481/763 remain. No routine enhanced readbacks; 24 direct presents; pixel, RAM and native VRAM parity.
+
+Disjoint-batch trial: 1,480 triangles combined into 740 dispatches (740 fewer triangle dispatches). Three llvmpipe pairs, batch disabled 31.454/29.129/26.888 ms/frame; batch enabled 38.500/35.061/37.518 ms/frame. Median 29.129 vs 37.518 ms, slower. Earlier first-use run was also slower. Batch path therefore remains opt-in. Hardware GPU behavior, full campaign coverage and audio fidelity remain unmeasured. These timings measure completion of GPU work on software GL, not physical GPU throughput or live FPS.
+
+## Build and compliance
+Freshly compiled changed runtime/device objects and relinked normal GCC and Clang binaries with retained generated object tree. No clean rebuild of unchanged generated code. Both report R112. Existing notices and provenance preserved. Original disc data and private save not bundled. No newly imported third-party code. Public-release rights gate remains open.
+
+## Final regression
+Both compilers, rectangle batch disabled and enabled: R111 texture-coherency (24 comparisons), R110 DMA-state (16 comparisons), R108 resident surface (28 scenes) all passed. Japanese retail replay, 24 frames each, cracks off/on under both compilers and both rectangle modes: 192 direct resident frames matched the Software reference exactly in displayed pixels, guest RAM and native VRAM, with zero routine enhanced readbacks and zero enhanced CPU triangle loops. The final rerun included an extra DMA scope close after deferred dispatch before any non-polygon operation. Native rasterization remains CPU-side. The benchmark pairs above precede this final defensive scope-close correction.

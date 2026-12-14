@@ -1,0 +1,27 @@
+Unchanged: 1756
+Modified: 8
+Added: 11 (including this integrity report)
+Removed: 0
+
+Modified:
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/quicksave.c
+src/frontend.c
+src/main.c
+src/runtime.c
+
+Added:
+new/player_preferences.h
+reports/R72_RELEASE_NOTES.md
+reports/r72_binary_sha256.txt
+reports/r72_clang_build.txt
+reports/r72_clang_help.txt
+reports/r72_clang_tests.txt
+reports/r72_gcc_build.txt
+reports/r72_gcc_help.txt
+reports/r72_gcc_tests.txt
+reports/r72_source_integrity.txt
+tests/test_r72_preferences.c

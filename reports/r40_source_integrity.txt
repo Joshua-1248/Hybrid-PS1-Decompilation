@@ -1,0 +1,14 @@
+830 unchanged R39 files; 11 updated; zero missing.
+Updated:
+Makefile
+README.md
+THIRD_PARTY_NOTICES.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high.inc
+new/gl_high_bridge.h
+new/gl_primitives.c
+new/gl_primitives.h
+reports/binary_sha256.txt
+tests/test_r37_high.c
+All src/, reference/ and tools/ files unchanged. Generated objects reused from matching R39 build; changed GL and dependent host units freshly compiled and relinked.

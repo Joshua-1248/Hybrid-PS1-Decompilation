@@ -1,0 +1,29 @@
+BIOS caller=00000000 a0=00000000 a1=00000000
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc: ISO9660 synthesised from ./bin/game (1 files, 1 directories, 178 data sectors, 0 audio tracks)
+8001bdfc: 128/128 passed
+80027db4: 128/128 passed
+80032dd4: 128/128 passed
+8004446c: 128/128 passed
+80044560: 128/128 passed
+80049158: 128/128 passed
+8006a038: 128/128 passed
+8006c8b8: 128/128 passed
+8006f11c: 128/128 passed
+8006f158: 128/128 passed
+80082258: 128/128 passed
+8004cdd8: 128/128 passed
+8004cdf4: 128/128 passed
+8004ce10: 128/128 passed
+8004ce48: 128/128 passed
+8006f210: 128/128 passed
+8006f22c: 128/128 passed
+8004d038: 128/128 passed (translated caller -> native random -> translated caller)
+80038ee4: 128/128 passed (native C -> translated angle helper -> native C)
+80038f40: 128/128 passed (native C -> translated angle helper -> native C)
+2560 differential cases passed
+3 fail-closed boundary tests passed
+Retail boot passed previous CD_init blocker: 50000003 steps, 124 IRQ0 deliveries, guest VBlank callback counter=124

@@ -1,0 +1,12 @@
+{
+  "jp_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "eu_sha256": "1ed9da06062c19fdc9decfc1915542b428ae865125c273219c323eaea381188d",
+  "ranges": 256,
+  "status_counts": {
+    "unique_shape": 97,
+    "no_full_range_match": 50,
+    "unique_exact": 97,
+    "multiple_shape": 12
+  },
+  "scope": "Aligned whole-range exact or masked-shape matches in full EU payload, including data. No EU function boundaries or semantics established. Shape masks ignore many immediates; inspect before reuse."
+}

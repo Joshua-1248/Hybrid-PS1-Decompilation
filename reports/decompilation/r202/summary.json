@@ -1,0 +1,443 @@
+{
+  "revision": "R202",
+  "baseline": "R201",
+  "baseline_sha256": "cd88d064131f96c2218ce0f0809d1d7bf01543355fc61d9f38cae0dc8ac31def",
+  "matching_inventory": {
+    "c_ranges": 1147,
+    "asm_ranges": 235,
+    "c_bytes": 235348,
+    "asm_bytes": 223440,
+    "code_bytes": 458788,
+    "percent": 51.2977671604314
+  },
+  "new_exact_functions": 0,
+  "attempts": 52,
+  "counts": {
+    "nonmatching": 51,
+    "failed": 1
+  },
+  "drafts": [
+    {
+      "name": "auto_func_800209cc",
+      "source": "tools/decompilation/target_candidates/r202/auto_func_800209cc/o2/auto_func_800209cc.c",
+      "expected_bytes": 1416,
+      "candidate_bytes": 1520,
+      "aligned_edit_word_count": 223,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800209cc",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity and room spatial processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_func_800209cc.c"
+    },
+    {
+      "name": "auto_func_80043148",
+      "source": "tools/decompilation/target_candidates/r202/auto_func_80043148/reviewed_o1/auto_func_80043148.c",
+      "expected_bytes": 2096,
+      "candidate_bytes": 2092,
+      "aligned_edit_word_count": 306,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80043148",
+      "status": "nonmatching_unvalidated",
+      "description": "Level and intermission flow",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_func_80043148.c"
+    },
+    {
+      "name": "auto_func_800596dc",
+      "source": "tools/decompilation/target_candidates/r202/auto_func_800596dc/reviewed_o1/auto_func_800596dc.c",
+      "expected_bytes": 2464,
+      "candidate_bytes": 2340,
+      "aligned_edit_word_count": 355,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800596dc",
+      "status": "nonmatching_unvalidated",
+      "description": "Display/menu sequence",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_func_800596dc.c"
+    },
+    {
+      "name": "auto_func_8005b9d8",
+      "source": "tools/decompilation/target_candidates/r202/auto_func_8005b9d8/reviewed_o1/auto_func_8005b9d8.c",
+      "expected_bytes": 1020,
+      "candidate_bytes": 824,
+      "aligned_edit_word_count": 178,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005b9d8",
+      "status": "nonmatching_unvalidated",
+      "description": "Textured HUD drawing",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_func_8005b9d8.c"
+    },
+    {
+      "name": "auto_func_8006476c",
+      "source": "tools/decompilation/target_candidates/r202/auto_func_8006476c/o2/auto_func_8006476c.c",
+      "expected_bytes": 1148,
+      "candidate_bytes": 1140,
+      "aligned_edit_word_count": 231,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8006476c",
+      "status": "nonmatching_unvalidated",
+      "description": "Geometry helper",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_func_8006476c.c"
+    },
+    {
+      "name": "auto_large_80053630",
+      "source": "tools/decompilation/target_candidates/r202/auto_large_80053630/o2/auto_large_80053630.c",
+      "expected_bytes": 3452,
+      "candidate_bytes": 3304,
+      "aligned_edit_word_count": 596,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80053630",
+      "status": "nonmatching_unvalidated",
+      "description": "Memory-card/menu workflow",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_large_80053630.c"
+    },
+    {
+      "name": "auto_leaf_80024f94",
+      "source": "tools/decompilation/target_candidates/r202/auto_leaf_80024f94/o2/auto_leaf_80024f94.c",
+      "expected_bytes": 2756,
+      "candidate_bytes": 2648,
+      "aligned_edit_word_count": 331,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80024f94",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity/game state update",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_leaf_80024f94.c"
+    },
+    {
+      "name": "auto_trap_8005647c",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_8005647c/reviewed_o1/auto_trap_8005647c.c",
+      "expected_bytes": 1512,
+      "candidate_bytes": 1624,
+      "aligned_edit_word_count": 412,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005647c",
+      "status": "nonmatching_unvalidated",
+      "description": "GPU packet drawing",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_8005647c.c"
+    },
+    {
+      "name": "auto_trap_8005b05c",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_8005b05c/reviewed_o1/auto_trap_8005b05c.c",
+      "expected_bytes": 1724,
+      "candidate_bytes": 1728,
+      "aligned_edit_word_count": 246,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8005b05c",
+      "status": "nonmatching_unvalidated",
+      "description": "Animated display sequence",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_8005b05c.c"
+    },
+    {
+      "name": "auto_trap_8006039c",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_8006039c/o2/auto_trap_8006039c.c",
+      "expected_bytes": 1848,
+      "candidate_bytes": 1804,
+      "aligned_edit_word_count": 249,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8006039c",
+      "status": "nonmatching_unvalidated",
+      "description": "Collision and impact handling",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_8006039c.c"
+    },
+    {
+      "name": "auto_trap_800617f4",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_800617f4/o2/auto_trap_800617f4.c",
+      "expected_bytes": 1368,
+      "candidate_bytes": 1488,
+      "aligned_edit_word_count": 292,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x800617f4",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity movement and spatial tests",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_800617f4.c"
+    },
+    {
+      "name": "auto_trap_80062e08",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_80062e08/o2/auto_trap_80062e08.c",
+      "expected_bytes": 1084,
+      "candidate_bytes": 1088,
+      "aligned_edit_word_count": 184,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80062e08",
+      "status": "nonmatching_unvalidated",
+      "description": "Spatial/collision query",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_80062e08.c"
+    },
+    {
+      "name": "auto_trap_80063244",
+      "source": "tools/decompilation/target_candidates/r202/auto_trap_80063244/o2/auto_trap_80063244.c",
+      "expected_bytes": 1440,
+      "candidate_bytes": 1476,
+      "aligned_edit_word_count": 267,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80063244",
+      "status": "nonmatching_unvalidated",
+      "description": "Collision and impact handling",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/auto_trap_80063244.c"
+    },
+    {
+      "name": "ecd_alloc",
+      "source": "tools/decompilation/target_candidates/r202/ecd_alloc/reviewed_printf_o2/ecd_alloc.c",
+      "expected_bytes": 1356,
+      "candidate_bytes": 1760,
+      "aligned_edit_word_count": 418,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80033f80",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity allocation and initialization",
+      "variant": "reviewed_printf_o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/ecd_alloc.c"
+    },
+    {
+      "name": "ecd_update_all",
+      "source": "tools/decompilation/target_candidates/r202/ecd_update_all/reviewed_o2/ecd_update_all.c",
+      "expected_bytes": 1768,
+      "candidate_bytes": 1824,
+      "aligned_edit_word_count": 319,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8003466c",
+      "status": "nonmatching_unvalidated",
+      "description": "Global entity update and maintenance",
+      "variant": "reviewed_o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/ecd_update_all.c"
+    },
+    {
+      "name": "evt_module_pre_nop_pre_p37_000",
+      "source": "tools/decompilation/target_candidates/r202/evt_module_pre_nop_pre_p37_000/o2/evt_module_pre_nop_pre_p37_000.c",
+      "expected_bytes": 3976,
+      "candidate_bytes": 4360,
+      "aligned_edit_word_count": 879,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80035b34",
+      "status": "nonmatching_unvalidated",
+      "description": "Event module loading and initialization",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/evt_module_pre_nop_pre_p37_000.c"
+    },
+    {
+      "name": "putdispenv",
+      "source": "tools/decompilation/target_candidates/r202/putdispenv/o2/putdispenv.c",
+      "expected_bytes": 1192,
+      "candidate_bytes": 1156,
+      "aligned_edit_word_count": 237,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8007059c",
+      "status": "nonmatching_unvalidated",
+      "description": "Display environment setup",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/putdispenv.c"
+    },
+    {
+      "name": "rotmatrix",
+      "source": "tools/decompilation/target_candidates/r202/rotmatrix/reviewed_o1/rotmatrix.c",
+      "expected_bytes": 656,
+      "candidate_bytes": 560,
+      "aligned_edit_word_count": 198,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8006e8a8",
+      "status": "nonmatching_unvalidated",
+      "description": "Fixed-point rotation matrix",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/rotmatrix.c"
+    },
+    {
+      "name": "rotmatrixyxz",
+      "source": "tools/decompilation/target_candidates/r202/rotmatrixyxz/reviewed_o1/rotmatrixyxz.c",
+      "expected_bytes": 656,
+      "candidate_bytes": 556,
+      "aligned_edit_word_count": 209,
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8006eb38",
+      "status": "nonmatching_unvalidated",
+      "description": "Fixed-point YXZ rotation matrix",
+      "variant": "reviewed_o1",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/rotmatrixyxz.c"
+    },
+    {
+      "name": "split_80037f80",
+      "source": "tools/decompilation/target_candidates/r202/split_80037f80/o2/split_80037f80.c",
+      "expected_bytes": 1476,
+      "candidate_bytes": 1444,
+      "aligned_edit_word_count": 258,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80037f80",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity damage/effects processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/split_80037f80.c"
+    },
+    {
+      "name": "split_8003b71c",
+      "source": "tools/decompilation/target_candidates/r202/split_8003b71c/o2/split_8003b71c.c",
+      "expected_bytes": 1372,
+      "candidate_bytes": 1396,
+      "aligned_edit_word_count": 217,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8003b71c",
+      "status": "nonmatching_unvalidated",
+      "description": "Entity state and geometry processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/split_8003b71c.c"
+    },
+    {
+      "name": "split_8003c638",
+      "source": "tools/decompilation/target_candidates/r202/split_8003c638/o2/split_8003c638.c",
+      "expected_bytes": 1768,
+      "candidate_bytes": 1640,
+      "aligned_edit_word_count": 333,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x8003c638",
+      "status": "nonmatching_unvalidated",
+      "description": "Nearby room/impact entity processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/split_8003c638.c"
+    },
+    {
+      "name": "xbuild_80066574",
+      "source": "tools/decompilation/target_candidates/r202/xbuild_80066574/o2/xbuild_80066574.c",
+      "expected_bytes": 2084,
+      "candidate_bytes": 3160,
+      "aligned_edit_word_count": 627,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80066574",
+      "status": "nonmatching_unvalidated",
+      "description": "Geometry/record processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/xbuild_80066574.c"
+    },
+    {
+      "name": "xbuild_80066d98",
+      "source": "tools/decompilation/target_candidates/r202/xbuild_80066d98/o2/xbuild_80066d98.c",
+      "expected_bytes": 1912,
+      "candidate_bytes": 2588,
+      "aligned_edit_word_count": 856,
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "maspsx_small_data": 0,
+      "target_address": "0x80066d98",
+      "status": "nonmatching_unvalidated",
+      "description": "Geometry/record processing",
+      "variant": "o2",
+      "reviewed_source": "tools/decompilation/target_candidates/r202/reviewed_reconstructions/xbuild_80066d98.c"
+    }
+  ],
+  "draft_retail_bytes": 41544,
+  "inventory_filter": "Selected ASM entries with R188 M2C output and no dedicated candidate .c filename found outside r187/r188 in target_candidates. No claim that all older historical analysis is absent.",
+  "hardware_only_wrappers_bytes_excluded": 284,
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "behavioral_validation": false,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "additional_incomplete": {
+    "auto_trap_80060e74": "M2C entry s6 value dependency unresolved; not compiled",
+    "recovered_func_80057bd0": "historical cc1 runner exited at execution limit; not linked"
+  },
+  "source_notes": "Generated typed C candidates with targeted manual corrections, not full semantic reconstruction. M2C_UNK placeholders are inferred scalar types; unresolved types and missing delay-slot side effects require further review."
+}

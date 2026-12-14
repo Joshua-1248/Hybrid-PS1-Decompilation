@@ -1,0 +1,19 @@
+r114_native_2d exit=0 9s PASS 48 mixed cases, 720 GPU 2D commands, feedback fallback, malformed gather, quicksave
+r132_pair_defaults exit=0 1s 
+r142_restore_texture exit=0 2s 
+r158_gather exit=0 1s PASS 100000 independent per-band plans; old pixels=31345688821 new pixels=17964210843
+r158_pickup_filter exit=0 0s PASS 192 render-list fixtures (three frames + toggle) and 16 repeated collection fixtures; independent masks, both rende
+r144_ecd_dispatch_billboard exit=0 1s 
+r146_sprite_depth exit=0 5s 
+r143_billboard_gl exit=0 4s 
+r152_model_depth exit=0 4s 
+r121_full_model exit=0 5s 
+r126_room_finish exit=0 3s 
+r148_close_effects exit=0 13s PASS 64 close-effect and ordinary-size full frame/native VRAM comparisons
+r149_rapid_effects exit=0 78s PASS 64 sustained 24-quad full frame/native VRAM comparisons
+r150_dispatch_grid exit=0 13s PASS 8 sustained 24-quad paired-dispatch full-frame/native VRAM comparisons
+r154_dense_gl exit=0 2s PASS alternating large/small singleton queue parity
+r157_uniform_gl exit=0 5s PASS 8 full-frame and native VRAM comparisons; uniform words 16008 -> 14440
+r155_gte exit=0 2s PASS 450560 mixed GTE exact state comparisons, 524288 depth/focal boundary comparisons
+r156_gte exit=0 2s PASS 901120 mixed GTE exact state comparisons, 524288 depth/focal boundary comparisons
+r159_pair_batch exit=0 144s PASS 184 cases x {software reference, GL batched, GL per-triangle}: identical full frame and native VRAM

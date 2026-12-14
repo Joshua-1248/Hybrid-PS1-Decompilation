@@ -1,0 +1,28 @@
+{
+  "name": "split_8003abbc",
+  "variant": "q3_2_0",
+  "flags": [
+    "-O2",
+    "-G0"
+  ],
+  "size": 264,
+  "target": "split_8003abbc",
+  "target_address": "0x8003abbc",
+  "candidate_address": "0x8003abbc",
+  "address_correct": true,
+  "expected_bytes": 264,
+  "candidate_bytes": 264,
+  "expected_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+  "candidate_sha256": "53a1a9cf99661ef2ad2736c1c9e602136b226cbe5b55f979385ae7d32a2fb043",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "status": "exact",
+  "source_sha256": "8f9bdc9002bc10351b0214dc1de4e7a7b7b40b2b44f20d721caa8660e57ac28d",
+  "maspsx_small_data": 0,
+  "source": "reference/matching_c/split_8003abbc.c",
+  "independent_recompilation_exact": true
+}

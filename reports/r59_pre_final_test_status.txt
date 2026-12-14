@@ -1,0 +1,16 @@
+gpu gcc 0
+frontend_modern gcc 0
+startup gcc 0 0
+startup gcc 1 0
+gpu clang 0
+frontend_modern clang 0
+startup clang 0 0
+startup clang 1 0
+retail_save gcc 0
+retail_save clang 0
+retail_cross 0
+release_gate gcc classic 0
+release_gate gcc modern 0
+release_gate clang classic 0
+release_gate clang modern 0
+old_save_compatibility 0

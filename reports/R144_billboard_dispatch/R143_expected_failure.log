@@ -1,0 +1,2 @@
+dispatcher=1 end=80160020 expected=80160048 pitch=-4096,0
+test_r144_ecd_dispatch_billboard: tests/test_r143_billboard.c:31: fixture: Assertion `end==p+40||(!enabled&&end==p)' failed.

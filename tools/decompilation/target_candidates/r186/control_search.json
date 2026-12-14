@@ -1,0 +1,22 @@
+{
+  "source": "../../../../reference/matching_c/set_geom_offset.c",
+  "linker": "../../../../reference/matching_c/set_geom_offset.ld",
+  "symbol": "set_geom_offset",
+  "profiles": [
+    {
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8
+    },
+    {
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "g": 8
+    }
+  ],
+  "edits": []
+}

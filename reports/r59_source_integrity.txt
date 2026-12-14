@@ -1,0 +1,54 @@
+Existing entries byte-identical: 1458
+Changed entries: 18
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high_dma_pair.h
+new/gl_high_pair.inc
+new/gl_primitives.c
+new/gl_primitives.h
+new/quicksave.c
+src/audio.c
+src/controls.c
+src/controls.h
+src/disc.c
+src/frontend.c
+src/pc_menu.c
+src/pc_options.h
+src/runtime.c
+tests/test_r58_run.c
+New entries:
+new/player_modifiers.h
+new/quick_actions.h
+new/xa_decode.h
+reports/R59_RELEASE_NOTES.md
+reports/r59_binary_sha256.txt
+reports/r59_clang_clean_run.txt
+reports/r59_clang_final_gl.txt
+reports/r59_clang_final_qs.txt
+reports/r59_clang_frontend_classic.txt
+reports/r59_clang_frontend_modern.txt
+reports/r59_clang_gameplay.txt
+reports/r59_clang_startup_0.txt
+reports/r59_clang_startup_1.txt
+reports/r59_clang_voice.txt
+reports/r59_cross_compiler_save.txt
+reports/r59_final_gl_status.txt
+reports/r59_final_test_status.txt
+reports/r59_gcc_clean_run.txt
+reports/r59_gcc_final_gl.txt
+reports/r59_gcc_final_qs.txt
+reports/r59_gcc_frontend_classic.txt
+reports/r59_gcc_frontend_modern.txt
+reports/r59_gcc_gameplay.txt
+reports/r59_gcc_startup_0.txt
+reports/r59_gcc_startup_1.txt
+reports/r59_gcc_voice.txt
+reports/r59_pre_final_test_status.txt
+reports/r59_r58_save_compatibility.txt
+tests/test_r59_frontend.py
+tests/test_r59_gameplay.c
+tests/test_r59_quick_actions.c
+tests/test_r59_xa.c
+All reference/ and tools/ files unchanged. No build/generated or proprietary assets added.

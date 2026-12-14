@@ -1,0 +1,9 @@
+In file included from /tmp/h62/Hybrid_PC_R62/src/audio.c:18,
+                 from /tmp/h63/negative.c:2:
+new/xa_decode.h: In function ‘xa_decode_sample’:
+new/xa_decode.h:18:2: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   18 |  if(value>32767)value=32767;if(value<-32768)value=-32768;
+      |  ^~
+new/xa_decode.h:18:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   18 |  if(value>32767)value=32767;if(value<-32768)value=-32768;
+      |                             ^~

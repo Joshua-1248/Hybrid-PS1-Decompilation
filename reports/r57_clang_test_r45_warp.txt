@@ -1,0 +1,41 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=0 replay=0 (eligible draws only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+subpixel span coverage: 3832320 samples PASS
+CPU 120 tagged warp sequences PASS
+GL 120 tagged warp sequences PASS
+warp commits=112 checks=240 failures=0
+warp mode=0 color=0 perspective=0 median 58.564 FPS 17.075 ms
+warp mode=0 color=0 perspective=1 median 45.744 FPS 21.861 ms
+warp mode=0 color=1 perspective=0 median 50.271 FPS 19.892 ms
+warp mode=0 color=1 perspective=1 median 41.219 FPS 24.261 ms
+warp benchmark mode=0 commits=0 checks=0 failures=0
+warp mode=1 color=0 perspective=0 median 62.162 FPS 16.087 ms
+warp mode=1 color=0 perspective=1 median 50.557 FPS 19.780 ms
+warp mode=1 color=1 perspective=0 median 58.942 FPS 16.966 ms
+warp mode=1 color=1 perspective=1 median 49.673 FPS 20.132 ms
+warp benchmark mode=1 commits=0 checks=0 failures=0
+warp mode=2 color=0 perspective=0 median 39.893 FPS 25.067 ms
+warp mode=2 color=0 perspective=1 median 36.262 FPS 27.577 ms
+warp mode=2 color=1 perspective=0 median 36.354 FPS 27.508 ms
+warp mode=2 color=1 perspective=1 median 34.858 FPS 28.688 ms
+warp benchmark mode=2 commits=832 checks=24 failures=0
+1920x1440 subpixel parity PASS
+full fine-grid overflow: exact CPU fallback PASS
+malformed subpixel output: exact CPU fallback PASS

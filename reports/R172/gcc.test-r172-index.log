@@ -1,0 +1,4 @@
+build/gcc/test_r172_uniform_index
+linear=1 lookups=4096 probes=526336 driver_calls=256
+linear=0 lookups=4096 probes=5920 driver_calls=256
+R172 uniform key separation, missing locations, full capacity fallback, cached values and lifecycle reset PASS

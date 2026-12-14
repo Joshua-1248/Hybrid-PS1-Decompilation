@@ -1,0 +1,6 @@
+model block 0: 2048 full-state comparisons passed (AOT), original_ns=7758993 native_ns=4725438
+model block 1: 2048 full-state comparisons passed (AOT), original_ns=14852745 native_ns=6475666
+model block 2: 2048 full-state comparisons passed (AOT), original_ns=8233038 native_ns=6481601
+model block 3: 2048 full-state comparisons passed (AOT), original_ns=8351945 native_ns=5809836
+72 rejected model states left unchanged
+256 exact-budget and masked/repeated index comparisons passed; 256 one-step-short guards passed

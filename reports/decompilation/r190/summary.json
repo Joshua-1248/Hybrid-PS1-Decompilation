@@ -1,0 +1,44 @@
+{
+  "revision": "R190",
+  "previous_inventory": {
+    "c_ranges": 1136,
+    "asm_ranges": 246,
+    "c_bytes": 230900,
+    "asm_bytes": 227888,
+    "code_bytes": 458788,
+    "percent": 50.32825618804328
+  },
+  "inventory": {
+    "c_ranges": 1139,
+    "asm_ranges": 243,
+    "c_bytes": 232048,
+    "asm_bytes": 226740,
+    "code_bytes": 458788,
+    "percent": 50.57848069260748
+  },
+  "new_functions": [
+    [
+      "auto_func_8001a85c",
+      404
+    ],
+    [
+      "split_8003abbc",
+      264
+    ],
+    [
+      "xbuild_80020410",
+      480
+    ]
+  ],
+  "trial_count": 120,
+  "status_counts": {
+    "nonmatching": 98,
+    "exact": 14,
+    "failed": 8
+  },
+  "independent_recompilations": 3,
+  "full_historical_relink": false,
+  "fresh_runtime_build": false,
+  "runtime_revision": "R173",
+  "hardware_only_wrappers_bytes_excluded": 284
+}

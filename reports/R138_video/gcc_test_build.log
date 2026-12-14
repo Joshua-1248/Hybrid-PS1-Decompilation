@@ -1,0 +1,57 @@
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r138_model_clip.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r138_model_clip
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r137_room_visibility.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r137_room_visibility
+In file included from tests/test_r87_model_near.c:4,
+                 from tests/test_r138_model_clip.c:4:
+tests/test_r78_cracks.c: In function ‘retail_quad’:
+tests/test_r78_cracks.c:28:2: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |  ^~
+In file included from tests/test_r78_cracks.c:5:
+tests/test_r78_cracks.c:28:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |                                                              ^~~~~~
+tests/test_r87_model_near.c: At top level:
+tests/test_r87_model_near.c:21:13: warning: ‘project_near’ defined but not used [-Wunused-function]
+   21 | static void project_near(int micro,int pattern){
+      |             ^~~~~~~~~~~~
+In file included from tests/test_r137_room_visibility.c:4:
+tests/test_r136_full_room.c:29:13: warning: ‘room_scene’ defined but not used [-Wunused-function]
+   29 | static void room_scene(int sign,int shape,int usec){
+      |             ^~~~~~~~~~
+In file included from tests/test_r136_full_room.c:4:
+tests/test_r106_corrected_batch.c:32:17: warning: ‘options’ defined but not used [-Wunused-function]
+   32 | static unsigned options(int style,int color){return (color?PC_TRUE_COLOR:0)|(style==0?PC_NO_WARP:style==1?PC_NO_AFFINE:PC_NO_WARP|PC_NO_AFFINE);}
+      |                 ^~~~~~~
+tests/test_r106_corrected_batch.c:31:13: warning: ‘overlay_resolve’ defined but not used [-Wunused-function]
+   31 | static void*overlay_resolve(const char*n){void*p=count_resolve(n);if(!strcmp(n,"glGetBufferSubData")){void(*f)(unsigned,ptrdiff_t,ptrdiff_t,void*)=overlay_fault_read;memcpy(&p,&f,sizeof p);}return p;}
+      |             ^~~~~~~~~~~~~~~
+tests/test_r106_corrected_batch.c:7:13: warning: ‘tagged_run’ defined but not used [-Wunused-function]
+    7 | static void tagged_run(int count,int style,int variation,int split){
+      |             ^~~~~~~~~~
+In file included from tests/test_r106_corrected_batch.c:3:
+tests/test_r56_dma_pair.c:33:13: warning: ‘automatic_policy’ defined but not used [-Wunused-function]
+   33 | static void automatic_policy(int enabled){for(unsigned i=0;i<5;i++){if(enabled)assert(!unsetenv(policy_env[i]));else assert(!setenv(policy_env[i],"0",1));}}
+      |             ^~~~~~~~~~~~~~~~
+tests/test_r56_dma_pair.c:31:56: warning: ‘bench_vr’ defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                                        ^~~~~~~~
+tests/test_r56_dma_pair.c:31:42: warning: ‘bench_hash’ defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                                          ^~~~~~~~~~
+tests/test_r56_dma_pair.c:31:30: warning: ‘vr’ defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                              ^~
+tests/test_r56_dma_pair.c:31:17: warning: ‘ref’ defined but not used [-Wunused-variable]
+   31 | static uint64_t ref[2][2][9],vr[2][2][9],bench_hash[2],bench_vr[2];
+      |                 ^~~
+tests/test_r56_dma_pair.c:18:13: warning: ‘scene’ defined but not used [-Wunused-function]
+   18 | static void scene(int f,int kind){
+      |             ^~~~~
+In file included from tests/test_r56_dma_pair.c:3:
+tests/test_r52_quad_schedule.c:33:13: warning: ‘benchmark’ defined but not used [-Wunused-function]
+   33 | static void benchmark(int pass,int color){double fps[3];uint64_t total_reads=0,b0=0,b1=0,d0,s0,d1,s1;glh_pair_stats(&b0,NULL,NULL);glh_pair_schedule_stats(&d0,&s0);
+      |             ^~~~~~~~~
+tests/test_r52_quad_schedule.c:19:13: warning: ‘cases’ defined but not used [-Wunused-function]
+   19 | static void cases(int pass,int color,int wide){
+      |             ^~~~~
+gcc -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r135_full_look.c build/gcc/block_003.o build/gcc/block_004.o build/gcc/block_005.o build/gcc/block_006.o build/gcc/block_007.o build/gcc/block_008.o build/gcc/block_009.o build/gcc/block_010.o build/gcc/block_011.o build/gcc/block_012.o build/gcc/block_013.o build/gcc/block_014.o build/gcc/block_015.o build/gcc/block_016.o build/gcc/block_017.o build/gcc/block_018.o build/gcc/block_019.o build/gcc/block_020.o build/gcc/block_021.o build/gcc/block_022.o build/gcc/block_023.o build/gcc/block_024.o build/gcc/block_025.o build/gcc/block_026.o build/gcc/block_027.o build/gcc/block_028.o build/gcc/block_029.o build/gcc/block_030.o build/gcc/block_031.o build/gcc/block_032.o build/gcc/block_033.o build/gcc/block_034.o build/gcc/block_035.o build/gcc/block_036.o build/gcc/block_037.o build/gcc/block_038.o build/gcc/block_039.o build/gcc/block_040.o build/gcc/block_041.o build/gcc/block_042.o build/gcc/block_043.o build/gcc/block_044.o build/gcc/block_045.o build/gcc/block_046.o build/gcc/block_047.o build/gcc/block_048.o build/gcc/block_049.o build/gcc/block_050.o build/gcc/block_051.o build/gcc/block_052.o build/gcc/block_053.o build/gcc/block_054.o build/gcc/block_055.o build/gcc/block_056.o build/gcc/block_057.o build/gcc/block_058.o build/gcc/block_070.o build/gcc/block_071.o build/gcc/code_ranges.o build/gcc/dispatch.o build/gcc/runtime.o build/gcc/native.o build/gcc/platform.o build/gcc/gpu.o build/gcc/gte.o build/gcc/mdec.o build/gcc/bootstrap.o build/gcc/boot_aot.o build/gcc/gl_primitives.o build/gcc/quicksave.o build/gcc/micro_0.o build/gcc/micro_1.o build/gcc/micro_2.o build/gcc/micro_3.o build/gcc/micro_dispatch.o build/gcc/cdrom.o build/gcc/disc.o build/gcc/audio.o build/gcc/bios.o build/gcc/bios_libc.o build/gcc/pad.o build/gcc/frontend.o build/gcc/machine.o build/gcc/krom_font.o build/gcc/controls.o build/gcc/pc_menu.o -lcrypto -ldl -pthread -o build/gcc/test_r135_full_look

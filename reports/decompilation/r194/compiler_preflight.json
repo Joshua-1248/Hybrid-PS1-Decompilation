@@ -1,0 +1,19 @@
+{
+  "cc1_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "attempts": [
+    {
+      "runner": [
+        "/tmp/h194/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "passed": true,
+  "scope": "historical cc1 execution only; not matching C",
+  "runner": [
+    "/tmp/h194/Hybrid_PC_R173/tools/decompilation/tools/cc1_i386_runner.py"
+  ],
+  "assembly_sha256": "7aa59143b841438c1ea7a19084b6593ccba63352367bab396de1785328268554"
+}

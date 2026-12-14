@@ -1,0 +1,22 @@
+accum = 0x801010c0;
+active = 0x8009e770;
+blocked = 0x800ed0f8;
+countdown_enabled = 0x80156ed8;
+counts = 0x80101d88;
+expired = 0x80156ec8;
+frames = 0x80156ec4;
+game_tick = 0x8009e724;
+input = 0x800a5e04;
+minutes = 0x80156ebc;
+mode = 0x8009e824;
+other_tick = 0x8009e7a0;
+pause = 0x8009e804;
+play_notice = 0x80069f30;
+poll_input = 0x80055420;
+record_index = 0x800dbec8;
+record_mode = 0x8015155c;
+samples = 0x800db5b0;
+seconds = 0x80156ec0;
+subtick = 0x800a5e0c;
+tick = 0x800ed114;
+SECTIONS { .text 0x80055528 : SUBALIGN(4) { *(.text.auto_static_80055528) *(.text .text.*) } }

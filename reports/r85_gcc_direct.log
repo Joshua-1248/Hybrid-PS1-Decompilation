@@ -1,0 +1,48 @@
+In file included from src/runtime.c:11:
+new/player_modifiers.h: In function 'pc_modern_map':
+new/player_modifiers.h:33:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |   ^~
+new/player_modifiers.h:33:22: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   33 |   if(shift<4)shift=4;if(shift>8)shift=8;
+      |                      ^~
+In file included from tests/test_r85_direct_near.c:2:
+tests/test_r78_cracks.c: In function 'retail_quad':
+tests/test_r78_cracks.c:28:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |  ^~
+In file included from tests/test_r78_cracks.c:5:
+tests/test_r78_cracks.c:28:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |                                                              ^~~~~~
+fix=0 micro=0 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=0 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=0 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=0 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=0 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=0 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=0 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=0 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=0 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=0 pattern=3 lose=0 near=0 native_black=3454 high_black=13815
+fix=1 micro=0 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=0 micro=1 pattern=0 lose=0 near=0 native_black=19949 high_black=79600
+fix=0 micro=1 pattern=1 lose=0 near=0 native_black=8000 high_black=31760
+fix=0 micro=1 pattern=2 lose=0 near=0 native_black=32088 high_black=127400
+fix=0 micro=1 pattern=3 lose=0 near=0 native_black=3200 high_black=12800
+fix=0 micro=1 pattern=4 lose=0 near=0 native_black=50721 high_black=202884
+fix=0 micro=1 pattern=5 lose=0 near=0 native_black=19742 high_black=79203
+fix=1 micro=1 pattern=0 lose=0 near=1 native_black=9839 high_black=39126
+fix=1 micro=1 pattern=1 lose=0 near=1 native_black=12006 high_black=47889
+fix=1 micro=1 pattern=2 lose=0 near=1 native_black=1948 high_black=7787
+fix=1 micro=1 pattern=3 lose=0 near=0 native_black=3454 high_black=13815
+fix=1 micro=1 pattern=4 lose=0 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=5 lose=0 near=1 native_black=9617 high_black=38699
+fix=1 micro=0 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=0 pattern=0 lose=3 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=1 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=2 near=1 native_black=0 high_black=0
+fix=1 micro=1 pattern=0 lose=3 near=1 native_black=0 high_black=0
+30 original direct flat room cases complete

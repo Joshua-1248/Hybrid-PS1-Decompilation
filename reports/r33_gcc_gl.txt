@@ -1,0 +1,8 @@
+OpenGL 4.3 native triangle compute ready (CPU VRAM synchronized; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (CPU VRAM synchronized; first-use parity gate).
+OpenGL primitive parity mismatch at 0,0; retaining CPU rasterizer.
+Renderer: Software
+CPU sequence cases 140
+GL sequence cases 140
+compute committed=170 first-use checks=110 failures=0
+R33 native triangle parity, fallback, same-context SDL presentation PASS

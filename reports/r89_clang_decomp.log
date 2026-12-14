@@ -1,0 +1,19 @@
+=== test_r79_decomp ===
+512 JP 0x8003207c semantic draft comparisons PASS: complete guest RAM, GTE data/control, projection and ordering-table provenance, observed v0
+=== test_r80_decomp ===
+1024 JP NCLIP semantic cases PASS: 408 positive, 616 nonpositive; RAM, GTE, stack and return
+=== test_r81_decomp ===
+JP 8003abbc: 1024 differential cases PASS, false=688 true=336 NCLIP counts=205/106/337/376
+JP 8005defc: 1024 differential cases PASS, false=428 true=596 NCLIP counts=208/117/67/632
+=== test_r82_decomp ===
+JP screen-clipped FT4: 475 accepted, 549 rejected, 1024 RAM/GTE/tag comparisons PASS
+=== test_r83_decomp ===
+JP projected F4 marker: 289 emitted, 735 rejected, 1024 RAM/GTE/return comparisons PASS
+=== test_r84_decomp ===
+JP projected F2 line: 625 emitted, 399 rejected, 1024 full RAM/GTE/return comparisons PASS
+=== test_r85_decomp ===
+JP room GTE setup: 1024 full RAM/GTE/tag/HI-LO/return comparisons PASS; RotMatrix delegated to original library
+=== test_r86_decomp ===
+1024 original world line comparisons PASS: 448 emitted, 448 depth-rejected, 128 full buffer; RAM, GTE, tags, HI/LO and return
+=== test_r87_decomp ===
+1024 original world debug label comparisons PASS: 448 emitted, 448 depth-rejected, 128 buffer-full; RAM, GTE, tags, HI/LO and return

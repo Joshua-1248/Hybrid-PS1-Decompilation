@@ -1,0 +1,143 @@
+{
+  "target": "set_geom_offset",
+  "compiler_sha256": "0359379289db8e3904b8ed3b25b422ca631c8d71ab2f543d533c39ed2967764f",
+  "layout_sha256": "9bf2c0f402724c7ff38a4bd959ffe05a973a56666744ead9083d2a9983a6f160",
+  "recipe_sha256": "26b904710c941852e9e9cf7a521a8f828dbfacf593cc693e71d9fa987b597c08",
+  "linker_sha256": "afd2b1a348f1f49d02d5756f05b56bfee3dba6ea158e3fbf788f0eaec915300c",
+  "requested_trials": 2,
+  "unique_trials": 2,
+  "compiled": 2,
+  "failed": 0,
+  "distinct_outputs": 1,
+  "exact_trials": 2,
+  "exact_repeat": {
+    "id": "repeat_exact",
+    "choices": [],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+    "status": "compiled",
+    "score": [
+      false,
+      0,
+      0,
+      0
+    ],
+    "candidate_bytes": 24,
+    "expected_bytes": 24,
+    "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "exact_bytes_at_address": true,
+    "aligned_edit_word_count": 0,
+    "positional_word_distance": 0,
+    "seconds": 3.654
+  },
+  "elapsed_seconds": 10.919,
+  "baseline": {
+    "id": "trial_0000",
+    "choices": [],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+    "status": "compiled",
+    "score": [
+      false,
+      0,
+      0,
+      0
+    ],
+    "candidate_bytes": 24,
+    "expected_bytes": 24,
+    "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "exact_bytes_at_address": true,
+    "aligned_edit_word_count": 0,
+    "positional_word_distance": 0,
+    "seconds": 5.414
+  },
+  "best": {
+    "id": "trial_0000",
+    "choices": [],
+    "flags": [
+      "-O2",
+      "-G0"
+    ],
+    "g": 8,
+    "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+    "status": "compiled",
+    "score": [
+      false,
+      0,
+      0,
+      0
+    ],
+    "candidate_bytes": 24,
+    "expected_bytes": 24,
+    "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+    "exact_bytes_at_address": true,
+    "aligned_edit_word_count": 0,
+    "positional_word_distance": 0,
+    "seconds": 5.414
+  },
+  "ranked": [
+    {
+      "id": "trial_0000",
+      "choices": [],
+      "flags": [
+        "-O2",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+      "status": "compiled",
+      "score": [
+        false,
+        0,
+        0,
+        0
+      ],
+      "candidate_bytes": 24,
+      "expected_bytes": 24,
+      "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+      "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+      "exact_bytes_at_address": true,
+      "aligned_edit_word_count": 0,
+      "positional_word_distance": 0,
+      "seconds": 5.414
+    },
+    {
+      "id": "trial_0001",
+      "choices": [],
+      "flags": [
+        "-O1",
+        "-G0"
+      ],
+      "g": 8,
+      "source_sha256": "1c1edfe9527cb94bb2d882a7c7386e7956c80bc6047d106d04845f553dda7a48",
+      "status": "compiled",
+      "score": [
+        false,
+        0,
+        0,
+        0
+      ],
+      "candidate_bytes": 24,
+      "expected_bytes": 24,
+      "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+      "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+      "exact_bytes_at_address": true,
+      "aligned_edit_word_count": 0,
+      "positional_word_distance": 0,
+      "seconds": 3.466
+    }
+  ],
+  "failures": [],
+  "scope": "Candidate search only; no automatic promotion."
+}

@@ -1,0 +1,9 @@
+All 16 R146 GCC / R147 GCC / R147 Clang rendered-frame and native-VRAM hashes agree; each R147 compiler separately checks full byte parity between scoped and unscoped rendering.
+(0, 0, 1): R146 ('48', '192', '24', '24') -> R147 GCC ('2', '8', '1', '1') Clang ('2', '8', '1', '1') (program calls, binds, program queries, barriers)
+(0, 1, 1): R146 ('48', '192', '24', '24') -> R147 GCC ('2', '8', '1', '19') Clang ('2', '8', '1', '19') (program calls, binds, program queries, barriers)
+(0, 2, 1): R146 ('48', '184', '26', '24') -> R147 GCC ('14', '40', '7', '5') Clang ('14', '40', '7', '5') (program calls, binds, program queries, barriers)
+(0, 3, 1): R146 ('48', '192', '24', '24') -> R147 GCC ('4', '16', '2', '2') Clang ('4', '16', '2', '2') (program calls, binds, program queries, barriers)
+(1, 0, 1): R146 ('96', '432', '48', '52') -> R147 GCC ('49', '58', '1', '9') Clang ('49', '58', '1', '9') (program calls, binds, program queries, barriers)
+(1, 1, 1): R146 ('96', '432', '48', '52') -> R147 GCC ('49', '58', '1', '24') Clang ('49', '58', '1', '24') (program calls, binds, program queries, barriers)
+(1, 2, 1): R146 ('90', '392', '46', '48') -> R147 GCC ('51', '82', '7', '13') Clang ('51', '82', '7', '13') (program calls, binds, program queries, barriers)
+(1, 3, 1): R146 ('96', '432', '48', '52') -> R147 GCC ('50', '68', '2', '10') Clang ('50', '68', '2', '10') (program calls, binds, program queries, barriers)

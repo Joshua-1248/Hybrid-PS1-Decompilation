@@ -1,0 +1,19 @@
+pass=0 color=0 median=64.513 FPS 15.501 ms reads=0
+pass=0 color=1 median=72.150 FPS 13.860 ms reads=0
+pass=0 exact cases=36 pairs=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=0 schedule=0 dma_pair=0 warp=0 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=1 color=0 median=29.534 FPS 33.859 ms reads=432
+pass=1 color=1 median=34.430 FPS 29.044 ms reads=432
+pass=1 exact cases=36 pairs=0 checks=0 reads=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+pass=2 color=0 median=43.541 FPS 22.967 ms reads=216
+pass=2 color=1 median=40.085 FPS 24.947 ms reads=216
+pass=2 exact cases=36 pairs=1390 checks=2 reads=1392 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+malformed output: exact CPU replay PASS

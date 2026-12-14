@@ -1,0 +1,6 @@
+IRQ enable, latch, CPU acknowledgement and rearm PASS
+Active ADPCM fetch second 8-byte IRQ address PASS
+Late enable on active block PASS
+Manual transfer wrap PASS
+DMA4 read and write IRQ PASS
+Host audio draining, bounded stall, fast-forward and threshold PASS

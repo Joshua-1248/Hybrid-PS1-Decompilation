@@ -1,0 +1,13 @@
+python3 tools/generate.py "bin/game/STARTUP/P69.EXE"
+Traceback (most recent call last):
+  File "/mnt/data/work/Hybrid_PC_R161/tools/generate.py", line 6, in <module>
+    b=Path(sys.argv[1]).read_bytes(); assert hashlib.sha256(b).hexdigest()=='968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401','wrong retail image'
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'bin/game/STARTUP/P69.EXE'
+make: *** [Makefile:17: generate] Error 1
+exit=2

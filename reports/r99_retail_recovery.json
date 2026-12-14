@@ -1,0 +1,127 @@
+{
+  "exes": {
+    "jp_main": {
+      "filename": "P69.EXE",
+      "sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+      "bytes": 831488,
+      "entry": "0x8006c8c0",
+      "header_gp": "0x0",
+      "load_address": "0x80010000",
+      "payload_bytes": 829440
+    },
+    "eu_main": {
+      "filename": "P69.EXE",
+      "sha256": "1ed9da06062c19fdc9decfc1915542b428ae865125c273219c323eaea381188d",
+      "bytes": 862208,
+      "entry": "0x800727a4",
+      "header_gp": "0x0",
+      "load_address": "0x80010000",
+      "payload_bytes": 860160
+    },
+    "jp_boot": {
+      "filename": "SLPS_011.02",
+      "sha256": "b909e1b1edf50800a5d0f7e117d85f44f34a2be6b45fc8aebec41e3d672fa6a6",
+      "bytes": 178176,
+      "entry": "0x801b3d98",
+      "header_gp": "0x0",
+      "load_address": "0x801b0000",
+      "payload_bytes": 176128
+    },
+    "eu_boot": {
+      "filename": "SLES_035.31",
+      "sha256": "4433984ddc82bb1aba3f01e56f34215affd37af255055b6e303b484e5317eb59",
+      "bytes": 178176,
+      "entry": "0x801b3ad8",
+      "header_gp": "0x0",
+      "load_address": "0x801b0000",
+      "payload_bytes": 176128
+    }
+  },
+  "verified_asm_ranges": 256,
+  "verified_asm_bytes": 229364,
+  "generated_instruction_sites": 114697,
+  "expected_instruction_sites": 114697,
+  "newly_recovered_graphics_sites": 1117,
+  "graphics": [
+    {
+      "start": "0x8002A0FC",
+      "name": "model_pipeline_p37_000",
+      "end": "0x8002A1FC",
+      "previous_sites": 0,
+      "recovered_sites": 64,
+      "current_sites": 64,
+      "expected_sites": 64,
+      "retail_sha256": "4936f39be78255041ddf084def57ecf47d3002c5844db17b8eb4f3a0721f1aee"
+    },
+    {
+      "start": "0x8002A304",
+      "name": "split_8002a304",
+      "end": "0x8002B32C",
+      "previous_sites": 362,
+      "recovered_sites": 672,
+      "current_sites": 1034,
+      "expected_sites": 1034,
+      "retail_sha256": "a036f5c6ef24091a90c4809323b2a187c5e3a0c02a437db63b4944be96e5cbe6"
+    },
+    {
+      "start": "0x80030224",
+      "name": "render_visible_room_geometry",
+      "end": "0x8003207C",
+      "previous_sites": 1942,
+      "recovered_sites": 0,
+      "current_sites": 1942,
+      "expected_sites": 1942,
+      "retail_sha256": "d0613cca8ecece139a94fc6b3e205dfcb69f0107051e6b2c1f73cc67645b20ea"
+    },
+    {
+      "start": "0x8003213C",
+      "name": "room_emit_subdivided_flat_quad",
+      "end": "0x80032610",
+      "previous_sites": 0,
+      "recovered_sites": 309,
+      "current_sites": 309,
+      "expected_sites": 309,
+      "retail_sha256": "b61045a6cd147216b9f18e0ea68cc8680947f12c1d42a82704d48be87650f100"
+    },
+    {
+      "start": "0x80032610",
+      "name": "room_emit_subdivided_textured_quad",
+      "end": "0x80032DD4",
+      "previous_sites": 425,
+      "recovered_sites": 72,
+      "current_sites": 497,
+      "expected_sites": 497,
+      "retail_sha256": "79b765b65e175a549c85f4e362801448dc21fa68d04acd42b6f23410c1460007"
+    }
+  ],
+  "jp_ecd_selector_targets": [
+    "0x8002f044",
+    "0x8002f094",
+    "0x8002f0ac",
+    "0x8002f6d0",
+    "0x8002f0c8",
+    "0x8002f2cc",
+    "0x8002f3a4",
+    "0x8002f4ac",
+    "0x8002f548",
+    "0x8002f5fc",
+    "0x8002f614",
+    "0x8002f5e8",
+    "0x8002f254",
+    "0x8002f6bc"
+  ],
+  "jp_ecd_selector_14_15_fallback": "0x8002f6d0",
+  "generation": {
+    "sections": 1382,
+    "code_bytes": 458788,
+    "matching_source_bytes": 229424,
+    "block_entries": 20426,
+    "translation_units": 58,
+    "immutable_code_ranges": 17,
+    "unsupported_instruction_emissions": {
+      "trap": 188
+    },
+    "unsupported_delay_sites": []
+  },
+  "scope": "Retail authentication and static C lowering coverage only. No EU function-address equivalence, no newly matched historical C, no gameplay or production rebuild claim."
+}

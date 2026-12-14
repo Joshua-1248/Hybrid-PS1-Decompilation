@@ -1,0 +1,24 @@
+subpixel span coverage: 3832320 samples PASS
+CPU 120 tagged warp sequences PASS
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+GL 120 tagged warp sequences PASS
+warp commits=112 checks=240 failures=0
+warp mode=0 color=0 perspective=0 median 64.999 FPS 15.385 ms
+warp mode=0 color=0 perspective=1 median 53.575 FPS 18.665 ms
+warp mode=0 color=1 perspective=0 median 61.308 FPS 16.311 ms
+warp mode=0 color=1 perspective=1 median 46.897 FPS 21.323 ms
+warp benchmark mode=0 commits=0 checks=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+warp mode=1 color=0 perspective=0 median 66.374 FPS 15.066 ms
+warp mode=1 color=0 perspective=1 median 52.489 FPS 19.052 ms
+warp mode=1 color=1 perspective=0 median 60.192 FPS 16.614 ms
+warp mode=1 color=1 perspective=1 median 50.601 FPS 19.763 ms
+warp benchmark mode=1 commits=0 checks=0 failures=0
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+warp mode=2 color=0 perspective=0 median 46.217 FPS 21.637 ms
+warp mode=2 color=0 perspective=1 median 38.482 FPS 25.986 ms
+warp mode=2 color=1 perspective=0 median 40.151 FPS 24.906 ms
+warp mode=2 color=1 perspective=1 median 35.354 FPS 28.285 ms
+warp benchmark mode=2 commits=832 checks=24 failures=0

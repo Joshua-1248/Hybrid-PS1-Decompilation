@@ -1,0 +1,26 @@
+{
+  "unchanged": 2214,
+  "changed": [
+    "README.md",
+    "decomp_drafts/README.md",
+    "tools/decomp_inventory.py"
+  ],
+  "added": [
+    "decomp_drafts/model_renderer_8002a304.c",
+    "decomp_drafts/renderer_entry_shared.h",
+    "decomp_drafts/room_renderer_entry_80030224.c",
+    "reports/R101_RELEASE_NOTES.md",
+    "reports/R101_decomp_inventory/partial_room.json",
+    "reports/R101_decomp_inventory/rendering_address_window.csv",
+    "reports/R101_decomp_inventory/summary.json",
+    "reports/R101_decomp_inventory/unmatched_asm.csv",
+    "reports/r101_clang_renderer.log",
+    "reports/r101_gcc_renderer.log",
+    "reports/r101_inventory.log",
+    "tests/r101_entry_oracle.c",
+    "tests/test_r101_renderer_entry.c",
+    "tools/test_r101_renderer_entry.py"
+  ],
+  "removed": [],
+  "production_binaries_unchanged": true
+}

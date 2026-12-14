@@ -1,0 +1,5 @@
+{'sections': 1382, 'code_bytes': 458788, 'matching_source_bytes': 229424, 'block_entries': 20426, 'translation_units': 58, 'immutable_code_ranges': 17, 'unsupported_instruction_emissions': {'trap': 188}, 'unsupported_delay_sites': []}
+gcc: fresh authenticated JP instruction blocks, hash-pinned R93 runtime services; synthetic fixtures
+flat 1024 comparisons PASS: 54 empty, 970 emitted (290 multiple), 3096 F4 and 0 GT4 packets
+textured 1024 comparisons PASS: 202 empty, 822 emitted (246 multiple), 428 F4 and 1808 GT4 packets
+model-file loader 512 comparisons PASS (CD load and relocation seams)

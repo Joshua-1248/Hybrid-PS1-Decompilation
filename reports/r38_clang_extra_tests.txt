@@ -1,0 +1,53 @@
+=== test_renderer ===
+Renderer menu, default, saved settings, invalid/legacy settings, reset preservation and GPU candidate policy PASS
+=== test_renderer_sdl ===
+Renderer: Software
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+OpenGL renderer rejected: llvmpipe (LLVM 19.1.7, 256 bits)
+Hardware OpenGL unavailable; falling back to Software.
+Renderer: Software
+Renderer: Software
+Same-window software/GL texture readback, 2 actual GL drivers, fallback and recreation PASS
+=== test_r33_gl ===
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded opaque affine; native VRAM read-only).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL primitive parity mismatch at 0,0; retaining CPU rasterizer.
+Renderer: Software
+CPU sequence cases 140
+GL sequence cases 140
+compute committed=170 first-use checks=110 failures=0
+R34 suite uploaded=217579520 transfers=260 readback=8574720 hits=3040 R33 baseline=587202560
+R34 cache step 0 upload=1703936 calls=2 readback=36608 unchanged bands=0
+R34 cache step 1 upload=0 calls=0 readback=36608 unchanged bands=26
+R34 cache step 2 upload=0 calls=0 readback=36608 unchanged bands=26
+R34 cache step 3 upload=0 calls=0 readback=36608 unchanged bands=26
+R34 cache step 4 upload=65536 calls=1 readback=36608 unchanged bands=25
+R34 cache step 5 upload=65536 calls=1 readback=36608 unchanged bands=25
+R34 cache step 6 upload=65536 calls=1 readback=36608 unchanged bands=25
+R34 cache step 7 upload=1703936 calls=2 readback=36608 unchanged bands=0
+R34 cache step 8 upload=65536 calls=1 readback=36608 unchanged bands=25
+R34 cache step 9 upload=0 calls=0 readback=36608 unchanged bands=26
+R34 native triangle parity, persistent cache, fallback, same-context SDL presentation PASS
+=== test_r35_gl ===
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+CPU quad parity: 560 full-VRAM comparisons
+CPU synthetic rep=0 frames=30 seconds=0.066009 fps=454.485 ms=2.200 hash=b693dd67a77fd826
+CPU synthetic rep=1 frames=30 seconds=0.064467 fps=465.352 ms=2.149 hash=b693dd67a77fd826
+CPU synthetic rep=2 frames=30 seconds=0.061593 fps=487.071 ms=2.053 hash=b693dd67a77fd826
+CPU median 465.352 FPS 2.149 ms/frame
+GL quad parity: 560 full-VRAM comparisons
+parity gpu=870 checks=110 failures=0
+parity batches=310 readbacks=670 unbatched=980
+GL synthetic rep=0 frames=30 seconds=0.064614 fps=464.299 ms=2.154 hash=b693dd67a77fd826
+GL synthetic rep=1 frames=30 seconds=0.074731 fps=401.441 ms=2.491 hash=b693dd67a77fd826
+GL synthetic rep=2 frames=30 seconds=0.079648 fps=376.656 ms=2.655 hash=b693dd67a77fd826
+GL median 401.441 FPS 2.491 ms/frame
+benchmark gpu=2724 checks=12 upload=113115136 readback bytes=36345024
+benchmark batches=1356 readbacks=1380 unbatched=2736
+=== test_raster ===
+GPU rasterizer checks passed: 14 groups (top-left fill, quads, offset/clip, Gouraud, 4-bit CLUT textures, modulation, 4 blend modes, mask, lines/polylines, VRAM copy, dither, cull, 15/24-bit output, texpage/invalid command)
+=== test_menu_layout ===
+426 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings

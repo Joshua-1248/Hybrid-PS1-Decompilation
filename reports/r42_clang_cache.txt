@@ -1,0 +1,24 @@
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=16 checks=6 failures=0 readback_bytes=8431776
+OpenGL enhanced blend/mask audit: committed=16 oracle_checks=8 destination_upload_bytes=1078432
+OpenGL enhanced exact upload cache: destination_saved=98172 plan_saved=60392 destination_hits=10 plan_hits=12
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=16 oracle_checks=2 readback_bytes_saved=5116624
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=16 checks=6 failures=0 readback_bytes=8431776
+OpenGL enhanced blend/mask audit: committed=16 oracle_checks=8 destination_upload_bytes=1078432
+OpenGL enhanced exact upload cache: destination_saved=98172 plan_saved=60392 destination_hits=10 plan_hits=12
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=16 oracle_checks=2 readback_bytes_saved=5116624
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced triangle compute ready (bounded affine/perspective with PS1 blending/masking; native VRAM read-only).
+OpenGL audit: native triangles=0 checks=0 failures=0 batches=0 readbacks=0 upload=1048576 readback_bytes=0; enhanced triangles=16 checks=6 failures=0 readback_bytes=8431776
+OpenGL enhanced blend/mask audit: committed=16 oracle_checks=8 destination_upload_bytes=1176604
+OpenGL enhanced exact upload cache: destination_saved=0 plan_saved=0 destination_hits=0 plan_hits=0
+OpenGL perspective audit: committed=0 oracle_checks=0 ambiguous_CPU_fallback=0
+OpenGL compact enhanced audit: committed=16 oracle_checks=2 readback_bytes_saved=5116624
+context session 1: 24 exact display/VRAM comparisons, destination_saved=98172 plan_saved=60392 destination_hits=10 plan_hits=12 failures=0
+context session 2: 24 exact display/VRAM comparisons, destination_saved=98172 plan_saved=60392 destination_hits=10 plan_hits=12 failures=0
+cache disabled: all 24 exact display/VRAM comparisons PASS

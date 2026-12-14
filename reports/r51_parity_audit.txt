@@ -1,0 +1,13 @@
+gcc matrix_0: 64 frame and VRAM hashes MATCH
+gcc matrix_1: 64 frame and VRAM hashes MATCH
+gcc matrix_quad_1: 64 frame and VRAM hashes MATCH
+gcc visual_0: 10 frame and VRAM hashes MATCH
+gcc visual_1: 10 frame and VRAM hashes MATCH
+gcc high_1: 3 frame and VRAM hashes MATCH
+clang matrix_0: 64 frame and VRAM hashes MATCH
+clang matrix_1: 64 frame and VRAM hashes MATCH
+clang matrix_quad_1: 64 frame and VRAM hashes MATCH
+clang visual_0: 10 frame and VRAM hashes MATCH
+clang visual_1: 10 frame and VRAM hashes MATCH
+clang high_1: 3 frame and VRAM hashes MATCH
+384 matrix + 46 timed frame/VRAM comparisons passed.

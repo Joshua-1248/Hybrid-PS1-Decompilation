@@ -1,0 +1,5 @@
+#include "runtime.h"
+#include "audio.h"
+#include <assert.h>
+#include <stdlib.h>
+int main(void){H*h=calloc(1,sizeof *h);assert(h);uint32_t value;audio_reset();assert(spu_write(h,0x1f801daa,2,0xc000));assert(spu_write(h,0x1f801daC,2,4));h->steps=256*384;spu_update(h);assert(spu_read(h,0x1f801dae,2,&value));assert(value&0x800);free(h);return 0;}

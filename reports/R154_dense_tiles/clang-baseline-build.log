@@ -1,0 +1,46 @@
+In file included from tests/test_r154_dense_gl.c:3:
+In file included from tests/test_r149_rapid_effects.c:3:
+In file included from tests/test_r148_close_effects.c:3:
+In file included from tests/test_r106_corrected_batch.c:3:
+In file included from tests/test_r56_dma_pair.c:3:
+tests/test_r52_quad_schedule.c:19:13: warning: unused function 'cases' [-Wunused-function]
+   19 | static void cases(int pass,int color,int wide){
+      |             ^~~~~
+tests/test_r52_quad_schedule.c:33:13: warning: unused function 'benchmark' [-Wunused-function]
+   33 | static void benchmark(int pass,int color){double fps[3];uint64_t total_reads=0,b0=0,b1=0,d0,s0,d1,s1;glh_pair_stats(&b0,NULL,NULL);glh_pair_schedule_stats(&d0,&s0);
+      |             ^~~~~~~~~
+In file included from tests/test_r154_dense_gl.c:3:
+In file included from tests/test_r149_rapid_effects.c:3:
+In file included from tests/test_r148_close_effects.c:3:
+In file included from tests/test_r106_corrected_batch.c:3:
+tests/test_r56_dma_pair.c:18:13: warning: unused function 'scene' [-Wunused-function]
+   18 | static void scene(int f,int kind){
+      |             ^~~~~
+tests/test_r56_dma_pair.c:33:13: warning: unused function 'automatic_policy' [-Wunused-function]
+   33 | static void automatic_policy(int enabled){for(unsigned i=0;i<5;i++){if(enabled)assert(!unsetenv(policy_env[i]));else assert(!setenv(policy_env[i],"0",1));}}
+      |             ^~~~~~~~~~~~~~~~
+In file included from tests/test_r154_dense_gl.c:3:
+In file included from tests/test_r149_rapid_effects.c:3:
+In file included from tests/test_r148_close_effects.c:3:
+tests/test_r106_corrected_batch.c:7:13: warning: unused function 'tagged_run' [-Wunused-function]
+    7 | static void tagged_run(int count,int style,int variation,int split){
+      |             ^~~~~~~~~~
+tests/test_r106_corrected_batch.c:31:13: warning: unused function 'overlay_resolve' [-Wunused-function]
+   31 | static void*overlay_resolve(const char*n){void*p=count_resolve(n);if(!strcmp(n,"glGetBufferSubData")){void(*f)(unsigned,ptrdiff_t,ptrdiff_t,void*)=overlay_fault_read;memcpy(&p,&f,sizeof p);}return p;}
+      |             ^~~~~~~~~~~~~~~
+tests/test_r106_corrected_batch.c:32:17: warning: unused function 'options' [-Wunused-function]
+   32 | static unsigned options(int style,int color){return (color?PC_TRUE_COLOR:0)|(style==0?PC_NO_WARP:style==1?PC_NO_AFFINE:PC_NO_WARP|PC_NO_AFFINE);}
+      |                 ^~~~~~~
+In file included from tests/test_r154_dense_gl.c:3:
+In file included from tests/test_r149_rapid_effects.c:3:
+tests/test_r148_close_effects.c:17:13: warning: unused function 'effects' [-Wunused-function]
+   17 | static void effects(int size,int blend,int mask){
+      |             ^~~~~~~
+In file included from tests/test_r154_dense_gl.c:3:
+tests/test_r149_rapid_effects.c:5:13: warning: unused function 'rapid' [-Wunused-function]
+    5 | static void rapid(int blend,int mask,int layers){
+      |             ^~~~~
+tests/test_r149_rapid_effects.c:14:13: warning: unused function 'rapid_setup' [-Wunused-function]
+   14 | static void rapid_setup(int color,int white,int pattern){effect_setup(color,pattern);if(white){g0(0x02ffffff);g0(xy(0,0));g0(xy(320,240));}}
+      |             ^~~~~~~~~~~
+10 warnings generated.

@@ -1,0 +1,12 @@
+65536 RGB15 values + 20000 randomized wrapped display, packed color, sentinel, odd tail and guard comparisons PASS
+display rep=0 old_ms=1.507521 new_ms=1.411536
+color rep=0 pack_old_ms=3.589235 pack_new_ms=1.269185 commit_old_ms=1.789621 commit_new_ms=1.470569
+display rep=1 old_ms=1.142982 new_ms=1.266527
+color rep=1 pack_old_ms=1.379877 pack_new_ms=1.290387 commit_old_ms=1.726878 commit_new_ms=1.252640
+display rep=2 old_ms=1.018361 new_ms=1.134493
+color rep=2 pack_old_ms=1.207572 pack_new_ms=1.215993 commit_old_ms=2.234954 commit_new_ms=1.183992
+display rep=3 old_ms=1.012350 new_ms=1.031727
+color rep=3 pack_old_ms=1.177434 pack_new_ms=1.153882 commit_old_ms=1.671015 commit_new_ms=1.348577
+display rep=4 old_ms=1.168954 new_ms=1.311046
+color rep=4 pack_old_ms=1.200692 pack_new_ms=1.171635 commit_old_ms=1.696981 commit_new_ms=1.325631
+checksum=0

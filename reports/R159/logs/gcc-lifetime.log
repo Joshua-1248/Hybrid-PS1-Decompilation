@@ -1,0 +1,24 @@
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+PASS resize 320x240 color=1 batches=1
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+PASS resize 960x720 color=1 batches=1
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 2048x1024, True Color=1, raster=1, direct display ready.
+PASS resize 640x480 color=1 batches=1
+OpenGL resident enhanced surface: 3072x1536, True Color=0, raster=1, direct display ready.
+PASS resize 960x720 color=0 batches=0
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+PASS resize 960x720 color=1 batches=1
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 1024x512, True Color=1, raster=1, direct display ready.
+PASS resize 320x240 color=1 batches=1
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+PASS failed deferred batch: exact native replay, rejected enhanced output and surface recreation

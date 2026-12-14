@@ -1,0 +1,30 @@
+{
+  "retail_sha256": "968f3ed561728c4212b44a3593fcf4d5331f9858a6a482e78ba8581bb5b32401",
+  "layout_sha256": "73c77af3b5d43e66675d45459b5fa3c9e6b0ebd8557449e820a73c28180d6093",
+  "bytes": {
+    "data": 366863,
+    "align": 2394,
+    "asm": 229364,
+    "c": 229424,
+    "reserve": 1395
+  },
+  "intervals": {
+    "data": 1627,
+    "align": 961,
+    "asm": 256,
+    "c": 1126,
+    "reserve": 4
+  },
+  "matching_c_percent": 50.006538967889306,
+  "unmatched_ranges": 256,
+  "unmatched_bytes": 229364,
+  "staged_ranges": 26,
+  "staged_bytes": 34324,
+  "conventional_candidate_ranges": 62,
+  "asm_with_asm_shape_peer": 78,
+  "asm_with_c_shape_peer": 0,
+  "asm_with_c_exact_peer": 0,
+  "direct_cross_interval_transfers": 5081,
+  "possible_data_code_pointers": 1284,
+  "scope": "Historical labels only; shape/pointer leads are heuristic, no promotion."
+}

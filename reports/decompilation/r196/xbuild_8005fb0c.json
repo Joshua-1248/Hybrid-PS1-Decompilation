@@ -1,0 +1,28 @@
+{
+  "target": "xbuild_8005fb0c",
+  "target_address": "0x8005fb0c",
+  "candidate_address": "0x8005fb0c",
+  "address_correct": true,
+  "expected_bytes": 408,
+  "candidate_bytes": 408,
+  "expected_sha256": "dfbbd563ff8acdf415ea7637a5c7ddc2efa04f9cde6a8cfdabe98715b9070413",
+  "candidate_sha256": "dfbbd563ff8acdf415ea7637a5c7ddc2efa04f9cde6a8cfdabe98715b9070413",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion.",
+  "name": "xbuild_8005fb0c",
+  "variant": "repeat",
+  "flags": [
+    "-O2",
+    "-G0",
+    "-fno-cse-follow-jumps"
+  ],
+  "maspsx_small_data": 0,
+  "source_sha256": "863f9968ebd5cdba0c790a87ce9b0b2169e5ec06a2b3ced5f49286be8439ce8c",
+  "source": "reference/matching_c/xbuild_8005fb0c.c",
+  "status": "exact",
+  "independent_recompilation_exact": true
+}

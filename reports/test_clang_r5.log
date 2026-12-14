@@ -1,0 +1,22 @@
+8001bdfc: 128/128 passed
+80027db4: 128/128 passed
+80032dd4: 128/128 passed
+8004446c: 128/128 passed
+80044560: 128/128 passed
+80049158: 128/128 passed
+8006a038: 128/128 passed
+8006c8b8: 128/128 passed
+8006f11c: 128/128 passed
+8006f158: 128/128 passed
+80082258: 128/128 passed
+8004cdd8: 128/128 passed
+8004cdf4: 128/128 passed
+8004ce10: 128/128 passed
+8004ce48: 128/128 passed
+8006f210: 128/128 passed
+8006f22c: 128/128 passed
+8004d038: 128/128 passed (translated caller -> native random -> translated caller)
+80038ee4: 128/128 passed (native C -> translated angle helper -> native C)
+80038f40: 128/128 passed (native C -> translated angle helper -> native C)
+2560 differential cases passed
+3 fail-closed boundary tests passed

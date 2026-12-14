@@ -1,0 +1,16 @@
+{
+  "target": "set_geom_offset",
+  "target_address": "0x8006e87c",
+  "candidate_address": "0x8006e87c",
+  "address_correct": true,
+  "expected_bytes": 24,
+  "candidate_bytes": 24,
+  "expected_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+  "candidate_sha256": "9aa95b09a0c5f31d49c3f954d1bc4cbe5101b46feb9a7a9a92673d0716fdfcf1",
+  "exact_bytes_at_address": true,
+  "positional_word_distance": 0,
+  "aligned_edit_word_count": 0,
+  "mismatches": [],
+  "alignment": [],
+  "scope": "Byte comparison only. Exact is evidence for this candidate, not historical toolchain proof or a promotion."
+}

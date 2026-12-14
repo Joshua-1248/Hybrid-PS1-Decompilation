@@ -1,0 +1,11 @@
+clang -Isrc -Ireference -Inew -std=c11 -fwrapv -fno-strict-aliasing -Wall -Wextra -O2 tests/test_r172_uniform_index.c -ldl -lm -o build/clang/test_r172_uniform_index
+In file included from tests/test_r172_uniform_index.c:6:
+In file included from tests/../new/gl_primitives.c:423:
+tests/../new/gl_surface.inc:864:13: warning: unused function 'pb_replace_all' [-Wunused-function]
+  864 | static void pb_replace_all(char**src,const char*old,const char*new){while(strstr(*src,old))if(!rg_replace(src,old,new))break;}
+      |             ^~~~~~~~~~~~~~
+1 warning generated.
+build/clang/test_r172_uniform_index
+linear=1 lookups=4096 probes=526336 driver_calls=256
+linear=0 lookups=4096 probes=5920 driver_calls=256
+R172 uniform key separation, missing locations, full capacity fallback, cached values and lifecycle reset PASS

@@ -1,0 +1,6 @@
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+Frames presented: 120 in 2.08 s (57.78 fps), guest vblanks 120, audio samples 88187
+Host phase audit: frames=120 guest_frames=120 guest_ms=634.501 extraction_ms=1.696 presentation_ms=387.784 pacing_ms=974.726 (totals; guest includes GPU readbacks)

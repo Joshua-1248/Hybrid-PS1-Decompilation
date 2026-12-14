@@ -1,0 +1,11 @@
+R47 archive files: 1132
+Unchanged: 1126
+Changed: 6
+Makefile
+README.md
+bin/hybrid_pc_clang
+bin/hybrid_pc_gcc
+new/gl_high.inc
+src/gpu.c
+Added: 47
+All reference/ and tools/ files and notices unchanged. Explicit whitelist excludes proprietary retail data, generated AOT source, build cache and saves.

@@ -1,0 +1,9 @@
+In file included from tests/test_r82_cracks.c:2:
+tests/test_r78_cracks.c: In function ‘retail_quad’:
+tests/test_r78_cracks.c:28:2: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |  ^~
+In file included from tests/test_r78_cracks.c:5:
+tests/test_r78_cracks.c:28:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   28 |  if(h->stopped)fprintf(stderr,"retail emit: %s\n",h->reason);assert(!h->stopped&&h->pc==RETURN_PC);
+      |                                                              ^~~~~~

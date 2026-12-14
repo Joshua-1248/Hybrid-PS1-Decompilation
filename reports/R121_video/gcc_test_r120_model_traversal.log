@@ -1,0 +1,26 @@
+traversal block 0: 1024 full-state comparisons passed (AOT), original_ns=327009 native_ns=86509
+branch 8002b2fc=344
+branch 8002a690=680
+traversal block 1: 1024 full-state comparisons passed (AOT), original_ns=1287029 native_ns=186211
+branch 8002a71c=608
+branch 8002a72c=416
+traversal block 2: 1024 full-state comparisons passed (AOT), original_ns=496704 native_ns=204237
+branch 8002b2e8=680
+branch 8002a72c=344
+traversal block 3: 1024 full-state comparisons passed (AOT), original_ns=594625 native_ns=201975
+branch 8002a744=768
+branch 8002b2e8=256
+traversal block 4: 1024 full-state comparisons passed (AOT), original_ns=515940 native_ns=99536
+branch 8002a75c=128
+branch 8002a760=128
+branch 8002a764=128
+branch 8002a768=128
+branch 8002a76c=128
+branch 8002a770=128
+branch 8002a774=128
+branch 8002a778=128
+traversal block 5: 1024 full-state comparisons passed (AOT), original_ns=459456 native_ns=120979
+branch 8002b2fc=344
+branch 8002a670=680
+192 exact-budget comparisons and 192 one-step-short guards passed
+39 invalid state guards passed

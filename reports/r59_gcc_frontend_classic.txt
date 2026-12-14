@@ -1,0 +1,10 @@
+hybrid_pc_gcc classic save and two restores via real SDL key events PASS
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quicksave saved [/tmp/h59/run/hybrid_pc_gcc-classic.cfg.quicksave]
+Quickload restored [/tmp/h59/run/hybrid_pc_gcc-classic.cfg.quicksave]
+Quickload restored [/tmp/h59/run/hybrid_pc_gcc-classic.cfg.quicksave]
+Frames presented: 102 in 1.82 s (56.07 fps), guest vblanks 71, audio samples 52177
+Host phase audit: frames=102 guest_frames=100 guest_ms=561.790 extraction_ms=1.285 presentation_ms=425.027 pacing_ms=710.196 (totals; guest includes GPU readbacks)
+

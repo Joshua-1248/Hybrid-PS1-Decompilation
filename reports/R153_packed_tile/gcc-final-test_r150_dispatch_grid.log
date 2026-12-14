@@ -1,0 +1,50 @@
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+PASS 1,064,960 launch plans; 1025 logical groups -> 1026 launched (old 2048)
+blend=0 white=0 mask=0 paired=48 launches=48 groups=461628 frame=e2386011b33b2552 vram=bdb91428e701bf72
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=0 white=1 mask=1 paired=48 launches=48 groups=461628 frame=1d116a9a34c740b1 vram=e1fd69c889979e1f
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=1 white=0 mask=1 paired=48 launches=48 groups=461628 frame=79d2919a89cfd25b vram=06c7c4303d36853e
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=1 white=1 mask=2 paired=48 launches=48 groups=461628 frame=5017e33448d6631c vram=698d6fbf1ab0279a
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=2 white=0 mask=2 paired=48 launches=48 groups=461628 frame=fb1b24d4a09238d3 vram=a98d93d77e1fe193
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=2 white=1 mask=3 paired=48 launches=48 groups=461628 frame=9252641f49b191f2 vram=e43a5dfc15efd135
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=3 white=0 mask=3 paired=48 launches=48 groups=461628 frame=8678af61db034c00 vram=44f9578b6bc6a951
+OpenGL device: vendor=Mesa renderer=llvmpipe (LLVM 19.1.7, 256 bits) version=4.5 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL 4.3 native triangle compute ready (persistent VRAM cache; CPU authoritative; first-use parity gate).
+OpenGL enhanced policy: quad=1 schedule=1 dma_pair=1 warp=1 replay=0 (eligible draws only).
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+OpenGL resident enhanced surface: 3072x1536, True Color=1, raster=1, direct display ready.
+blend=3 white=1 mask=0 paired=48 launches=48 groups=461628 frame=bf8a3498a262b79a vram=6b98c211737527e2
+PASS 8 sustained 24-quad paired-dispatch full-frame/native VRAM comparisons

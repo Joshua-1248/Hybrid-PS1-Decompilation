@@ -1,0 +1,10 @@
+gcc gl=0: 64/64 display and native hashes identical
+gcc gl=0: 10/10 timed workload display and native hashes identical
+gcc gl=1: 64/64 display and native hashes identical
+gcc gl=1: 10/10 timed workload display and native hashes identical
+gcc: 34/34 whole-surface fill/copy hash sets identical
+clang gl=0: 64/64 display and native hashes identical
+clang gl=0: 10/10 timed workload display and native hashes identical
+clang gl=1: 64/64 display and native hashes identical
+clang gl=1: 10/10 timed workload display and native hashes identical
+clang: 34/34 whole-surface fill/copy hash sets identical

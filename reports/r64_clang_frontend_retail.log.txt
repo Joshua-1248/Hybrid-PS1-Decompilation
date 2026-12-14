@@ -1,0 +1,23 @@
+Renderer: Software
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+Quicksave saved [/tmp/hybrid-r64-47cbyxwj/controls.cfg.quicksave]
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=51200 latency_dropped=0 queue_error=0
+Frames presented: 70 in 1.29 s (54.47 fps), guest vblanks 70, audio samples 51442
+
+Renderer: Software
+Quickload restored [/tmp/hybrid-r64-47cbyxwj/controls.cfg.quicksave]
+Quickload restored [/tmp/hybrid-r64-47cbyxwj/controls.cfg.quicksave]
+Quickload restored [/tmp/hybrid-r64-47cbyxwj/controls.cfg.quicksave]
+Audio audit: native player voice requests=0 dispatches=0 muted=0; other banks requests=0 dispatches=0
+Audio audit: SPU key_on=0 key_off=0 repeated_key_off=0 voice_end=0 DMA4=0
+Audio audit: SPU IRQ9 assertions=0
+Audio audit: XA accepted=0 filtered=0 muted=0 ReadN=0 ReadS=0 Setfilter=0 Pause=0 Stop=0 CD_response_drops=0
+Audio audit: CD frames queued=0 consumed=0 overflow=0 flushed=0; host frames queued=20480 latency_dropped=0 queue_error=0
+Frames presented: 51 in 0.98 s (52.04 fps), guest vblanks 95, audio samples 69815
+
+R64 SDL startup, open overlay, repeated load, held input and unchanged snapshot PASS

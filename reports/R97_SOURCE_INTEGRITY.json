@@ -1,0 +1,34 @@
+{
+  "baseline": "Hybrid_PC_R96_ECD_PRIMITIVE_SOURCE_R93_BINARIES.zip",
+  "unchanged": 2148,
+  "modified": [
+    "README.md",
+    "decomp_drafts/README.md",
+    "tests/retained_oracle.c",
+    "tools/decomp_inventory.py"
+  ],
+  "added_before_integrity_report": [
+    "decomp_drafts/ecd_render_model_8002e0ac.c",
+    "decomp_drafts/ecd_subdivided_geometry_8002cd68.c",
+    "decomp_drafts/model_render_setup_8002dc44.c",
+    "decomp_drafts/rendering_draft_shared.h",
+    "reports/R97_RELEASE_NOTES.md",
+    "reports/R97_decomp_inventory/rendering_address_window.csv",
+    "reports/R97_decomp_inventory/summary.json",
+    "reports/R97_decomp_inventory/unmatched_asm.csv",
+    "reports/r97_clang_r96_regression.log",
+    "reports/r97_clang_rendering.log",
+    "reports/r97_gcc_r96_regression.log",
+    "reports/r97_gcc_rendering.log",
+    "tests/test_r97_model.c",
+    "tests/test_r97_subdivided.c",
+    "tools/test_retained_rendering_oracle.py"
+  ],
+  "removed": [],
+  "binaries": {
+    "bin/hybrid_pc_gcc": "c95e89bbc4986a7868465475b4184ccec26dc458400c16f54eacd71a1983e671",
+    "bin/hybrid_pc_clang": "c9fd60b385224eed92d76b77318e0c97d8efba3fc5c05b49809be22833cfa647"
+  },
+  "retail_reauthenticated": false,
+  "production_binaries_revision": "R93"
+}

@@ -1,0 +1,239 @@
+=== test_r76_adsr ===
+90112 ADSR arithmetic cases, fractional clocks, exponential threshold and signed levels PASS
+262144 ADSR register field cases PASS
+Current level used for output before attack tick; native phase transitions PASS
+Final release sample remains audible before voice stops PASS
+All-ones sustain and release rate hold PASS
+Active ADSR register write resets rate clock PASS
+Signed direct ADSR write and fractional-clock snapshot replay PASS
+R75 section migration, malformed clock and melee-base rejection PASS
+PASS
+=== test_r60_audio_timing ===
+Disc: ISO9660 synthesised from /tmp/hybrid-r60-Dc6e2I/game (0 files, 1 directories, 177 data sectors, 0 audio tracks)
+CD Pause preserves 1024 elapsed audible frames before queue flush PASS
+DMA4 preserves elapsed voice samples before sound RAM overwrite PASS
+SPU aligned start/repeat, repeated release, retrigger envelope and output PASS
+SPU one-shot completion and ENDX retrigger PASS
+Original native request/cooldown, forced dispatch and PC mute distinguished PASS
+PASS
+=== test_r61_audio ===
+IRQ enable, latch, CPU acknowledgement and rearm PASS
+Active ADPCM fetch second 8-byte IRQ address PASS
+Late enable on active block PASS
+Manual transfer wrap PASS
+DMA4 read and write IRQ PASS
+Host audio draining, bounded stall, fast-forward and threshold PASS
+PASS
+=== test_r62_audio ===
+KON waits for pair boundary and sees current start address PASS
+KOFF/KON arbitration and release boundary PASS
+Halfword replacement, high voice bits, readback PASS
+CD capture contents, IRQ9, half status and wrap PASS
+Voice 1 and 3 post-envelope capture PASS
+Unconfigured capture RAM gating PASS
+Pending KON and capture cursor survive snapshot PASS
+Legacy audio snapshot does not replay old writes PASS
+PASS
+=== test_r63_audio ===
+TSA latch independent of manual transfer cursor and wrap PASS
+TSA latch independent of DMA read/write cursor PASS
+Loop-start LSAX guest readback and loop target PASS
+End+Mute preserves last sample, continues silent ADPCM progression and IRQ9 PASS
+Released voice continues silent ADPCM progression and IRQ9 PASS
+PASS
+=== test_r67_cdda_timing ===
+Disabled SPU drains CD stream: no delayed stale sector after enable PASS
+CD input independent of voice enable/mute bits PASS
+Frame-boundary tail submission: no duplicate or lost generated samples PASS
+Voice disable stops active voices, preserves CD input PASS
+Snapshot preserves CD cursor and unsent partial buffer PASS
+Host pre-submit queue threshold 40ms instead of 150ms PASS
+PASS
+=== test_r69_spu ===
+176 reserved ADPCM filter/shift combinations: no spurious prediction PASS
+524288 modulated and 524288 plain pitch vectors: signed product, wrap, clamp PASS
+Noise ENDX does not force release; normal one-shot still stops PASS
+CD matrix saturation, per-term rounding, capture before CDON PASS
+Over-range positive/negative voice sums saturate before master gain PASS
+PASS
+=== test_r70_volume ===
+All 50 fixed gain/readback registers PASS
+Linear increase/decrease, negative phase, zero-waveform voice sweep PASS
+Fractional clock and all-ones rate hold PASS
+Exponential threshold and decrease PASS
+Mid-sweep snapshot preserves rate clock and current level PASS
+R69 audio section migration (885040 bytes) PASS
+Current main volume write affects actual mix PASS
+PASS
+=== test_r71_gaussian ===
+917504 interpolation vectors, all phases and sample positions, signed floor rounding PASS
+ADPCM boundary preserves ordered last three samples PASS
+Mid-voice Gaussian snapshot and sample replay PASS
+Key-on discards old interpolation history PASS
+R70 audio-section migration preserves gain, initializes missing history PASS
+R71/R72 audio-section migration preserves all Gaussian history PASS
+PASS
+=== test_reverb ===
+Room preset CD send: dry energy 1535744, wet mix 6185040, tail samples 6095 PASS
+Circular RAM and write-disable PASS
+PASS
+=== test_r65_mdec ===
+R65 MDEC quant/scale, zero DC RGB24, DMA0/1, IRQ and snapshot bounds PASS
+PASS
+=== test_r75_fog ===
+6425 original model-face fade block/GTE cases PASS
+11556 draw-only signed depth/color parity cases PASS
+8820 far depth non-wrap cases PASS
+PASS
+=== test_r74_distance ===
+Independent menu cycling, Back row, binding reset, config persistence and legacy defaults PASS
+400 native room and polygon cutoff cases (all 25 combinations, both AOT paths) PASS
+225 GTE depth-cue and RGB results PASS
+Unrelated GTE writes, boot/IRQ exclusion, model face handling and 1x defaults PASS
+PASS
+=== test_gte_cmds ===
+GTE command checks passed: 9 groups (RTPS projection and depth cue, RTPT FIFO order, divide overflow and SX clamp, MVMVA with FC bug, SQR/GPF saturation and MAC flags, AVSZ3/4 and OTZ clamp, DPCS interpolation ends, NCS/NCCS lighting, undocumented opcode stop)
+PASS
+=== test_menu_layout ===
+534 menu layouts verified: selected text fully visible, no footer/column overlap, 255-character device names and long bindings
+PASS
+=== test_r68_cd_stream /tmp/h67/Hybrid_PC_R66 ===
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+CDDA Play track 02 LBA 52341
+CDDA Play track 02 LBA 52353
+CDDA Play track 02 LBA 52341
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+CDDA redundant Play (no argument, zero, same next LBA) preserves stream deadline PASS
+All 588 CDDA samples survive redundant Play commands PASS
+CDDA new target and explicit track still restart PASS
+XA redundant ReadN/ReadS and same-next-LBA preserve stream and file boundary PASS
+Retail XA first sector: 283 nonzero output samples before next sector
+XA changed Setloc still restarts stream PASS
+PASS
+=== test_r72_preferences /tmp/h66/disc/Japan/STARTUP/P69.EXE ===
+16 native damage-sound scheduling cases, 16 XA death request cases, 16 complete native damage calls; 8 native Triangle sequences with release and repeat; unrelated effects, both menu toggles, actual damage immunity after Triangle and Quickload persistence PASS
+PASS
+=== test_r73_voice /tmp/h66/disc/Japan/STARTUP/P69.EXE /tmp/h66/Hybrid_PC_R65 ===
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h66/Hybrid_PC_R65/bin/game (493 files, 29 directories, 52191 data sectors, 0 audio tracks)
+20 independent menu categories, master override, enhancement and persistence PASS
+240 native XA entries and 16 independent pain masks; unrelated callers preserved PASS
+Bank 0: 2240 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 1: 4496 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 2: 2832 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Bank 3: 3072 original bytes, all three native entry routes, SPU decode and snapshot PASS
+Enhancement Off preserves native program selection PASS
+PASS
+===test_r71_legacy_save===
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Older full retail snapshot restored twice from PC 8004524c; deterministic RAM/VRAM and sample-count progression PASS
+PASS
+===test_r67_retail_timeline===
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+Hybrid Version 5.877, dated 97/10/20
+CDDA Play track 02 LBA 52341
+First intro marker: submitted sample 330167 (7.486780 seconds), guest step 127008829, frame 450, SPUCNT c081, CD backlog 3, marker hits 585
+Two-second follow-up: intro markers 88200, first marker unchanged yes, queue backlog 3
+PASS
+Events 16, TCBs 4, Config SP 801FFFF0, Current Stack 801FFFD0
+Stack reset to 801787F0, 10224 bytes available.
+ResetGraph:jtb=8009c128,env=8009c170
+CD_init:addr=8009cfd0
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+Hybrid Version 5.877, dated 97/10/20
+CDDA Play track 02 LBA 52341
+Stack reset: Config SP 801FFFF0, Current Stack 801FFF00
+ResetGraph:jtb=801c612c,env=801c6174
+ResetGraph:jtb=801c612c,env=801c6174
+CD_init:addr=801c6e78
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc: ISO9660 synthesised from /tmp/h67/Hybrid_PC_R66/bin/game (493 files, 29 directories, 52191 data sectors, 5 audio tracks)
+Cd readfile \startup\WARNING.TIM
+PAD1: Type 4, Data 1.  PAD2: Type 15, Data 15.
+Cd readfile \startup\SPS.TIM
+Cd readfile \startup\COPYRITE.TIM
+Playing MJPEG file '\STARTUP\MOTIVE.VID;1'
+Playing MJPEG file '\STARTUP\ELITE_N.AV;1'
+Live retail movie checkpoint: PC 801b36d8, blocks 30000, DMA1 2000, GPU status 5402260a
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+Disc audio track 02: LBA 52341, 12300 sectors
+Disc audio track 03: LBA 64791, 15525 sectors
+Disc audio track 04: LBA 80466, 15075 sectors
+Disc audio track 05: LBA 95691, 14325 sectors
+Disc audio track 06: LBA 110166, 15525 sectors
+XA audio: 5 extracted voice files have only 16 of 18 sound groups per sector; use original BIN/CUE or complete XA sectors for fidelity.
+FMV snapshot deterministic RAM/VRAM/MDEC/audio sample count replay PASS
+Live FMV interrupted by main-program Quickload PASS
+Repeated cross-phase Quickload PASS
+=== Executable help ===
+Hybrid PC R76
+Usage: bin/hybrid_pc_gcc                      play in a window when a display is available, otherwise boot headless
+       bin/hybrid_pc_gcc play [scale] [aot]   windowed real-time play (SDL2), scale 1-8 (default 3)
+       bin/hybrid_pc_gcc boot [budget] [aot] [--frame FILE.ppm] [--vram FILE.ppm]   headless boot for a step budget
+       bin/hybrid_pc_gcc call ADDRESS A0 A1 A2 A3 [aot]
+       bin/hybrid_pc_gcc P69.EXE play|boot|call ...
+       bin/hybrid_pc_gcc music-check
+Default executable: bin/game/STARTUP/P69.EXE (or game/STARTUP/P69.EXE); Red Book audio: music/ (or bin/music/).
+Keys: arrows=D-pad Z=Cross X=Circle A=Square S=Triangle Q=L1 W=R1 1=L2 2=R2 Enter=Start Backspace=Select Tab=fast Esc=quit
